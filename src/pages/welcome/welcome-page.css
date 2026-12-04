@@ -1,0 +1,114 @@
+.welcome-page {
+  display: grid;
+  place-items: center;
+  min-height: 100%;
+  padding: var(--px-space-5);
+}
+
+.welcome-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--px-space-3);
+  width: min(540px, 100%);
+  padding: var(--px-space-5);
+  background: var(--px-surface);
+  border: var(--px-border-w) solid var(--px-border-color);
+  box-shadow: 6px 6px 0 var(--px-border-color);
+}
+
+.welcome-step {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--px-ink-muted);
+}
+
+.welcome-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  background: var(--px-accent);
+  color: var(--px-accent-ink);
+  border: var(--px-border-w) solid var(--px-border-color);
+  box-shadow: 4px 4px 0 var(--px-border-color);
+}
+
+.welcome-icon--done {
+  background: var(--px-success);
+  color: var(--px-success-ink);
+}
+
+.welcome-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.welcome-title {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.welcome-description {
+  margin: 0;
+  color: var(--px-ink-muted);
+  line-height: 1.6;
+}
+
+.welcome-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-space-2);
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--px-ink-muted);
+  line-height: 1.5;
+}
+
+.welcome-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-space-3);
+  width: 100%;
+}
+
+.welcome-form .px-input {
+  width: 100%;
+}
+
+.welcome-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--px-space-2);
+}
+
+.welcome-error {
+  margin: 0;
+  padding: var(--px-space-3);
+  background: var(--px-surface);
+  border: var(--px-border-w-thin) solid var(--px-danger);
+  color: var(--px-danger);
+}
+
+.welcome-profile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: var(--px-space-3);
+  background: var(--px-surface-2);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+}
+
+.welcome-profile-name {
+  font-weight: 700;
+}
+
+.welcome-profile-uuid {
+  color: var(--px-ink-muted);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}

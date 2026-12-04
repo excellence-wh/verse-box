@@ -1,0 +1,87 @@
+.px-app-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--px-space-2);
+  border-width: 0 0 var(--px-border-w);
+  box-shadow: none;
+  min-height: 0;
+  padding: 5px 6px 5px var(--px-space-3);
+  user-select: none;
+}
+
+.px-app-titlebar .px-site-logo {
+  flex: 0 0 auto;
+}
+
+.px-app-titlebar .px-site-nav {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-width: 0;
+}
+
+.px-app-titlebar .px-site-nav .px-btn {
+  min-width: 0;
+  padding-block: 4px;
+}
+
+.px-app-titlebar .px-site-nav .px-btn svg {
+  width: 12px;
+  height: 12px;
+}
+
+.px-app-titlebar .px-site-right {
+  flex: 0 0 auto;
+  gap: var(--px-space-2);
+}
+
+.px-app-titlebar .px-site-locale {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 6px;
+  font-size: 11px;
+}
+
+.px-app-titlebar .px-site-locale svg {
+  width: 12px;
+  height: 12px;
+}
+
+.px-app-titlebar .px-site-links .px-btn.px-btn--icon {
+  width: 30px;
+  min-width: 30px;
+  height: 26px;
+  font-size: 12px;
+}
+
+.app-window-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: var(--px-space-1);
+}
+
+.app-window-controls .px-btn.px-btn--icon {
+  width: 32px;
+  min-width: 32px;
+  height: 26px;
+  font-size: 12px;
+}
+
+.app-window-controls .px-btn--ghost:hover {
+  border-color: var(--px-border-color);
+}
+
+.app-window-controls svg {
+  display: block;
+  width: 12px;
+  height: 12px;
+}
+
+.app-window-close.px-btn--ghost:hover {
+  background: var(--px-danger);
+  border-color: var(--px-danger);
+  color: var(--px-danger-ink);
+}
