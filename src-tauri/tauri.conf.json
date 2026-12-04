@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "identifier": "com.excellence.wh.verse-box",
   "build": {
-    "beforeDevCommand": "bun run dev",
+    "beforeDevCommand": "bun run dev:web",
     "devUrl": "http://localhost:1420",
     "beforeBuildCommand": "bun run build",
     "frontendDist": "../dist"
@@ -14,7 +14,27 @@
       {
         "title": "verse-box",
         "width": 800,
-        "height": 600
+        "height": 600,
+        "decorations": false,
+        "center": true,
+        "visible": false
+      },
+      {
+        "label": "splash",
+        "url": "splashscreen.html",
+        "title": "verse-box",
+        "width": 380,
+        "height": 220,
+        "center": true,
+        "decorations": false,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "closable": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "backgroundColor": "#faf3e3"
       }
     ],
     "security": {
