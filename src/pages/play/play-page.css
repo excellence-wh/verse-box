@@ -342,7 +342,8 @@
 }
 
 .play-create-dialog {
-  max-width: min(560px, calc(100vw - 32px)) !important;
+  width: min(760px, calc(100vw - 32px)) !important;
+  max-width: min(760px, calc(100vw - 32px)) !important;
 }
 
 .play-create {

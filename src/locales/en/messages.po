@@ -12,41 +12,63 @@ msgstr ""
 msgid "3-16 characters, letters, numbers or underscores."
 msgstr "3-16 characters, letters, numbers or underscores."
 
-#: src/pages/play/index.tsx:446
+#: src/pages/skins/index.tsx:211
+msgid "Add a skin"
+msgstr "Add a skin"
+
+#: src/pages/play/index.tsx:435
 #: src/pages/welcome/index.tsx:101
 msgid "Back"
 msgstr "Back"
+
+#: src/pages/play/index.tsx:515
+#: src/pages/play/index.tsx:535
+msgid "Browse marketplace"
+msgstr "Browse marketplace"
 
 #: src/pages/screenshot/index.tsx:11
 msgid "Capture and review moments from your sessions."
 msgstr "Capture and review moments from your sessions."
 
-#: src/pages/play/index.tsx:334
+#: src/pages/skins/index.tsx:125
+msgid "Choose a PNG skin first."
+msgstr "Choose a PNG skin first."
+
+#: src/pages/play/index.tsx:333
 msgid "Choose a project and we'll use its latest version."
 msgstr "Choose a project and we'll use its latest version."
 
-#: src/pages/play/index.tsx:303
+#: src/pages/play/index.tsx:302
 msgid "Choose instance type"
 msgstr "Choose instance type"
 
-#: src/pages/play/index.tsx:386
+#: src/pages/skins/index.tsx:226
+msgid "Choose PNG"
+msgstr "Choose PNG"
+
+#: src/pages/play/index.tsx:375
 msgid "Choose the version to install."
 msgstr "Choose the version to install."
+
+#: src/pages/skins/index.tsx:200
+#: src/pages/skins/index.tsx:248
+#: src/pages/skins/index.tsx:283
+msgid "Classic"
+msgstr "Classic"
 
 #: src/components/windows-controls.tsx:105
 msgid "Close"
 msgstr "Close"
 
-#: src/pages/play/index.tsx:507
+#: src/pages/play/index.tsx:496
 msgid "Close menu"
 msgstr "Close menu"
 
-#: src/pages/play/index.tsx:347
-#: src/pages/play/index.tsx:358
+#: src/pages/play/index.tsx:346
 msgid "Coming soon"
 msgstr "Coming soon"
 
-#: src/pages/play/index.tsx:281
+#: src/pages/play/index.tsx:280
 msgid "Coming soon."
 msgstr "Coming soon."
 
@@ -54,21 +76,25 @@ msgstr "Coming soon."
 msgid "Create a new world, session or project."
 msgstr "Create a new world, session or project."
 
-#: src/pages/play/index.tsx:490
+#: src/pages/play/index.tsx:479
 msgid "Create an instance"
 msgstr "Create an instance"
 
-#: src/pages/marketplace/index.tsx:309
+#: src/pages/marketplace/index.tsx:299
 msgid "Create an instance before installing content."
 msgstr "Create an instance before installing content."
 
-#: src/pages/marketplace/index.tsx:147
+#: src/pages/marketplace/index.tsx:145
 msgid "Create an instance first."
 msgstr "Create an instance first."
 
-#: src/pages/play/index.tsx:289
-#: src/pages/play/index.tsx:457
-#: src/pages/play/index.tsx:572
+#: src/pages/skins/index.tsx:105
+msgid "Create an offline profile first."
+msgstr "Create an offline profile first."
+
+#: src/pages/play/index.tsx:288
+#: src/pages/play/index.tsx:446
+#: src/pages/play/index.tsx:571
 msgid "Create instance"
 msgstr "Create instance"
 
@@ -84,42 +110,42 @@ msgstr "Create profile"
 msgid "Create your profile"
 msgstr "Create your profile"
 
-#: src/pages/play/index.tsx:457
+#: src/pages/play/index.tsx:446
 #: src/pages/welcome/index.tsx:108
 msgid "Creating..."
 msgstr "Creating..."
 
-#: src/pages/play/index.tsx:289
-#: src/pages/play/index.tsx:315
-#: src/pages/play/index.tsx:516
+#: src/pages/skins/index.tsx:188
+msgid "Current skin"
+msgstr "Current skin"
+
+#: src/pages/play/index.tsx:288
+#: src/pages/play/index.tsx:314
+#: src/pages/play/index.tsx:505
 msgid "Custom setup"
 msgstr "Custom setup"
 
-#: src/pages/marketplace/index.tsx:189
-msgid "Discover mods, resource packs, shaders and modpacks from Modrinth."
-msgstr "Discover mods, resource packs, shaders and modpacks from Modrinth."
+#: src/pages/skins/index.tsx:201
+msgid "Default offline skin"
+msgstr "Default offline skin"
 
-#: src/pages/marketplace/index.tsx:11
-#~ msgid "Discover worlds, packs and community creations."
-#~ msgstr "Discover worlds, packs and community creations."
-
-#: src/pages/play/index.tsx:191
+#: src/pages/play/index.tsx:190
 msgid "Downloading assets..."
 msgstr "Downloading assets..."
 
-#: src/pages/play/index.tsx:183
+#: src/pages/play/index.tsx:182
 msgid "Downloading client..."
 msgstr "Downloading client..."
 
-#: src/pages/play/index.tsx:185
+#: src/pages/play/index.tsx:184
 msgid "Downloading Java runtime..."
 msgstr "Downloading Java runtime..."
 
-#: src/pages/play/index.tsx:189
+#: src/pages/play/index.tsx:188
 msgid "Downloading libraries..."
 msgstr "Downloading libraries..."
 
-#: src/pages/marketplace/index.tsx:294
+#: src/pages/marketplace/index.tsx:284
 msgid "downloads"
 msgstr "downloads"
 
@@ -127,60 +153,23 @@ msgstr "downloads"
 msgid "Downloads Minecraft files from Mojang and verifies them."
 msgstr "Downloads Minecraft files from Mojang and verifies them."
 
-#: src/pages/play/index.tsx:533
-msgid "Escaping another launcher?"
-msgstr "Escaping another launcher?"
-
-#: src/pages/play/index.tsx:366
-#~ msgid "Example: 1.21.4"
-#~ msgstr "Example: 1.21.4"
-
-#: src/pages/play/index.tsx:419
-#~ msgid "Fabric (coming soon)"
-#~ msgstr "Fabric (coming soon)"
-
-#: src/pages/marketplace/index.tsx:13
-#~ msgid "Featured drops, categories and search results will live here."
-#~ msgstr "Featured drops, categories and search results will live here."
-
-#: src/pages/play/index.tsx:193
+#: src/pages/play/index.tsx:192
 msgid "Finishing install..."
 msgstr "Finishing install..."
 
-#: src/pages/play/index.tsx:422
+#: src/pages/play/index.tsx:411
 msgid "Forge (coming soon)"
 msgstr "Forge (coming soon)"
 
-#: src/pages/play/index.tsx:569
+#: src/pages/play/index.tsx:568
 msgid "Game instances"
 msgstr "Game instances"
 
-#: src/pages/play/index.tsx:479
-#~ msgid "Game launch will unlock once version management is connected."
-#~ msgstr "Game launch will unlock once version management is connected."
-
-#: src/pages/settings/index.tsx:13
-#~ msgid "General, appearance and launcher settings will live here."
-#~ msgstr "General, appearance and launcher settings will live here."
-
-#: src/pages/play/index.tsx:356
-msgid "Import an instance from Prism, CurseForge, or similar."
-msgstr "Import an instance from Prism, CurseForge, or similar."
-
-#: src/pages/play/index.tsx:536
-msgid "Import from launcher"
-msgstr "Import from launcher"
-
-#: src/pages/play/index.tsx:355
-#: src/pages/play/index.tsx:519
-msgid "Import instance"
-msgstr "Import instance"
-
-#: src/pages/marketplace/index.tsx:357
+#: src/pages/marketplace/index.tsx:342
 msgid "Install"
 msgstr "Install"
 
-#: src/pages/play/index.tsx:345
+#: src/pages/play/index.tsx:344
 msgid "Install a modpack from an .mrpack file on your device."
 msgstr "Install a modpack from an .mrpack file on your device."
 
@@ -190,30 +179,30 @@ msgstr "Install game files"
 
 #. placeholder {0}: activeInstance.name
 #. placeholder {1}: activeInstance.minecraftVersion
-#: src/pages/marketplace/index.tsx:308
+#: src/pages/marketplace/index.tsx:298
 msgid "Install into {0} ({1})."
 msgstr "Install into {0} ({1})."
 
-#: src/pages/marketplace/index.tsx:354
-#: src/pages/play/index.tsx:589
+#: src/pages/marketplace/index.tsx:339
+#: src/pages/play/index.tsx:588
 msgid "Installed"
 msgstr "Installed"
 
 #. placeholder {0}: selected.title
-#: src/pages/marketplace/index.tsx:172
+#: src/pages/marketplace/index.tsx:170
 msgid "Installed {0}"
 msgstr "Installed {0}"
 
-#: src/pages/play/index.tsx:187
+#: src/pages/play/index.tsx:186
 msgid "Installing Fabric..."
 msgstr "Installing Fabric..."
 
-#: src/pages/marketplace/index.tsx:356
+#: src/pages/marketplace/index.tsx:341
 #: src/pages/play/index.tsx:657
 msgid "Installing..."
 msgstr "Installing..."
 
-#: src/pages/play/index.tsx:368
+#: src/pages/play/index.tsx:357
 msgid "Instance name"
 msgstr "Instance name"
 
@@ -221,7 +210,7 @@ msgstr "Instance name"
 msgid "Language can be switched from the title bar. More launcher settings will live here."
 msgstr "Language can be switched from the title bar. More launcher settings will live here."
 
-#: src/pages/play/index.tsx:617
+#: src/pages/play/index.tsx:616
 msgid "Launch"
 msgstr "Launch"
 
@@ -233,15 +222,15 @@ msgstr "Launcher"
 msgid "Launching..."
 msgstr "Launching..."
 
-#: src/pages/marketplace/index.tsx:268
+#: src/pages/marketplace/index.tsx:258
 msgid "Load more"
 msgstr "Load more"
 
-#: src/pages/play/index.tsx:412
+#: src/pages/play/index.tsx:401
 msgid "Loader"
 msgstr "Loader"
 
-#: src/pages/play/index.tsx:468
+#: src/pages/play/index.tsx:457
 msgid "Loading instances..."
 msgstr "Loading instances..."
 
@@ -249,18 +238,22 @@ msgstr "Loading instances..."
 msgid "Loading profiles..."
 msgstr "Loading profiles..."
 
-#: src/pages/marketplace/index.tsx:230
+#: src/pages/marketplace/index.tsx:220
 msgid "Loading projects..."
 msgstr "Loading projects..."
 
-#: src/pages/marketplace/index.tsx:324
-#: src/pages/play/index.tsx:397
+#: src/pages/marketplace/index.tsx:314
+#: src/pages/play/index.tsx:386
 msgid "Loading versions..."
 msgstr "Loading versions..."
 
-#: src/pages/marketplace/index.tsx:268
+#: src/pages/marketplace/index.tsx:258
 msgid "Loading..."
 msgstr "Loading..."
+
+#: src/pages/play/index.tsx:529
+msgid "Looking for modpacks?"
+msgstr "Looking for modpacks?"
 
 #: src/layouts/sider-menu/index.tsx:117
 msgid "Main navigation"
@@ -270,12 +263,16 @@ msgstr "Main navigation"
 msgid "Manage offline profiles and launcher preferences."
 msgstr "Manage offline profiles and launcher preferences."
 
-#: src/pages/play/index.tsx:555
+#. placeholder {0}: activeProfile.username
+#: src/pages/skins/index.tsx:175
+msgid "Manage skins for {0}."
+msgstr "Manage skins for {0}."
+
+#: src/pages/play/index.tsx:554
 msgid "Manage your Minecraft instances and launch them offline."
 msgstr "Manage your Minecraft instances and launch them offline."
 
 #: src/layouts/sider-menu/index.tsx:60
-#: src/pages/marketplace/index.tsx:187
 msgid "Marketplace"
 msgstr "Marketplace"
 
@@ -283,7 +280,7 @@ msgstr "Marketplace"
 msgid "Maximize"
 msgstr "Maximize"
 
-#: src/pages/play/index.tsx:382
+#: src/pages/play/index.tsx:371
 msgid "Minecraft version"
 msgstr "Minecraft version"
 
@@ -291,31 +288,39 @@ msgstr "Minecraft version"
 msgid "Minimize"
 msgstr "Minimize"
 
-#: src/pages/marketplace/index.tsx:155
+#: src/pages/skins/index.tsx:239
+msgid "Model"
+msgstr "Model"
+
+#: src/pages/marketplace/index.tsx:153
 msgid "Modpack installation is coming soon."
 msgstr "Modpack installation is coming soon."
 
-#: src/pages/marketplace/index.tsx:53
+#: src/pages/marketplace/index.tsx:51
 msgid "Modpacks"
 msgstr "Modpacks"
 
-#: src/pages/marketplace/index.tsx:50
+#: src/pages/marketplace/index.tsx:48
 msgid "Mods"
 msgstr "Mods"
 
-#: src/pages/marketplace/index.tsx:149
+#: src/pages/marketplace/index.tsx:147
 msgid "Mods require a Fabric instance."
 msgstr "Mods require a Fabric instance."
 
-#: src/pages/play/index.tsx:495
+#: src/pages/play/index.tsx:484
 msgid "More create options"
 msgstr "More create options"
 
-#: src/pages/play/index.tsx:375
+#: src/pages/skins/index.tsx:233
+msgid "My skin"
+msgstr "My skin"
+
+#: src/pages/play/index.tsx:364
 msgid "My survival world"
 msgstr "My survival world"
 
-#: src/pages/play/index.tsx:425
+#: src/pages/play/index.tsx:414
 msgid "NeoForge (coming soon)"
 msgstr "NeoForge (coming soon)"
 
@@ -324,27 +329,27 @@ msgstr "NeoForge (coming soon)"
 msgid "New"
 msgstr "New"
 
-#: src/pages/marketplace/index.tsx:326
+#: src/pages/marketplace/index.tsx:316
 msgid "No compatible versions found."
 msgstr "No compatible versions found."
 
-#: src/pages/play/index.tsx:167
-#~ msgid "No instances yet. Create one above."
-#~ msgstr "No instances yet. Create one above."
+#: src/pages/skins/index.tsx:195
+msgid "No custom skin"
+msgstr "No custom skin"
 
 #: src/pages/settings/index.tsx:113
 msgid "No offline profiles yet."
 msgstr "No offline profiles yet."
 
-#: src/pages/play/index.tsx:113
-#~ msgid "No profiles yet. Save one above to play."
-#~ msgstr "No profiles yet. Save one above to play."
-
-#: src/pages/marketplace/index.tsx:232
+#: src/pages/marketplace/index.tsx:222
 msgid "No projects found."
 msgstr "No projects found."
 
-#: src/pages/play/index.tsx:589
+#: src/pages/skins/index.tsx:269
+msgid "No skins yet. Upload a PNG above."
+msgstr "No skins yet. Upload a PNG above."
+
+#: src/pages/play/index.tsx:588
 msgid "Not installed"
 msgstr "Not installed"
 
@@ -357,37 +362,33 @@ msgstr "Offline profile {0} has been created."
 msgid "Offline profiles"
 msgstr "Offline profiles"
 
-#: src/pages/play/index.tsx:302
+#: src/pages/play/index.tsx:301
 msgid "or"
 msgstr "or"
-
-#: src/pages/skins/index.tsx:11
-msgid "Pick a look before you jump in."
-msgstr "Pick a look before you jump in."
 
 #: src/pages/welcome/index.tsx:70
 msgid "Pick the username you want to use in offline Minecraft."
 msgstr "Pick the username you want to use in offline Minecraft."
 
 #: src/layouts/sider-menu/index.tsx:58
-#: src/pages/play/index.tsx:553
+#: src/pages/play/index.tsx:552
 msgid "Play"
 msgstr "Play"
-
-#: src/pages/play/index.tsx:65
-#~ msgid "Play Minecraft offline with a local profile. No sign-in required."
-#~ msgstr "Play Minecraft offline with a local profile. No sign-in required."
 
 #: src/pages/play/index.tsx:675
 msgid "Play offline"
 msgstr "Play offline"
 
-#: src/pages/play/index.tsx:527
+#: src/pages/skins/index.tsx:261
+msgid "PNG, 64x64 or 64x32."
+msgstr "PNG, 64x64 or 64x32."
+
+#: src/pages/play/index.tsx:523
 msgid "Press <0>N</0> to quick create an instance"
 msgstr "Press <0>N</0> to quick create an instance"
 
 #. placeholder {0}: activeProfile.username
-#: src/pages/play/index.tsx:628
+#: src/pages/play/index.tsx:627
 msgid "Profile: {0}"
 msgstr "Profile: {0}"
 
@@ -395,22 +396,24 @@ msgstr "Profile: {0}"
 msgid "Profiles are stored on this device only."
 msgstr "Profiles are stored on this device only."
 
-#: src/pages/marketplace/index.tsx:276
+#: src/pages/marketplace/index.tsx:266
 msgid "Project"
 msgstr "Project"
 
-#: src/pages/play/index.tsx:428
+#: src/pages/play/index.tsx:417
 msgid "Quilt (coming soon)"
 msgstr "Quilt (coming soon)"
 
-#: src/pages/play/index.tsx:481
+#: src/pages/play/index.tsx:470
 msgid "Ready to start playing?"
 msgstr "Ready to start playing?"
 
 #. placeholder {0}: instance.name
 #. placeholder {0}: profile.username
-#: src/pages/play/index.tsx:604
+#. placeholder {0}: skin.name
+#: src/pages/play/index.tsx:603
 #: src/pages/settings/index.tsx:140
+#: src/pages/skins/index.tsx:297
 msgid "Remove {0}"
 msgstr "Remove {0}"
 
@@ -418,11 +421,11 @@ msgstr "Remove {0}"
 msgid "Requires a compatible Java runtime."
 msgstr "Requires a compatible Java runtime."
 
-#: src/pages/play/index.tsx:181
+#: src/pages/play/index.tsx:180
 msgid "Resolving version..."
 msgstr "Resolving version..."
 
-#: src/pages/marketplace/index.tsx:51
+#: src/pages/marketplace/index.tsx:49
 msgid "Resource packs"
 msgstr "Resource packs"
 
@@ -430,7 +433,7 @@ msgstr "Resource packs"
 msgid "Restore"
 msgstr "Restore"
 
-#: src/pages/play/index.tsx:409
+#: src/pages/play/index.tsx:398
 msgid "Retry"
 msgstr "Retry"
 
@@ -438,15 +441,20 @@ msgstr "Retry"
 msgid "Running"
 msgstr "Running"
 
-#: src/pages/play/index.tsx:171
-#~ msgid "Save or select an offline profile to continue."
-#~ msgstr "Save or select an offline profile to continue."
-
 #: src/pages/settings/index.tsx:106
 msgid "Save profile"
 msgstr "Save profile"
 
+#: src/pages/skins/index.tsx:259
+msgid "Save skin"
+msgstr "Save skin"
+
+#: src/pages/skins/index.tsx:267
+msgid "Saved skins"
+msgstr "Saved skins"
+
 #: src/pages/settings/index.tsx:106
+#: src/pages/skins/index.tsx:259
 msgid "Saving..."
 msgstr "Saving..."
 
@@ -455,15 +463,15 @@ msgstr "Saving..."
 msgid "Screenshot"
 msgstr "Screenshot"
 
-#: src/pages/marketplace/index.tsx:218
+#: src/pages/marketplace/index.tsx:191
 msgid "Search"
 msgstr "Search"
 
-#: src/pages/marketplace/index.tsx:215
+#: src/pages/marketplace/index.tsx:185
 msgid "Search Modrinth..."
 msgstr "Search Modrinth..."
 
-#: src/pages/play/index.tsx:298
+#: src/pages/play/index.tsx:297
 msgid "Search mods, modpacks, and more..."
 msgstr "Search mods, modpacks, and more..."
 
@@ -471,12 +479,13 @@ msgstr "Search mods, modpacks, and more..."
 msgid "Secondary navigation"
 msgstr "Secondary navigation"
 
-#: src/pages/play/index.tsx:397
+#: src/pages/play/index.tsx:386
 msgid "Select a version"
 msgstr "Select a version"
 
-#: src/pages/play/index.tsx:594
+#: src/pages/play/index.tsx:593
 #: src/pages/settings/index.tsx:130
+#: src/pages/skins/index.tsx:287
 msgid "Selected"
 msgstr "Selected"
 
@@ -490,28 +499,42 @@ msgstr "Set up offline profile"
 msgid "Settings"
 msgstr "Settings"
 
-#: src/pages/marketplace/index.tsx:152
+#: src/pages/marketplace/index.tsx:150
 msgid "Shader installation is coming soon."
 msgstr "Shader installation is coming soon."
 
-#: src/pages/marketplace/index.tsx:52
+#: src/pages/marketplace/index.tsx:50
 msgid "Shaders"
 msgstr "Shaders"
 
-#: src/pages/skins/index.tsx:13
-msgid "Skin previews, outfits and unlocked cosmetics will live here."
-msgstr "Skin previews, outfits and unlocked cosmetics will live here."
+#: src/pages/skins/index.tsx:228
+msgid "Skin name"
+msgstr "Skin name"
+
+#: src/pages/skins/index.tsx:140
+msgid "Skin saved"
+msgstr "Skin saved"
 
 #: src/layouts/sider-menu/index.tsx:62
-#: src/pages/skins/index.tsx:10
+#: src/pages/skins/index.tsx:173
 msgid "Skin selector"
 msgstr "Skin selector"
 
-#: src/pages/play/index.tsx:333
+#: src/pages/skins/index.tsx:206
+msgid "Skins are stored locally for this offline profile. In-game rendering requires skin support on the instance."
+msgstr "Skins are stored locally for this offline profile. In-game rendering requires skin support on the instance."
+
+#: src/pages/skins/index.tsx:199
+#: src/pages/skins/index.tsx:249
+#: src/pages/skins/index.tsx:283
+msgid "Slim"
+msgstr "Slim"
+
+#: src/pages/play/index.tsx:332
 msgid "Start from a mod or modpack"
 msgstr "Start from a mod or modpack"
 
-#: src/pages/play/index.tsx:316
+#: src/pages/play/index.tsx:315
 msgid "Start from scratch by picking a loader and game version."
 msgstr "Start from scratch by picking a loader and game version."
 
@@ -531,16 +554,13 @@ msgstr "Switch language"
 msgid "The creation flow will start here."
 msgstr "The creation flow will start here."
 
-#: src/pages/settings/index.tsx:11
-#~ msgid "Tune the app and playback preferences."
-#~ msgstr "Tune the app and playback preferences."
-
-#: src/pages/play/index.tsx:344
+#: src/pages/play/index.tsx:343
 msgid "Upload a modpack"
 msgstr "Upload a modpack"
 
-#: src/pages/play/index.tsx:597
+#: src/pages/play/index.tsx:596
 #: src/pages/settings/index.tsx:133
+#: src/pages/skins/index.tsx:290
 msgid "Use"
 msgstr "Use"
 
@@ -549,8 +569,8 @@ msgstr "Use"
 msgid "Username"
 msgstr "Username"
 
-#: src/pages/play/index.tsx:80
-#: src/pages/play/index.tsx:419
+#: src/pages/play/index.tsx:79
+#: src/pages/play/index.tsx:408
 msgid "Vanilla"
 msgstr "Vanilla"
 
@@ -558,11 +578,11 @@ msgstr "Vanilla"
 msgid "Verse Box plays Minecraft offline with a local profile. No Microsoft account or password is required."
 msgstr "Verse Box plays Minecraft offline with a local profile. No Microsoft account or password is required."
 
-#: src/pages/marketplace/index.tsx:321
+#: src/pages/marketplace/index.tsx:311
 msgid "Versions"
 msgstr "Versions"
 
-#: src/pages/play/index.tsx:480
+#: src/pages/play/index.tsx:469
 #: src/pages/welcome/index.tsx:48
 msgid "Welcome to Verse Box"
 msgstr "Welcome to Verse Box"

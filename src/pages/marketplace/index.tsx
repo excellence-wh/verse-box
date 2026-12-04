@@ -1,10 +1,10 @@
 import { useLingui } from "@lingui/react/macro";
 import {
+  Check,
   Download,
   Layers,
   Package,
   Search,
-  Store,
 } from "lucide-react";
 import { Button, Dialog, Input, useToast } from "puxel";
 import { useCallback, useEffect, useState } from "react";
@@ -177,18 +177,6 @@ export function MarketplacePage() {
 
   return (
     <section className="marketplace-page">
-      <header className="marketplace-head">
-        <span className="marketplace-icon" aria-hidden="true">
-          <Store />
-        </span>
-        <div>
-          <h1 className="marketplace-title">{t`Marketplace`}</h1>
-          <p className="marketplace-description">
-            {t`Discover mods, resource packs, shaders and modpacks from Modrinth.`}
-          </p>
-        </div>
-      </header>
-
       <div className="marketplace-toolbar">
         <form className="marketplace-search" onSubmit={handleSearch}>
           <Input
@@ -345,6 +333,14 @@ export function MarketplacePage() {
                       <Button
                         size="sm"
                         variant={installed ? "ghost" : "primary"}
+                        icon
+                        aria-label={
+                          installed
+                            ? t`Installed`
+                            : installingVersionId === version.id
+                              ? t`Installing...`
+                              : t`Install`
+                        }
                         disabled={
                           Boolean(installBlockedReason) ||
                           installed ||
@@ -352,11 +348,7 @@ export function MarketplacePage() {
                         }
                         onClick={() => void handleInstall(version)}
                       >
-                        {installed
-                          ? t`Installed`
-                          : installingVersionId === version.id
-                            ? t`Installing...`
-                            : t`Install`}
+                        {installed ? <Check /> : <Download />}
                       </Button>
                     </li>
                   );

@@ -6,7 +6,6 @@ import {
   ChevronRight,
   Compass,
   Download,
-  FolderInput,
   Play,
   Plus,
   Search,
@@ -347,16 +346,6 @@ export function PlayPage() {
               <span className="play-option-badge">{t`Coming soon`}</span>
             </button>
 
-            <button type="button" className="play-option" onClick={showComingSoon}>
-              <span className="play-option-icon">
-                <FolderInput />
-              </span>
-              <span className="play-option-text">
-                <strong>{t`Import instance`}</strong>
-                <span>{t`Import an instance from Prism, CurseForge, or similar.`}</span>
-              </span>
-              <span className="play-option-badge">{t`Coming soon`}</span>
-            </button>
           </div>
         </div>
       ) : (
@@ -515,8 +504,15 @@ export function PlayPage() {
                   >
                     {t`Custom setup`}
                   </button>
-                  <button type="button" role="menuitem" onClick={showComingSoon}>
-                    {t`Import instance`}
+                  <button
+                    type="button"
+                    role="menuitem"
+                    onClick={() => {
+                      setIsMenuOpen(false);
+                      void navigate({ to: "/marketplace" });
+                    }}
+                  >
+                    {t`Browse marketplace`}
                   </button>
                 </div>
               </>
@@ -530,10 +526,13 @@ export function PlayPage() {
           </p>
 
           <div className="play-import">
-            <p className="play-import-prompt">{t`Escaping another launcher?`}</p>
-            <Button variant="secondary" onClick={showComingSoon}>
-              <Download />
-              {t`Import from launcher`}
+            <p className="play-import-prompt">{t`Looking for modpacks?`}</p>
+            <Button
+              variant="secondary"
+              onClick={() => void navigate({ to: "/marketplace" })}
+            >
+              <Compass />
+              {t`Browse marketplace`}
             </Button>
           </div>
         </section>
@@ -654,6 +653,7 @@ export function PlayPage() {
                       disabled={isInstalling}
                       onClick={() => void handleInstall(activeInstance.id)}
                     >
+                      <Download />
                       {isInstalling ? t`Installing...` : t`Install game files`}
                     </Button>
                     <p className="play-note">
