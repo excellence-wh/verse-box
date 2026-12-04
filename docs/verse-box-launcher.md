@@ -55,7 +55,7 @@ Verse Box 是一款像素风/复古风的 Minecraft 桌面启动器，面向 Win
 | Java 运行时管理         | Mojang JRE 自动下载已完成                     | `src-tauri/src/services/java_runtime.rs`                          |
 | 游戏启动                | 离线启动与日志收集已完成                      | `src-tauri/src/services/launch.rs`                                |
 | Mod / 整合包            | 待开发                                        | —                                                                 |
-| 皮肤管理                | 占位页                                        | `src/pages/skins/`                                                |
+| 皮肤管理                | 本地皮肤上传、预览与切换已完成                | `src/pages/skins/`、`src-tauri/src/services/profiles.rs`          |
 | 截图管理                | 占位页                                        | `src/pages/screenshot/`                                           |
 
 ## 4. 信息架构
@@ -206,6 +206,13 @@ Verse Box 是一款像素风/复古风的 Minecraft 桌面启动器，面向 Win
 - 上传本地 PNG 皮肤（64x64 / 64x32）
 - 切换经典 / 纤细模型
 - 离线模式使用本地皮肤
+
+当前实现：
+
+- 按离线档案保存多张本地 PNG 皮肤（64x64 / 64x32）。
+- 支持 Classic / Slim 模型选择与头像预览。
+- 选择结果写入档案的 `activeSkinId`。
+- 离线原版游戏内的皮肤渲染仍需要额外的皮肤支持；当前已完成存储、预览与选择。
 
 接口参考：
 

@@ -7,6 +7,21 @@ pub struct OfflineProfile {
     pub username: String,
     pub uuid: String,
     pub created_at: i64,
+    #[serde(default)]
+    pub skins: Vec<ProfileSkin>,
+    #[serde(default)]
+    pub active_skin_id: Option<String>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct ProfileSkin {
+    pub id: String,
+    pub name: String,
+    pub file_name: String,
+    pub model: String,
+    pub source: String,
+    pub created_at: i64,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]

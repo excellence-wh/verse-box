@@ -26,3 +26,41 @@ pub fn set_active_profile(
 ) -> Result<ProfileStore, AppError> {
     profiles::set_active(&app, profile_id.as_deref())
 }
+
+#[tauri::command]
+pub fn save_profile_skin(
+    app: AppHandle,
+    profile_id: String,
+    name: String,
+    model: String,
+    data: String,
+) -> Result<ProfileStore, AppError> {
+    profiles::save_skin(&app, &profile_id, &name, &model, &data)
+}
+
+#[tauri::command]
+pub fn read_profile_skin(
+    app: AppHandle,
+    profile_id: String,
+    skin_id: String,
+) -> Result<String, AppError> {
+    profiles::read_skin(&app, &profile_id, &skin_id)
+}
+
+#[tauri::command]
+pub fn set_active_profile_skin(
+    app: AppHandle,
+    profile_id: String,
+    skin_id: String,
+) -> Result<ProfileStore, AppError> {
+    profiles::set_active_skin(&app, &profile_id, &skin_id)
+}
+
+#[tauri::command]
+pub fn delete_profile_skin(
+    app: AppHandle,
+    profile_id: String,
+    skin_id: String,
+) -> Result<ProfileStore, AppError> {
+    profiles::delete_skin(&app, &profile_id, &skin_id)
+}

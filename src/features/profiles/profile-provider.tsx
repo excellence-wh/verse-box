@@ -2,9 +2,13 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import type { ReactNode } from "react";
 import {
   addOfflineProfile as addOfflineProfileRequest,
+  deleteProfileSkin as deleteProfileSkinRequest,
   fetchProfiles,
+  readProfileSkin as readProfileSkinRequest,
   removeProfile as removeProfileRequest,
+  saveProfileSkin as saveProfileSkinRequest,
   setActiveProfile as setActiveProfileRequest,
+  setActiveProfileSkin as setActiveProfileSkinRequest,
 } from "./api/profiles";
 import type { OfflineProfile, ProfileStore } from "./types";
 
@@ -15,6 +19,15 @@ interface ProfileContextValue {
   addOfflineProfile: (username: string) => Promise<void>;
   removeProfile: (profileId: string) => Promise<void>;
   setActiveProfile: (profileId: string | null) => Promise<void>;
+  saveProfileSkin: (
+    profileId: string,
+    name: string,
+    model: "classic" | "slim",
+    data: string,
+  ) => Promise<void>;
+  readProfileSkin: (profileId: string, skinId: string) => Promise<string>;
+  setActiveProfileSkin: (profileId: string, skinId: string) => Promise<void>;
+  deleteProfileSkin: (profileId: string, skinId: string) => Promise<void>;
 }
 
 const ProfileContext = createContext<ProfileContextValue | null>(null);
@@ -60,6 +73,36 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
     setStore(await setActiveProfileRequest(profileId));
   }, []);
 
+  const saveProfileSkin = useCallback(
+    async (
+      profileId: string,
+      name: string,
+      model: "classic" | "slim",
+      data: string,
+    ) => {
+      setStore(await saveProfileSkinRequest(profileId, name, model, data));
+    },
+    [],
+  );
+
+  const readProfileSkin = useCallback(async (profileId: string, skinId: string) => {
+    return readProfileSkinRequest(profileId, skinId);
+  }, []);
+
+  const setActiveProfileSkin = useCallback(
+    async (profileId: string, skinId: string) => {
+      setStore(await setActiveProfileSkinRequest(profileId, skinId));
+    },
+    [],
+  );
+
+  const deleteProfileSkin = useCallback(
+    async (profileId: string, skinId: string) => {
+      setStore(await deleteProfileSkinRequest(profileId, skinId));
+    },
+    [],
+  );
+
   const activeProfile = useMemo(
     () =>
       store.profiles.find((profile) => profile.id === store.activeProfileId) ??
@@ -75,8 +118,23 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
       addOfflineProfile,
       removeProfile,
       setActiveProfile,
+      saveProfileSkin,
+      readProfileSkin,
+      setActiveProfileSkin,
+      deleteProfileSkin,
     }),
-    [store.profiles, activeProfile, isLoading, addOfflineProfile, removeProfile, setActiveProfile],
+    [
+      store.profiles,
+      activeProfile,
+      isLoading,
+      addOfflineProfile,
+      removeProfile,
+      setActiveProfile,
+      saveProfileSkin,
+      readProfileSkin,
+      setActiveProfileSkin,
+      deleteProfileSkin,
+    ],
   );
 
   return <ProfileContext.Provider value={value}>{children}</ProfileContext.Provider>;

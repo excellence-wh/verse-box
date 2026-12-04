@@ -22,6 +22,7 @@
 - 离线启动原版 Minecraft，并实时收集游戏日志
 - Fabric 实例安装与离线启动
 - Marketplace：Modrinth 搜索、版本匹配、Fabric Mod 与资源包安装
+- 本地皮肤上传、预览与档案切换
 
 规划中：
 
@@ -29,7 +30,7 @@
 - Forge / NeoForge / Quilt 加载器支持
 - 光影与整合包安装
 - Marketplace 更新、卸载与依赖处理
-- 皮肤管理与截图管理
+- 截图管理
 - 自动更新与崩溃上报
 
 ## 技术栈
