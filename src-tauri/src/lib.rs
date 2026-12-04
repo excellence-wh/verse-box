@@ -4,6 +4,7 @@ mod domain;
 mod infra;
 mod services;
 mod state;
+mod tray;
 
 pub mod error;
 
@@ -14,6 +15,7 @@ pub fn run() {
         .plugin(tauri_plugin_opener::init())
         .setup(|app| {
             bootstrap::setup(app)?;
+            tray::setup(app)?;
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![

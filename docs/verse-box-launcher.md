@@ -44,6 +44,7 @@ Verse Box 是一款像素风/复古风的 Minecraft 桌面启动器，面向 Win
 | 启动 splash 窗口        | 已完成                                        | `public/splashscreen.html`、`src-tauri/src/lib.rs`                |
 | 主窗口延迟显示          | 已完成                                        | `src/lib/window-loader.ts`                                        |
 | 无边框标题栏 + 窗口控制 | 已完成                                        | `src/layouts/header/`、`src/components/windows-controls.tsx`      |
+| 系统托盘                | 已完成                                        | `src-tauri/src/tray.rs`、`src-tauri/icons/tray.png`               |
 | 侧边栏导航              | 已完成                                        | `src/layouts/sider-menu/`                                         |
 | 主题切换                | 已完成                                        | puxel `ThemeProvider` + `ThemeSwitcher`                           |
 | 文件路由                | 已完成                                        | `src/routes/`、`src/router.tsx`                                   |
