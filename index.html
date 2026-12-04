@@ -4,7 +4,32 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tauri + React + Typescript</title>
+    <title>verse-box</title>
+    <script>
+      (function () {
+        var themes = ["paper", "midnight", "arcade", "terminal"];
+        var theme = "paper";
+        try {
+          var stored = window.localStorage.getItem("puxel-theme");
+          if (themes.indexOf(stored) >= 0) theme = stored;
+        } catch (error) {}
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <style>
+      html {
+        background: #faf3e3;
+      }
+      html[data-theme="midnight"] {
+        background: #0f1115;
+      }
+      html[data-theme="arcade"] {
+        background: #171c48;
+      }
+      html[data-theme="terminal"] {
+        background: #060c06;
+      }
+    </style>
   </head>
 
   <body>

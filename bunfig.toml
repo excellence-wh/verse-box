@@ -1,0 +1,27 @@
+# Bun 全局运行
+logLevel = "info"
+env = true
+
+[lint]
+typeAware = true
+ignorePatterns = ["dist/", "node_modules/", "src-tauri/target/", "*.gen.ts"]
+
+[lint.rules]
+"no-console" = "warn"
+"eqeqeq" = ["error", "smart"]
+"@typescript-eslint/no-unused-vars" = ["warn", { argsIgnorePattern = "^_" }]
+
+[fmt]
+printWidth = 100
+semi = false
+singleQuote = true
+trailingComma = "es5"
+
+[install]
+registry = "https://registry.npmjs.org/"
+frozenLockfile = false
+ignoreScripts = false
+
+[run]
+noOrphans = true
+shell = "bun"

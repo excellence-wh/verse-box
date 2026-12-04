@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>verse-box</title>
+    <script>
+      (function () {
+        var themes = ["paper", "midnight", "arcade", "terminal"];
+        var theme = "paper";
+        try {
+          var stored = window.localStorage.getItem("puxel-theme");
+          if (themes.indexOf(stored) >= 0) theme = stored;
+        } catch (error) {}
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <style>
+      html,
+      [data-theme="paper"] {
+        color-scheme: light;
+        --px-bg: #faf3e3;
+        --px-surface: #fffdf5;
+        --px-ink: #16130d;
+        --px-ink-muted: #6b6455;
+        --px-border-color: #16130d;
+        --px-accent: #ffd23f;
+        --px-accent-ink: #16130d;
+        background: var(--px-bg);
+      }
+
+      [data-theme="midnight"] {
+        color-scheme: dark;
+        --px-bg: #0f1115;
+        --px-surface: #1a1d24;
+        --px-ink: #f2f0e9;
+        --px-ink-muted: #9a97a3;
+        --px-border-color: #f2f0e9;
+        --px-accent: #ffd23f;
+        --px-accent-ink: #16130d;
+      }
+
+      [data-theme="arcade"] {
+        color-scheme: dark;
+        --px-bg: #171c48;
+        --px-surface: #212a6b;
+        --px-ink: #ffffff;
+        --px-ink-muted: #9aa3e0;
+        --px-border-color: #ffffff;
+        --px-accent: #ff4245;
+        --px-accent-ink: #ffffff;
+      }
+
+      [data-theme="terminal"] {
+        color-scheme: dark;
+        --px-bg: #060c06;
+        --px-surface: #0a140a;
+        --px-ink: #33ff66;
+        --px-ink-muted: #1e9e44;
+        --px-border-color: #33ff66;
+        --px-accent: #33ff66;
+        --px-accent-ink: #060c06;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+        background: var(--px-bg);
+        color: var(--px-ink);
+        border: 2px solid var(--px-border-color);
+        font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", Consolas, monospace;
+        user-select: none;
+        cursor: default;
+      }
+
+      .splash {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .mark {
+        display: grid;
+        grid-template-columns: repeat(3, 8px);
+        grid-template-rows: repeat(3, 8px);
+        gap: 3px;
+        padding: 10px;
+        background: var(--px-surface);
+        border: 2px solid var(--px-border-color);
+        box-shadow: 4px 4px 0 var(--px-border-color);
+      }
+
+      .mark span {
+        background: var(--px-border-color);
+      }
+
+      .mark span:nth-child(5) {
+        background: var(--px-accent);
+        animation: blink 1s steps(2, end) infinite;
+      }
+
+      .title {
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        padding-left: 0.35em;
+      }
+
+      .progress {
+        display: flex;
+        gap: 3px;
+        width: 180px;
+        height: 8px;
+      }
+
+      .progress span {
+        flex: 1 1 0;
+        background: var(--px-border-color);
+        opacity: 0.15;
+        animation: sweep 1.1s steps(1, end) infinite;
+        animation-delay: calc(var(--i) * 70ms);
+      }
+
+      .hint {
+        font-size: 9px;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--px-ink-muted);
+        padding-left: 0.3em;
+      }
+
+      @keyframes blink {
+        50% {
+          opacity: 0.15;
+        }
+      }
+
+      @keyframes sweep {
+        0%,
+        55% {
+          opacity: 1;
+        }
+        56%,
+        100% {
+          opacity: 0.15;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .mark span:nth-child(5),
+        .progress span {
+          animation: none;
+        }
+
+        .progress span {
+          opacity: 0.6;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="splash" role="status" aria-live="polite" aria-label="Loading verse-box">
+      <div class="mark" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+      <div class="title">Verse Box</div>
+      <div class="progress" aria-hidden="true">
+        <span style="--i: 0"></span>
+        <span style="--i: 1"></span>
+        <span style="--i: 2"></span>
+        <span style="--i: 3"></span>
+        <span style="--i: 4"></span>
+        <span style="--i: 5"></span>
+        <span style="--i: 6"></span>
+        <span style="--i: 7"></span>
+        <span style="--i: 8"></span>
+      </div>
+      <div class="hint">Loading</div>
+    </div>
+  </body>
+</html>
