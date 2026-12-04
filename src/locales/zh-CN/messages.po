@@ -1,0 +1,584 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-04 13:53+0800\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: zh-CN\n"
+
+#: src/pages/settings/index.tsx:87
+#: src/pages/welcome/index.tsx:79
+msgid "3-16 characters, letters, numbers or underscores."
+msgstr "3-16 个字符，仅限字母、数字或下划线。"
+
+#: src/pages/play/index.tsx:446
+#: src/pages/welcome/index.tsx:101
+msgid "Back"
+msgstr "返回"
+
+#: src/pages/screenshot/index.tsx:11
+msgid "Capture and review moments from your sessions."
+msgstr "截取并查看游戏中的精彩瞬间。"
+
+#: src/pages/play/index.tsx:334
+msgid "Choose a project and we'll use its latest version."
+msgstr "选择一个项目，我们会使用它的最新版本。"
+
+#: src/pages/play/index.tsx:303
+msgid "Choose instance type"
+msgstr "选择实例类型"
+
+#: src/pages/play/index.tsx:386
+msgid "Choose the version to install."
+msgstr "选择要安装的版本。"
+
+#: src/components/windows-controls.tsx:105
+msgid "Close"
+msgstr "关闭"
+
+#: src/pages/play/index.tsx:507
+msgid "Close menu"
+msgstr "关闭菜单"
+
+#: src/pages/play/index.tsx:347
+#: src/pages/play/index.tsx:358
+msgid "Coming soon"
+msgstr "即将推出"
+
+#: src/pages/play/index.tsx:281
+msgid "Coming soon."
+msgstr "即将推出。"
+
+#: src/pages/new/index.tsx:11
+msgid "Create a new world, session or project."
+msgstr "创建新的世界、会话或项目。"
+
+#: src/pages/play/index.tsx:490
+msgid "Create an instance"
+msgstr "创建实例"
+
+#: src/pages/marketplace/index.tsx:309
+msgid "Create an instance before installing content."
+msgstr "安装内容前请先创建实例。"
+
+#: src/pages/marketplace/index.tsx:147
+msgid "Create an instance first."
+msgstr "请先创建实例。"
+
+#: src/pages/play/index.tsx:289
+#: src/pages/play/index.tsx:457
+#: src/pages/play/index.tsx:572
+msgid "Create instance"
+msgstr "创建实例"
+
+#: src/pages/play/index.tsx:689
+msgid "Create or select an instance to continue."
+msgstr "创建或选择一个实例以继续。"
+
+#: src/pages/welcome/index.tsx:108
+msgid "Create profile"
+msgstr "创建档案"
+
+#: src/pages/welcome/index.tsx:68
+msgid "Create your profile"
+msgstr "创建你的档案"
+
+#: src/pages/play/index.tsx:457
+#: src/pages/welcome/index.tsx:108
+msgid "Creating..."
+msgstr "创建中..."
+
+#: src/pages/play/index.tsx:289
+#: src/pages/play/index.tsx:315
+#: src/pages/play/index.tsx:516
+msgid "Custom setup"
+msgstr "自定义配置"
+
+#: src/pages/marketplace/index.tsx:189
+msgid "Discover mods, resource packs, shaders and modpacks from Modrinth."
+msgstr "从 Modrinth 发现 Mod、资源包、光影和整合包。"
+
+#: src/pages/marketplace/index.tsx:11
+#~ msgid "Discover worlds, packs and community creations."
+#~ msgstr "探索世界、整合包和社区作品。"
+
+#: src/pages/play/index.tsx:191
+msgid "Downloading assets..."
+msgstr "正在下载资源..."
+
+#: src/pages/play/index.tsx:183
+msgid "Downloading client..."
+msgstr "正在下载客户端..."
+
+#: src/pages/play/index.tsx:185
+msgid "Downloading Java runtime..."
+msgstr "正在下载 Java 运行时..."
+
+#: src/pages/play/index.tsx:189
+msgid "Downloading libraries..."
+msgstr "正在下载依赖库..."
+
+#: src/pages/marketplace/index.tsx:294
+msgid "downloads"
+msgstr "下载"
+
+#: src/pages/play/index.tsx:660
+msgid "Downloads Minecraft files from Mojang and verifies them."
+msgstr "从 Mojang 下载 Minecraft 文件并校验完整性。"
+
+#: src/pages/play/index.tsx:533
+msgid "Escaping another launcher?"
+msgstr "从其他启动器迁移？"
+
+#: src/pages/play/index.tsx:366
+#~ msgid "Example: 1.21.4"
+#~ msgstr "示例：1.21.4"
+
+#: src/pages/play/index.tsx:419
+#~ msgid "Fabric (coming soon)"
+#~ msgstr "Fabric（即将推出）"
+
+#: src/pages/marketplace/index.tsx:13
+#~ msgid "Featured drops, categories and search results will live here."
+#~ msgstr "精选内容、分类和搜索结果将在这里显示。"
+
+#: src/pages/play/index.tsx:193
+msgid "Finishing install..."
+msgstr "正在完成安装..."
+
+#: src/pages/play/index.tsx:422
+msgid "Forge (coming soon)"
+msgstr "Forge（即将推出）"
+
+#: src/pages/play/index.tsx:569
+msgid "Game instances"
+msgstr "游戏实例"
+
+#: src/pages/play/index.tsx:479
+#~ msgid "Game launch will unlock once version management is connected."
+#~ msgstr "版本管理接入后即可启动游戏。"
+
+#: src/pages/settings/index.tsx:13
+#~ msgid "General, appearance and launcher settings will live here."
+#~ msgstr "通用、外观和启动器设置将在这里显示。"
+
+#: src/pages/play/index.tsx:356
+msgid "Import an instance from Prism, CurseForge, or similar."
+msgstr "从 Prism、CurseForge 或类似启动器导入实例。"
+
+#: src/pages/play/index.tsx:536
+msgid "Import from launcher"
+msgstr "从启动器导入"
+
+#: src/pages/play/index.tsx:355
+#: src/pages/play/index.tsx:519
+msgid "Import instance"
+msgstr "导入实例"
+
+#: src/pages/marketplace/index.tsx:357
+msgid "Install"
+msgstr "安装"
+
+#: src/pages/play/index.tsx:345
+msgid "Install a modpack from an .mrpack file on your device."
+msgstr "从本机的 .mrpack 文件安装整合包。"
+
+#: src/pages/play/index.tsx:657
+msgid "Install game files"
+msgstr "安装游戏文件"
+
+#. placeholder {0}: activeInstance.name
+#. placeholder {1}: activeInstance.minecraftVersion
+#: src/pages/marketplace/index.tsx:308
+msgid "Install into {0} ({1})."
+msgstr "安装到 {0}（{1}）。"
+
+#: src/pages/marketplace/index.tsx:354
+#: src/pages/play/index.tsx:589
+msgid "Installed"
+msgstr "已安装"
+
+#. placeholder {0}: selected.title
+#: src/pages/marketplace/index.tsx:172
+msgid "Installed {0}"
+msgstr "已安装 {0}"
+
+#: src/pages/play/index.tsx:187
+msgid "Installing Fabric..."
+msgstr "正在安装 Fabric..."
+
+#: src/pages/marketplace/index.tsx:356
+#: src/pages/play/index.tsx:657
+msgid "Installing..."
+msgstr "安装中..."
+
+#: src/pages/play/index.tsx:368
+msgid "Instance name"
+msgstr "实例名称"
+
+#: src/pages/settings/index.tsx:156
+msgid "Language can be switched from the title bar. More launcher settings will live here."
+msgstr "可在标题栏切换语言。更多启动器设置将在这里显示。"
+
+#: src/pages/play/index.tsx:617
+msgid "Launch"
+msgstr "启动"
+
+#: src/pages/settings/index.tsx:154
+msgid "Launcher"
+msgstr "启动器"
+
+#: src/pages/play/index.tsx:674
+msgid "Launching..."
+msgstr "启动中..."
+
+#: src/pages/marketplace/index.tsx:268
+msgid "Load more"
+msgstr "加载更多"
+
+#: src/pages/play/index.tsx:412
+msgid "Loader"
+msgstr "加载器"
+
+#: src/pages/play/index.tsx:468
+msgid "Loading instances..."
+msgstr "正在加载实例..."
+
+#: src/pages/settings/index.tsx:111
+msgid "Loading profiles..."
+msgstr "正在加载档案..."
+
+#: src/pages/marketplace/index.tsx:230
+msgid "Loading projects..."
+msgstr "正在加载项目..."
+
+#: src/pages/marketplace/index.tsx:324
+#: src/pages/play/index.tsx:397
+msgid "Loading versions..."
+msgstr "正在加载版本列表..."
+
+#: src/pages/marketplace/index.tsx:268
+msgid "Loading..."
+msgstr "加载中..."
+
+#: src/layouts/sider-menu/index.tsx:117
+msgid "Main navigation"
+msgstr "主导航"
+
+#: src/pages/settings/index.tsx:65
+msgid "Manage offline profiles and launcher preferences."
+msgstr "管理离线档案和启动器偏好。"
+
+#: src/pages/play/index.tsx:555
+msgid "Manage your Minecraft instances and launch them offline."
+msgstr "管理 Minecraft 实例并离线启动。"
+
+#: src/layouts/sider-menu/index.tsx:60
+#: src/pages/marketplace/index.tsx:187
+msgid "Marketplace"
+msgstr "市场"
+
+#: src/components/windows-controls.tsx:96
+msgid "Maximize"
+msgstr "最大化"
+
+#: src/pages/play/index.tsx:382
+msgid "Minecraft version"
+msgstr "Minecraft 版本"
+
+#: src/components/windows-controls.tsx:88
+msgid "Minimize"
+msgstr "最小化"
+
+#: src/pages/marketplace/index.tsx:155
+msgid "Modpack installation is coming soon."
+msgstr "整合包安装即将推出。"
+
+#: src/pages/marketplace/index.tsx:53
+msgid "Modpacks"
+msgstr "整合包"
+
+#: src/pages/marketplace/index.tsx:50
+msgid "Mods"
+msgstr "Mod"
+
+#: src/pages/marketplace/index.tsx:149
+msgid "Mods require a Fabric instance."
+msgstr "Mod 需要 Fabric 实例。"
+
+#: src/pages/play/index.tsx:495
+msgid "More create options"
+msgstr "更多创建选项"
+
+#: src/pages/play/index.tsx:375
+msgid "My survival world"
+msgstr "我的生存世界"
+
+#: src/pages/play/index.tsx:425
+msgid "NeoForge (coming soon)"
+msgstr "NeoForge（即将推出）"
+
+#: src/layouts/sider-menu/index.tsx:66
+#: src/pages/new/index.tsx:10
+msgid "New"
+msgstr "新建"
+
+#: src/pages/marketplace/index.tsx:326
+msgid "No compatible versions found."
+msgstr "没有找到兼容版本。"
+
+#: src/pages/play/index.tsx:167
+#~ msgid "No instances yet. Create one above."
+#~ msgstr "还没有实例。在上方创建一个。"
+
+#: src/pages/settings/index.tsx:113
+msgid "No offline profiles yet."
+msgstr "还没有离线档案。"
+
+#: src/pages/play/index.tsx:113
+#~ msgid "No profiles yet. Save one above to play."
+#~ msgstr "还没有档案。在上方保存一个即可游玩。"
+
+#: src/pages/marketplace/index.tsx:232
+msgid "No projects found."
+msgstr "没有找到项目。"
+
+#: src/pages/play/index.tsx:589
+msgid "Not installed"
+msgstr "未安装"
+
+#. placeholder {0}: activeProfile?.username ?? username.trim()
+#: src/pages/welcome/index.tsx:122
+msgid "Offline profile {0} has been created."
+msgstr "离线档案 {0} 已创建。"
+
+#: src/pages/settings/index.tsx:78
+msgid "Offline profiles"
+msgstr "离线档案"
+
+#: src/pages/play/index.tsx:302
+msgid "or"
+msgstr "或"
+
+#: src/pages/skins/index.tsx:11
+msgid "Pick a look before you jump in."
+msgstr "进入游戏前选择一个外观。"
+
+#: src/pages/welcome/index.tsx:70
+msgid "Pick the username you want to use in offline Minecraft."
+msgstr "选择你在离线 Minecraft 中使用的用户名。"
+
+#: src/layouts/sider-menu/index.tsx:58
+#: src/pages/play/index.tsx:553
+msgid "Play"
+msgstr "开始游戏"
+
+#: src/pages/play/index.tsx:65
+#~ msgid "Play Minecraft offline with a local profile. No sign-in required."
+#~ msgstr "使用本地档案离线游玩 Minecraft，无需登录。"
+
+#: src/pages/play/index.tsx:675
+msgid "Play offline"
+msgstr "离线游玩"
+
+#: src/pages/play/index.tsx:527
+msgid "Press <0>N</0> to quick create an instance"
+msgstr "按 <0>N</0> 快速创建实例"
+
+#. placeholder {0}: activeProfile.username
+#: src/pages/play/index.tsx:628
+msgid "Profile: {0}"
+msgstr "档案：{0}"
+
+#: src/pages/welcome/index.tsx:54
+msgid "Profiles are stored on this device only."
+msgstr "档案仅保存在本机。"
+
+#: src/pages/marketplace/index.tsx:276
+msgid "Project"
+msgstr "项目"
+
+#: src/pages/play/index.tsx:428
+msgid "Quilt (coming soon)"
+msgstr "Quilt（即将推出）"
+
+#: src/pages/play/index.tsx:481
+msgid "Ready to start playing?"
+msgstr "准备好开始游戏了吗？"
+
+#. placeholder {0}: instance.name
+#. placeholder {0}: profile.username
+#: src/pages/play/index.tsx:604
+#: src/pages/settings/index.tsx:140
+msgid "Remove {0}"
+msgstr "删除 {0}"
+
+#: src/pages/play/index.tsx:678
+msgid "Requires a compatible Java runtime."
+msgstr "需要兼容的 Java 运行时。"
+
+#: src/pages/play/index.tsx:181
+msgid "Resolving version..."
+msgstr "正在解析版本..."
+
+#: src/pages/marketplace/index.tsx:51
+msgid "Resource packs"
+msgstr "资源包"
+
+#: src/components/windows-controls.tsx:96
+msgid "Restore"
+msgstr "还原"
+
+#: src/pages/play/index.tsx:409
+msgid "Retry"
+msgstr "重试"
+
+#: src/pages/play/index.tsx:672
+msgid "Running"
+msgstr "运行中"
+
+#: src/pages/play/index.tsx:171
+#~ msgid "Save or select an offline profile to continue."
+#~ msgstr "保存或选择一个离线档案以继续。"
+
+#: src/pages/settings/index.tsx:106
+msgid "Save profile"
+msgstr "保存档案"
+
+#: src/pages/settings/index.tsx:106
+msgid "Saving..."
+msgstr "保存中..."
+
+#: src/layouts/sider-menu/index.tsx:64
+#: src/pages/screenshot/index.tsx:10
+msgid "Screenshot"
+msgstr "截图"
+
+#: src/pages/marketplace/index.tsx:218
+msgid "Search"
+msgstr "搜索"
+
+#: src/pages/marketplace/index.tsx:215
+msgid "Search Modrinth..."
+msgstr "搜索 Modrinth..."
+
+#: src/pages/play/index.tsx:298
+msgid "Search mods, modpacks, and more..."
+msgstr "搜索 Mod、整合包等..."
+
+#: src/layouts/sider-menu/index.tsx:134
+msgid "Secondary navigation"
+msgstr "次级导航"
+
+#: src/pages/play/index.tsx:397
+msgid "Select a version"
+msgstr "选择一个版本"
+
+#: src/pages/play/index.tsx:594
+#: src/pages/settings/index.tsx:130
+msgid "Selected"
+msgstr "已选择"
+
+#: src/pages/welcome/index.tsx:58
+msgid "Set up offline profile"
+msgstr "设置离线档案"
+
+#: src/layouts/sider-menu/footer.tsx:14
+#: src/layouts/sider-menu/index.tsx:68
+#: src/pages/settings/index.tsx:63
+msgid "Settings"
+msgstr "设置"
+
+#: src/pages/marketplace/index.tsx:152
+msgid "Shader installation is coming soon."
+msgstr "光影安装即将推出。"
+
+#: src/pages/marketplace/index.tsx:52
+msgid "Shaders"
+msgstr "光影"
+
+#: src/pages/skins/index.tsx:13
+msgid "Skin previews, outfits and unlocked cosmetics will live here."
+msgstr "皮肤预览、套装和已解锁的外观将在这里显示。"
+
+#: src/layouts/sider-menu/index.tsx:62
+#: src/pages/skins/index.tsx:10
+msgid "Skin selector"
+msgstr "皮肤选择"
+
+#: src/pages/play/index.tsx:333
+msgid "Start from a mod or modpack"
+msgstr "从 Mod 或整合包开始"
+
+#: src/pages/play/index.tsx:316
+msgid "Start from scratch by picking a loader and game version."
+msgstr "从零开始，选择加载器和游戏版本。"
+
+#: src/pages/welcome/index.tsx:131
+msgid "Start playing"
+msgstr "开始游玩"
+
+#: src/pages/welcome/index.tsx:41
+msgid "Step {step} of 3"
+msgstr "第 {step} 步，共 3 步"
+
+#: src/components/locale-switcher.tsx:10
+msgid "Switch language"
+msgstr "切换语言"
+
+#: src/pages/new/index.tsx:13
+msgid "The creation flow will start here."
+msgstr "创建流程将在这里开始。"
+
+#: src/pages/settings/index.tsx:11
+#~ msgid "Tune the app and playback preferences."
+#~ msgstr "调整应用和游戏偏好。"
+
+#: src/pages/play/index.tsx:344
+msgid "Upload a modpack"
+msgstr "上传整合包"
+
+#: src/pages/play/index.tsx:597
+#: src/pages/settings/index.tsx:133
+msgid "Use"
+msgstr "使用"
+
+#: src/pages/settings/index.tsx:86
+#: src/pages/welcome/index.tsx:78
+msgid "Username"
+msgstr "用户名"
+
+#: src/pages/play/index.tsx:80
+#: src/pages/play/index.tsx:419
+msgid "Vanilla"
+msgstr "原版"
+
+#: src/pages/welcome/index.tsx:50
+msgid "Verse Box plays Minecraft offline with a local profile. No Microsoft account or password is required."
+msgstr "Verse Box 使用本地档案离线运行 Minecraft，无需 Microsoft 账号或密码。"
+
+#: src/pages/marketplace/index.tsx:321
+msgid "Versions"
+msgstr "版本"
+
+#: src/pages/play/index.tsx:480
+#: src/pages/welcome/index.tsx:48
+msgid "Welcome to Verse Box"
+msgstr "欢迎使用 Verse Box"
+
+#: src/pages/welcome/index.tsx:55
+msgid "You can add or switch profiles later from the Play page."
+msgstr "之后可以在“开始游戏”页面添加或切换档案。"
+
+#: src/pages/welcome/index.tsx:120
+msgid "You're ready to play"
+msgstr "可以开始游玩了"
+
+#: src/pages/screenshot/index.tsx:13
+msgid "Your screenshot gallery and capture actions will live here."
+msgstr "你的截图画廊和截图操作将在这里显示。"
+
+#: src/pages/welcome/index.tsx:53
+msgid "Your username is used to generate the offline UUID."
+msgstr "用户名用于生成离线 UUID。"
