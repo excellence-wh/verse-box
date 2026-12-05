@@ -61,6 +61,16 @@
   line-height: 1.5;
 }
 
+.marketplace-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--px-space-2);
+  margin: 0;
+  color: var(--px-ink-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
 .marketplace-error {
   margin: 0;
   padding: var(--px-space-2) var(--px-space-3);
@@ -111,6 +121,28 @@
   overflow: hidden;
   background: var(--px-bg);
   border: var(--px-border-w-thin) solid var(--px-border-color);
+}
+
+.marketplace-icon-view {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.marketplace-icon-view > img,
+.marketplace-icon-view > .marketplace-icon-spinner {
+  grid-area: 1 / 1;
+}
+
+.marketplace-icon-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.marketplace-icon-image--pending {
+  opacity: 0;
 }
 
 .marketplace-card-icon img,

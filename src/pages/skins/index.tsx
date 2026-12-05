@@ -8,51 +8,9 @@ import {
   useProfiles,
   type ProfileSkin,
 } from "@/features/profiles";
+import { SkinHead, SkinMarket } from "@/features/skins";
+import { arrayBufferToBase64 } from "@/lib/base64";
 import "./skins-page.css";
-
-function arrayBufferToBase64(buffer: ArrayBuffer): string {
-  const bytes = new Uint8Array(buffer);
-  let binary = "";
-  const chunkSize = 0x8000;
-
-  for (let index = 0; index < bytes.length; index += chunkSize) {
-    binary += String.fromCharCode(...bytes.subarray(index, index + chunkSize));
-  }
-
-  return btoa(binary);
-}
-
-function SkinHead({
-  dataUrl,
-  size = 64,
-}: {
-  dataUrl?: string;
-  size?: number;
-}) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    const context = canvas?.getContext("2d");
-    if (!canvas || !context) return;
-
-    context.clearRect(0, 0, size, size);
-    if (!dataUrl) return;
-
-    const image = new Image();
-    image.onload = () => {
-      context.imageSmoothingEnabled = false;
-      context.clearRect(0, 0, size, size);
-      context.drawImage(image, 8, 8, 8, 8, 0, 0, size, size);
-      if (image.height >= 64) {
-        context.drawImage(image, 40, 8, 8, 8, 0, 0, size, size);
-      }
-    };
-    image.src = dataUrl;
-  }, [dataUrl, size]);
-
-  return <canvas ref={canvasRef} width={size} height={size} className="skin-head" />;
-}
 
 export function SkinSelectorPage() {
   const { t } = useLingui();
@@ -188,7 +146,7 @@ export function SkinSelectorPage() {
           <h2 className="skins-card-title">{t`Current skin`}</h2>
           <div className="skins-current">
             <SkinHead
-              dataUrl={activeSkin ? skinData[activeSkin.id] : undefined}
+              src={activeSkin ? skinData[activeSkin.id] : undefined}
               size={96}
             />
             <div>
@@ -277,7 +235,7 @@ export function SkinSelectorPage() {
                   key={skin.id}
                   className={`skins-item${isActive ? " skins-item--active" : ""}`}
                 >
-                  <SkinHead dataUrl={skinData[skin.id]} size={48} />
+                  <SkinHead src={skinData[skin.id]} size={48} />
                   <div className="skins-item-info">
                     <strong>{skin.name}</strong>
                     <span>{skin.model === "slim" ? t`Slim` : t`Classic`}</span>
@@ -306,6 +264,8 @@ export function SkinSelectorPage() {
           </ul>
         )}
       </section>
+
+      <SkinMarket />
     </section>
   );
 }

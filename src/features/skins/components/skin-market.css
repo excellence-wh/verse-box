@@ -1,0 +1,155 @@
+.skin-market {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-space-3);
+  padding: var(--px-space-4);
+  background: var(--px-surface);
+  border: var(--px-border-w) solid var(--px-border-color);
+}
+
+.skin-market-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--px-space-4);
+}
+
+.skin-market-title {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.skin-market-note {
+  margin: 0;
+  color: var(--px-ink-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.skin-market-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--px-space-2);
+  margin: 0;
+  color: var(--px-ink-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.skin-market-search {
+  display: flex;
+  gap: var(--px-space-2);
+}
+
+.skin-market-search .px-input {
+  flex: 1 1 auto;
+}
+
+.skin-market-search .px-btn {
+  flex: 0 0 auto;
+}
+
+.skin-market-error {
+  margin: 0;
+  padding: var(--px-space-2) var(--px-space-3);
+  border: var(--px-border-w-thin) solid var(--px-danger);
+  color: var(--px-danger);
+  font-size: 12px;
+}
+
+.skin-market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: var(--px-space-3);
+}
+
+.skin-market-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--px-space-2);
+  padding: var(--px-space-3) var(--px-space-2);
+  background: var(--px-bg);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+  color: var(--px-ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.skin-market-card:hover {
+  background: var(--px-surface-2);
+  border-color: var(--px-accent);
+}
+
+.skin-market-card .skin-body {
+  width: auto;
+  height: 64px;
+}
+
+.skin-market-card-name {
+  max-width: 100%;
+  overflow: hidden;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.skin-market-card-meta {
+  color: var(--px-ink-muted);
+  font-size: 10px;
+}
+
+.skin-market-dialog {
+  width: min(560px, calc(100vw - 32px)) !important;
+  max-width: min(560px, calc(100vw - 32px)) !important;
+}
+
+.skin-market-detail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--px-space-4);
+}
+
+.skin-market-preview {
+  display: grid;
+  place-items: center;
+  padding: var(--px-space-3);
+  background: var(--px-bg);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+}
+
+.skin-market-fields {
+  display: flex;
+  flex: 1 1 240px;
+  flex-direction: column;
+  gap: var(--px-space-3);
+  min-width: 0;
+}
+
+.skin-market-fields .px-input,
+.skin-market-fields .px-select {
+  width: 100%;
+}
+
+.skin-market-credit {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 4px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--px-ink-muted);
+  font: inherit;
+  font-size: 11px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.skin-market-credit svg {
+  width: 12px;
+  height: 12px;
+}

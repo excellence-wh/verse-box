@@ -1,0 +1,7 @@
+.skin-head {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+  background: var(--px-bg);
+}

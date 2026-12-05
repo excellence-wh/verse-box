@@ -69,6 +69,49 @@ pub fn download_file(
     Ok(())
 }
 
+pub fn download_bytes(
+    client: &reqwest::blocking::Client,
+    url: &str,
+    max_bytes: u64,
+) -> Result<Vec<u8>, AppError> {
+    let mut response = client
+        .get(url)
+        .send()
+        .map_err(|error| AppError::new("DOWNLOAD", format!("{url}: {error}")))?
+        .error_for_status()
+        .map_err(|error| AppError::new("DOWNLOAD", format!("{url}: {error}")))?;
+
+    if let Some(length) = response.content_length()
+        && length > max_bytes
+    {
+        return Err(AppError::new(
+            "DOWNLOAD_SIZE",
+            format!("{url} exceeds the maximum allowed size."),
+        ));
+    }
+
+    let mut bytes = Vec::new();
+    let mut buffer = [0u8; 16 * 1024];
+
+    loop {
+        let read = response
+            .read(&mut buffer)
+            .map_err(|error| AppError::new("DOWNLOAD", error.to_string()))?;
+        if read == 0 {
+            break;
+        }
+        if bytes.len() as u64 + read as u64 > max_bytes {
+            return Err(AppError::new(
+                "DOWNLOAD_SIZE",
+                format!("{url} exceeds the maximum allowed size."),
+            ));
+        }
+        bytes.extend_from_slice(&buffer[..read]);
+    }
+
+    Ok(bytes)
+}
+
 pub fn file_sha1(path: &Path) -> Result<String, AppError> {
     let mut file =
         File::open(path).map_err(|error| AppError::new("HASH_READ", error.to_string()))?;

@@ -34,8 +34,16 @@ pub fn save_profile_skin(
     name: String,
     model: String,
     data: String,
+    source: Option<String>,
 ) -> Result<ProfileStore, AppError> {
-    profiles::save_skin(&app, &profile_id, &name, &model, &data)
+    profiles::save_skin(
+        &app,
+        &profile_id,
+        &name,
+        &model,
+        &data,
+        source.as_deref().unwrap_or("local"),
+    )
 }
 
 #[tauri::command]

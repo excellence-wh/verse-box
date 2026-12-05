@@ -38,7 +38,9 @@ pub fn run() {
             commands::marketplace::search_marketplace,
             commands::marketplace::get_marketplace_project,
             commands::marketplace::get_marketplace_versions,
-            commands::marketplace::install_marketplace_version
+            commands::marketplace::install_marketplace_version,
+            commands::skins::list_market_skins,
+            commands::skins::download_market_skin
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

@@ -87,6 +87,12 @@
   line-height: 1.6;
 }
 
+.play-inline-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--px-space-1);
+}
+
 .play-form {
   display: flex;
   flex-direction: column;

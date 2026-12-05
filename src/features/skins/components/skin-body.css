@@ -1,0 +1,29 @@
+.skin-body {
+  display: block;
+  image-rendering: pixelated;
+}
+
+.skin-body-frame {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+}
+
+.skin-body-frame > .skin-body {
+  grid-area: 1 / 1;
+}
+
+.skin-body-frame > .skin-body-spinner {
+  grid-area: 1 / 1;
+  color: var(--px-accent);
+}
+
+.skin-body-frame > .skin-body-error {
+  grid-area: 1 / 1;
+  padding: 2px;
+  overflow: hidden;
+  color: var(--px-ink-muted);
+  font-size: 9px;
+  text-align: center;
+  word-break: break-word;
+}

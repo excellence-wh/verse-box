@@ -12,7 +12,7 @@ import {
   Trash2,
   Upload,
 } from "lucide-react";
-import { Button, Dialog, Field, Input, Select, useToast } from "puxel";
+import { Button, Dialog, Field, Input, Select, Spinner, useToast } from "puxel";
 import { useCallback, useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import {
@@ -370,9 +370,16 @@ export function PlayPage() {
           <Field
             label={t`Minecraft version`}
             hint={
-              versionsError
-                ? versionsError
-                : t`Choose the version to install.`
+              isLoadingVersions ? (
+                <span className="play-inline-status">
+                  <Spinner size="sm" />
+                  {t`Loading versions...`}
+                </span>
+              ) : versionsError ? (
+                versionsError
+              ) : (
+                t`Choose the version to install.`
+              )
             }
           >
             {(fieldProps) => (
@@ -653,7 +660,7 @@ export function PlayPage() {
                       disabled={isInstalling}
                       onClick={() => void handleInstall(activeInstance.id)}
                     >
-                      <Download />
+                      {isInstalling ? <Spinner size="sm" /> : <Download />}
                       {isInstalling ? t`Installing...` : t`Install game files`}
                     </Button>
                     <p className="play-note">
@@ -668,11 +675,16 @@ export function PlayPage() {
                       disabled={isRunning || isLaunching}
                       onClick={() => void handleLaunch(activeInstance.id)}
                     >
-                      {isRunning
-                        ? t`Running`
-                        : isLaunching
-                          ? t`Launching...`
-                          : t`Play offline`}
+                      {isRunning ? (
+                        t`Running`
+                      ) : isLaunching ? (
+                        <>
+                          <Spinner size="sm" />
+                          {t`Launching...`}
+                        </>
+                      ) : (
+                        t`Play offline`
+                      )}
                     </Button>
                     <p className="play-note">
                       {t`Requires a compatible Java runtime.`}

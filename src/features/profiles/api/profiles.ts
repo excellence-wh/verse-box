@@ -1,5 +1,10 @@
 import { invoke, isTauri } from "@tauri-apps/api/core";
-import type { OfflineProfile, ProfileSkin, ProfileStore } from "../types";
+import type {
+  OfflineProfile,
+  ProfileSkin,
+  ProfileSkinSource,
+  ProfileStore,
+} from "../types";
 
 const STORAGE_KEY = "verse-box.profiles";
 const SKIN_DATA_KEY = "verse-box.skin-data";
@@ -124,6 +129,7 @@ export async function saveProfileSkin(
   name: string,
   model: "classic" | "slim",
   data: string,
+  source: ProfileSkinSource = "local",
 ): Promise<ProfileStore> {
   if (!isTauri()) {
     const store = readLocal();
@@ -135,7 +141,7 @@ export async function saveProfileSkin(
       name: name.trim() || "Skin",
       fileName: "",
       model,
-      source: "local",
+      source,
       createdAt: Date.now(),
     };
     profile.skins = [...profile.skins, skin];
@@ -153,6 +159,7 @@ export async function saveProfileSkin(
     name,
     model,
     data,
+    source,
   });
 }
 

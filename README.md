@@ -23,7 +23,9 @@
 - 离线启动原版 Minecraft，并实时收集游戏日志
 - Fabric 实例安装与离线启动
 - Marketplace：Modrinth 搜索、版本匹配、Fabric Mod 与资源包安装
+- 皮肤市场：从 MineSkin 搜索、预览并导入公开皮肤
 - 本地皮肤上传、预览与档案切换
+- 种子大全：按分类筛选、搜索并一键复制 Java 版种子
 
 规划中：
 
@@ -33,6 +35,8 @@
 - Marketplace 更新、卸载与依赖处理
 - 截图管理
 - 自动更新与崩溃上报
+
+> 皮肤市场数据来自 [MineSkin](https://mineskin.org) 的公开皮肤 API（MIT 开源项目）。
 
 ## 技术栈
 

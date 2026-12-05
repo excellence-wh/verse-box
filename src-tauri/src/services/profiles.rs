@@ -91,6 +91,7 @@ pub fn save_skin(
     name: &str,
     model: &str,
     data_base64: &str,
+    source: &str,
 ) -> Result<ProfileStore, AppError> {
     let bytes = STANDARD
         .decode(data_base64)
@@ -99,6 +100,10 @@ pub fn save_skin(
 
     if model != "classic" && model != "slim" {
         return Err(AppError::new("SKIN_MODEL", "Unsupported skin model."));
+    }
+
+    if source != "local" && source != "mineskin" {
+        return Err(AppError::new("SKIN_SOURCE", "Unsupported skin source."));
     }
 
     let name = name.trim();
@@ -130,7 +135,7 @@ pub fn save_skin(
         name: name.to_string(),
         file_name,
         model: model.to_string(),
-        source: "local".to_string(),
+        source: source.to_string(),
         created_at: now_millis(),
     };
 
@@ -232,7 +237,7 @@ fn skin_directory(app: &AppHandle, profile_id: &str) -> Result<PathBuf, AppError
     Ok(directory)
 }
 
-fn validate_skin_png(bytes: &[u8]) -> Result<(), AppError> {
+pub(crate) fn validate_skin_png(bytes: &[u8]) -> Result<(), AppError> {
     const PNG_SIGNATURE: [u8; 8] = [137, 80, 78, 71, 13, 10, 26, 10];
 
     if bytes.len() < 24 || bytes[..8] != PNG_SIGNATURE {

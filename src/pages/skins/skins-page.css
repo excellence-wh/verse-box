@@ -88,14 +88,6 @@
   font-size: 11px;
 }
 
-.skin-head {
-  width: 64px;
-  height: 64px;
-  image-rendering: pixelated;
-  border: var(--px-border-w-thin) solid var(--px-border-color);
-  background: var(--px-bg);
-}
-
 .skins-current .skin-head {
   width: 96px;
   height: 96px;

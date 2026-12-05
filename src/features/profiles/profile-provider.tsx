@@ -10,7 +10,11 @@ import {
   setActiveProfile as setActiveProfileRequest,
   setActiveProfileSkin as setActiveProfileSkinRequest,
 } from "./api/profiles";
-import type { OfflineProfile, ProfileStore } from "./types";
+import type {
+  OfflineProfile,
+  ProfileSkinSource,
+  ProfileStore,
+} from "./types";
 
 interface ProfileContextValue {
   profiles: OfflineProfile[];
@@ -24,6 +28,7 @@ interface ProfileContextValue {
     name: string,
     model: "classic" | "slim",
     data: string,
+    source?: ProfileSkinSource,
   ) => Promise<void>;
   readProfileSkin: (profileId: string, skinId: string) => Promise<string>;
   setActiveProfileSkin: (profileId: string, skinId: string) => Promise<void>;
@@ -79,8 +84,11 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
       name: string,
       model: "classic" | "slim",
       data: string,
+      source: ProfileSkinSource = "local",
     ) => {
-      setStore(await saveProfileSkinRequest(profileId, name, model, data));
+      setStore(
+        await saveProfileSkinRequest(profileId, name, model, data, source),
+      );
     },
     [],
   );

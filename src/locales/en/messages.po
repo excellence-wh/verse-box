@@ -12,25 +12,105 @@ msgstr ""
 msgid "3-16 characters, letters, numbers or underscores."
 msgstr "3-16 characters, letters, numbers or underscores."
 
-#: src/pages/skins/index.tsx:211
+#: src/features/seeds/data.ts:186
+msgid "A long-running community classic; terrain and structures vary by version."
+msgstr "A long-running community classic; terrain and structures vary by version."
+
+#: src/features/seeds/data.ts:88
+msgid "A mushroom fields island is visible from spawn, with four biomes within 500 blocks."
+msgstr "A mushroom fields island is visible from spawn, with four biomes within 500 blocks."
+
+#: src/features/seeds/data.ts:106
+msgid "A pale garden valley with a woodland mansion at (200, 80, 200)."
+msgstr "A pale garden valley with a woodland mansion at (200, 80, 200)."
+
+#: src/features/seeds/data.ts:52
+msgid "A plains village and ruined portal share the shore at spawn, with two more villages and an ancient city nearby."
+msgstr "A plains village and ruined portal share the shore at spawn, with two more villages and an ancient city nearby."
+
+#: src/features/seeds/data.ts:34
+msgid "A plains, savanna and forest village are all visible from spawn."
+msgstr "A plains, savanna and forest village are all visible from spawn."
+
+#: src/features/seeds/data.ts:151
+msgid "A village on a mesa island with four biomes close together."
+msgstr "A village on a mesa island with four biomes close together."
+
+#: src/features/seeds/data.ts:70
+msgid "A village spreads across a deep lake in a cherry grove valley, with a mushroom island near (-588, -20)."
+msgstr "A village spreads across a deep lake in a cherry grove valley, with a mushroom island near (-588, -20)."
+
+#: src/features/seeds/data.ts:142
+msgid "A village surrounded by ice spikes, with a pillager outpost nearby and two allays to rescue."
+msgstr "A village surrounded by ice spikes, with a pillager outpost nearby and two allays to rescue."
+
+#: src/pages/skins/index.tsx:169
 msgid "Add a skin"
 msgstr "Add a skin"
 
-#: src/pages/play/index.tsx:435
+#: src/features/skins/components/skin-market.tsx:303
+msgid "Add to profile"
+msgstr "Add to profile"
+
+#: src/features/skins/components/skin-market.tsx:300
+msgid "Adding..."
+msgstr "Adding..."
+
+#: src/features/seeds/categories.ts:9
+msgid "All"
+msgstr "All"
+
+#: src/features/seeds/data.ts:160
+msgid "An abandoned village sits at the bottom of a desert sinkhole."
+msgstr "An abandoned village sits at the bottom of a desert sinkhole."
+
+#: src/features/seeds/data.ts:97
+msgid "An ancient city lies directly beneath spawn; walk east to find the cave entrance."
+msgstr "An ancient city lies directly beneath spawn; walk east to find the cave entrance."
+
+#: src/features/seeds/data.ts:96
+msgid "Ancient city under spawn"
+msgstr "Ancient city under spawn"
+
+#: src/features/seeds/components/seed-directory.tsx:143
+msgid "At spawn"
+msgstr "At spawn"
+
+#: src/pages/play/index.tsx:442
 #: src/pages/welcome/index.tsx:101
 msgid "Back"
 msgstr "Back"
 
-#: src/pages/play/index.tsx:515
-#: src/pages/play/index.tsx:535
+#: src/pages/play/index.tsx:522
+#: src/pages/play/index.tsx:542
 msgid "Browse marketplace"
 msgstr "Browse marketplace"
+
+#: src/features/skins/components/skin-market.tsx:153
+msgid "Browse public skins from the open-source MineSkin gallery."
+msgstr "Browse public skins from the open-source MineSkin gallery."
 
 #: src/pages/screenshot/index.tsx:11
 msgid "Capture and review moments from your sessions."
 msgstr "Capture and review moments from your sessions."
 
-#: src/pages/skins/index.tsx:125
+#: src/features/seeds/data.ts:168
+msgid "Cherry grove and mansion"
+msgstr "Cherry grove and mansion"
+
+#: src/features/seeds/data.ts:177
+msgid "Cherry groves in every direction"
+msgstr "Cherry groves in every direction"
+
+#: src/features/seeds/data.ts:169
+msgid "Cherry groves stretch around spawn with a woodland mansion about 400 blocks away."
+msgstr "Cherry groves stretch around spawn with a woodland mansion about 400 blocks away."
+
+#: src/features/seeds/data.ts:79
+msgid "Cherry groves, villages and two mushroom islands near spawn, surrounded by trial chambers and ocean monuments."
+msgstr "Cherry groves, villages and two mushroom islands near spawn, surrounded by trial chambers and ocean monuments."
+
+#: src/pages/skins/index.tsx:83
 msgid "Choose a PNG skin first."
 msgstr "Choose a PNG skin first."
 
@@ -42,25 +122,30 @@ msgstr "Choose a project and we'll use its latest version."
 msgid "Choose instance type"
 msgstr "Choose instance type"
 
-#: src/pages/skins/index.tsx:226
+#: src/pages/skins/index.tsx:184
 msgid "Choose PNG"
 msgstr "Choose PNG"
 
-#: src/pages/play/index.tsx:375
+#: src/pages/play/index.tsx:381
 msgid "Choose the version to install."
 msgstr "Choose the version to install."
 
-#: src/pages/skins/index.tsx:200
-#: src/pages/skins/index.tsx:248
-#: src/pages/skins/index.tsx:283
+#: src/features/skins/components/skin-market.tsx:281
+#: src/pages/skins/index.tsx:158
+#: src/pages/skins/index.tsx:206
+#: src/pages/skins/index.tsx:241
 msgid "Classic"
 msgstr "Classic"
+
+#: src/features/seeds/categories.ts:14
+msgid "Classics"
+msgstr "Classics"
 
 #: src/components/windows-controls.tsx:105
 msgid "Close"
 msgstr "Close"
 
-#: src/pages/play/index.tsx:496
+#: src/pages/play/index.tsx:503
 msgid "Close menu"
 msgstr "Close menu"
 
@@ -72,33 +157,52 @@ msgstr "Coming soon"
 msgid "Coming soon."
 msgstr "Coming soon."
 
+#: src/features/seeds/components/seed-directory.tsx:147
+msgid "Coordinates"
+msgstr "Coordinates"
+
+#: src/features/seeds/components/seed-directory.tsx:65
+msgid "Coordinates without a Y value are listed as (x, z)."
+msgstr "Coordinates without a Y value are listed as (x, z)."
+
+#: src/features/seeds/components/seed-directory.tsx:119
+msgid "Copied"
+msgstr "Copied"
+
+#. placeholder {0}: seed.seed
+#: src/features/seeds/components/seed-directory.tsx:119
+#: src/features/seeds/components/seed-directory.tsx:130
+msgid "Copy seed {0}"
+msgstr "Copy seed {0}"
+
 #: src/pages/new/index.tsx:11
 msgid "Create a new world, session or project."
 msgstr "Create a new world, session or project."
 
-#: src/pages/play/index.tsx:479
+#: src/pages/play/index.tsx:486
 msgid "Create an instance"
 msgstr "Create an instance"
 
-#: src/pages/marketplace/index.tsx:299
+#: src/pages/marketplace/index.tsx:370
 msgid "Create an instance before installing content."
 msgstr "Create an instance before installing content."
 
-#: src/pages/marketplace/index.tsx:145
+#: src/pages/marketplace/index.tsx:202
 msgid "Create an instance first."
 msgstr "Create an instance first."
 
-#: src/pages/skins/index.tsx:105
+#: src/features/skins/components/skin-market.tsx:142
+#: src/pages/skins/index.tsx:63
 msgid "Create an offline profile first."
 msgstr "Create an offline profile first."
 
 #: src/pages/play/index.tsx:288
-#: src/pages/play/index.tsx:446
-#: src/pages/play/index.tsx:571
+#: src/pages/play/index.tsx:453
+#: src/pages/play/index.tsx:578
 msgid "Create instance"
 msgstr "Create instance"
 
-#: src/pages/play/index.tsx:689
+#: src/pages/play/index.tsx:701
 msgid "Create or select an instance to continue."
 msgstr "Create or select an instance to continue."
 
@@ -110,24 +214,36 @@ msgstr "Create profile"
 msgid "Create your profile"
 msgstr "Create your profile"
 
-#: src/pages/play/index.tsx:446
+#: src/pages/play/index.tsx:453
 #: src/pages/welcome/index.tsx:108
 msgid "Creating..."
 msgstr "Creating..."
 
-#: src/pages/skins/index.tsx:188
+#: src/features/seeds/components/seed-directory.tsx:57
+msgid "Curated Java Edition seeds for your next world. Copy one and paste it when creating a world."
+msgstr "Curated Java Edition seeds for your next world. Copy one and paste it when creating a world."
+
+#: src/pages/skins/index.tsx:146
 msgid "Current skin"
 msgstr "Current skin"
 
 #: src/pages/play/index.tsx:288
 #: src/pages/play/index.tsx:314
-#: src/pages/play/index.tsx:505
+#: src/pages/play/index.tsx:512
 msgid "Custom setup"
 msgstr "Custom setup"
 
-#: src/pages/skins/index.tsx:201
+#: src/pages/skins/index.tsx:159
 msgid "Default offline skin"
 msgstr "Default offline skin"
+
+#: src/features/seeds/data.ts:123
+msgid "Desert villages and temples"
+msgstr "Desert villages and temples"
+
+#: src/features/seeds/data.ts:60
+msgid "Double village under cherry trees"
+msgstr "Double village under cherry trees"
 
 #: src/pages/play/index.tsx:190
 msgid "Downloading assets..."
@@ -145,27 +261,59 @@ msgstr "Downloading Java runtime..."
 msgid "Downloading libraries..."
 msgstr "Downloading libraries..."
 
-#: src/pages/marketplace/index.tsx:284
+#: src/pages/marketplace/index.tsx:355
 msgid "downloads"
 msgstr "downloads"
 
-#: src/pages/play/index.tsx:660
+#: src/pages/play/index.tsx:667
 msgid "Downloads Minecraft files from Mojang and verifies them."
 msgstr "Downloads Minecraft files from Mojang and verifies them."
+
+#: src/features/seeds/components/seed-directory.tsx:44
+msgid "Failed to copy seed."
+msgstr "Failed to copy seed."
 
 #: src/pages/play/index.tsx:192
 msgid "Finishing install..."
 msgstr "Finishing install..."
 
-#: src/pages/play/index.tsx:411
+#: src/pages/play/index.tsx:418
 msgid "Forge (coming soon)"
 msgstr "Forge (coming soon)"
 
-#: src/pages/play/index.tsx:568
+#: src/features/seeds/data.ts:15
+msgid "Four crater villages"
+msgstr "Four crater villages"
+
+#: src/features/seeds/data.ts:132
+msgid "Four desert temples"
+msgstr "Four desert temples"
+
+#: src/features/seeds/data.ts:133
+msgid "Four desert temples and two villages are within easy reach of spawn."
+msgstr "Four desert temples and two villages are within easy reach of spawn."
+
+#: src/features/seeds/data.ts:124
+msgid "Four desert villages and three desert temples cluster near spawn."
+msgstr "Four desert villages and three desert temples cluster near spawn."
+
+#: src/features/seeds/data.ts:16
+msgid "Four plains villages surround spawn inside a crater, with ancient cities and a trial chamber nearby."
+msgstr "Four plains villages surround spawn inside a crater, with ancient cities and a trial chamber nearby."
+
+#: src/features/seeds/data.ts:25
+msgid "Four taiga villages form a ring around spawn, with a mineshaft close by."
+msgstr "Four taiga villages form a ring around spawn, with a mineshaft close by."
+
+#: src/features/seeds/data.ts:114
+msgid "Four villages on an island"
+msgstr "Four villages on an island"
+
+#: src/pages/play/index.tsx:575
 msgid "Game instances"
 msgstr "Game instances"
 
-#: src/pages/marketplace/index.tsx:342
+#: src/pages/marketplace/index.tsx:416
 msgid "Install"
 msgstr "Install"
 
@@ -173,23 +321,23 @@ msgstr "Install"
 msgid "Install a modpack from an .mrpack file on your device."
 msgstr "Install a modpack from an .mrpack file on your device."
 
-#: src/pages/play/index.tsx:657
+#: src/pages/play/index.tsx:664
 msgid "Install game files"
 msgstr "Install game files"
 
 #. placeholder {0}: activeInstance.name
 #. placeholder {1}: activeInstance.minecraftVersion
-#: src/pages/marketplace/index.tsx:298
+#: src/pages/marketplace/index.tsx:369
 msgid "Install into {0} ({1})."
 msgstr "Install into {0} ({1})."
 
-#: src/pages/marketplace/index.tsx:339
-#: src/pages/play/index.tsx:588
+#: src/pages/marketplace/index.tsx:413
+#: src/pages/play/index.tsx:595
 msgid "Installed"
 msgstr "Installed"
 
 #. placeholder {0}: selected.title
-#: src/pages/marketplace/index.tsx:170
+#: src/pages/marketplace/index.tsx:227
 msgid "Installed {0}"
 msgstr "Installed {0}"
 
@@ -197,8 +345,9 @@ msgstr "Installed {0}"
 msgid "Installing Fabric..."
 msgstr "Installing Fabric..."
 
-#: src/pages/marketplace/index.tsx:341
-#: src/pages/play/index.tsx:657
+#: src/pages/marketplace/index.tsx:415
+#: src/pages/marketplace/index.tsx:428
+#: src/pages/play/index.tsx:664
 msgid "Installing..."
 msgstr "Installing..."
 
@@ -206,11 +355,23 @@ msgstr "Installing..."
 msgid "Instance name"
 msgstr "Instance name"
 
+#: src/features/seeds/categories.ts:13
+msgid "Islands"
+msgstr "Islands"
+
+#: src/features/seeds/components/seed-directory.tsx:141
+msgid "Java Edition"
+msgstr "Java Edition"
+
+#: src/features/seeds/data.ts:51
+msgid "Lakeside village and ruined portal"
+msgstr "Lakeside village and ruined portal"
+
 #: src/pages/settings/index.tsx:156
 msgid "Language can be switched from the title bar. More launcher settings will live here."
 msgstr "Language can be switched from the title bar. More launcher settings will live here."
 
-#: src/pages/play/index.tsx:616
+#: src/pages/play/index.tsx:623
 msgid "Launch"
 msgstr "Launch"
 
@@ -218,19 +379,24 @@ msgstr "Launch"
 msgid "Launcher"
 msgstr "Launcher"
 
-#: src/pages/play/index.tsx:674
+#: src/pages/play/index.tsx:683
 msgid "Launching..."
 msgstr "Launching..."
 
-#: src/pages/marketplace/index.tsx:258
+#: src/features/skins/components/skin-market.tsx:229
+#: src/pages/marketplace/index.tsx:328
 msgid "Load more"
 msgstr "Load more"
 
-#: src/pages/play/index.tsx:401
+#: src/pages/play/index.tsx:408
 msgid "Loader"
 msgstr "Loader"
 
-#: src/pages/play/index.tsx:457
+#: src/pages/marketplace/index.tsx:60
+msgid "Loading icon..."
+msgstr "Loading icon..."
+
+#: src/pages/play/index.tsx:464
 msgid "Loading instances..."
 msgstr "Loading instances..."
 
@@ -238,24 +404,34 @@ msgstr "Loading instances..."
 msgid "Loading profiles..."
 msgstr "Loading profiles..."
 
-#: src/pages/marketplace/index.tsx:220
+#: src/pages/marketplace/index.tsx:279
 msgid "Loading projects..."
 msgstr "Loading projects..."
 
-#: src/pages/marketplace/index.tsx:314
-#: src/pages/play/index.tsx:386
+#: src/features/skins/components/skin-body.tsx:143
+msgid "Loading skin..."
+msgstr "Loading skin..."
+
+#: src/features/skins/components/skin-market.tsx:188
+msgid "Loading skins..."
+msgstr "Loading skins..."
+
+#: src/pages/marketplace/index.tsx:387
+#: src/pages/play/index.tsx:376
+#: src/pages/play/index.tsx:393
 msgid "Loading versions..."
 msgstr "Loading versions..."
 
-#: src/pages/marketplace/index.tsx:258
+#: src/features/skins/components/skin-market.tsx:226
+#: src/pages/marketplace/index.tsx:325
 msgid "Loading..."
 msgstr "Loading..."
 
-#: src/pages/play/index.tsx:529
+#: src/pages/play/index.tsx:536
 msgid "Looking for modpacks?"
 msgstr "Looking for modpacks?"
 
-#: src/layouts/sider-menu/index.tsx:117
+#: src/layouts/sider-menu/index.tsx:120
 msgid "Main navigation"
 msgstr "Main navigation"
 
@@ -264,15 +440,15 @@ msgid "Manage offline profiles and launcher preferences."
 msgstr "Manage offline profiles and launcher preferences."
 
 #. placeholder {0}: activeProfile.username
-#: src/pages/skins/index.tsx:175
+#: src/pages/skins/index.tsx:133
 msgid "Manage skins for {0}."
 msgstr "Manage skins for {0}."
 
-#: src/pages/play/index.tsx:554
+#: src/pages/play/index.tsx:561
 msgid "Manage your Minecraft instances and launch them offline."
 msgstr "Manage your Minecraft instances and launch them offline."
 
-#: src/layouts/sider-menu/index.tsx:60
+#: src/layouts/sider-menu/index.tsx:61
 msgid "Marketplace"
 msgstr "Marketplace"
 
@@ -280,39 +456,56 @@ msgstr "Marketplace"
 msgid "Maximize"
 msgstr "Maximize"
 
+#: src/features/seeds/data.ts:150
+msgid "Mesa island village"
+msgstr "Mesa island village"
+
 #: src/pages/play/index.tsx:371
 msgid "Minecraft version"
 msgstr "Minecraft version"
+
+#: src/features/skins/components/skin-market.tsx:210
+msgid "MineSkin"
+msgstr "MineSkin"
 
 #: src/components/windows-controls.tsx:88
 msgid "Minimize"
 msgstr "Minimize"
 
-#: src/pages/skins/index.tsx:239
+#: src/features/skins/components/skin-market.tsx:272
+#: src/pages/skins/index.tsx:197
 msgid "Model"
 msgstr "Model"
 
-#: src/pages/marketplace/index.tsx:153
+#: src/pages/marketplace/index.tsx:210
 msgid "Modpack installation is coming soon."
 msgstr "Modpack installation is coming soon."
 
-#: src/pages/marketplace/index.tsx:51
+#: src/pages/marketplace/index.tsx:94
 msgid "Modpacks"
 msgstr "Modpacks"
 
-#: src/pages/marketplace/index.tsx:48
+#: src/pages/marketplace/index.tsx:91
 msgid "Mods"
 msgstr "Mods"
 
-#: src/pages/marketplace/index.tsx:147
+#: src/pages/marketplace/index.tsx:204
 msgid "Mods require a Fabric instance."
 msgstr "Mods require a Fabric instance."
 
-#: src/pages/play/index.tsx:484
+#: src/pages/play/index.tsx:491
 msgid "More create options"
 msgstr "More create options"
 
-#: src/pages/skins/index.tsx:233
+#: src/features/seeds/data.ts:87
+msgid "Mushroom island from spawn"
+msgstr "Mushroom island from spawn"
+
+#: src/features/seeds/data.ts:78
+msgid "Mushroom islands and cherry groves"
+msgstr "Mushroom islands and cherry groves"
+
+#: src/pages/skins/index.tsx:191
 msgid "My skin"
 msgstr "My skin"
 
@@ -320,20 +513,20 @@ msgstr "My skin"
 msgid "My survival world"
 msgstr "My survival world"
 
-#: src/pages/play/index.tsx:414
+#: src/pages/play/index.tsx:421
 msgid "NeoForge (coming soon)"
 msgstr "NeoForge (coming soon)"
 
-#: src/layouts/sider-menu/index.tsx:66
+#: src/layouts/sider-menu/index.tsx:69
 #: src/pages/new/index.tsx:10
 msgid "New"
 msgstr "New"
 
-#: src/pages/marketplace/index.tsx:316
+#: src/pages/marketplace/index.tsx:390
 msgid "No compatible versions found."
 msgstr "No compatible versions found."
 
-#: src/pages/skins/index.tsx:195
+#: src/pages/skins/index.tsx:153
 msgid "No custom skin"
 msgstr "No custom skin"
 
@@ -341,15 +534,23 @@ msgstr "No custom skin"
 msgid "No offline profiles yet."
 msgstr "No offline profiles yet."
 
-#: src/pages/marketplace/index.tsx:222
+#: src/pages/marketplace/index.tsx:284
 msgid "No projects found."
 msgstr "No projects found."
 
-#: src/pages/skins/index.tsx:269
+#: src/features/seeds/components/seed-directory.tsx:104
+msgid "No seeds match your search."
+msgstr "No seeds match your search."
+
+#: src/features/skins/components/skin-market.tsx:193
+msgid "No skins found."
+msgstr "No skins found."
+
+#: src/pages/skins/index.tsx:227
 msgid "No skins yet. Upload a PNG above."
 msgstr "No skins yet. Upload a PNG above."
 
-#: src/pages/play/index.tsx:588
+#: src/pages/play/index.tsx:595
 msgid "Not installed"
 msgstr "Not installed"
 
@@ -366,29 +567,41 @@ msgstr "Offline profiles"
 msgid "or"
 msgstr "or"
 
+#: src/features/seeds/data.ts:105
+msgid "Pale garden valley and mansion"
+msgstr "Pale garden valley and mansion"
+
 #: src/pages/welcome/index.tsx:70
 msgid "Pick the username you want to use in offline Minecraft."
 msgstr "Pick the username you want to use in offline Minecraft."
 
-#: src/layouts/sider-menu/index.tsx:58
-#: src/pages/play/index.tsx:552
+#: src/layouts/sider-menu/index.tsx:59
+#: src/pages/play/index.tsx:559
 msgid "Play"
 msgstr "Play"
 
-#: src/pages/play/index.tsx:675
+#: src/pages/play/index.tsx:686
 msgid "Play offline"
 msgstr "Play offline"
 
-#: src/pages/skins/index.tsx:261
+#: src/pages/skins/index.tsx:219
 msgid "PNG, 64x64 or 64x32."
 msgstr "PNG, 64x64 or 64x32."
 
-#: src/pages/play/index.tsx:523
+#: src/features/skins/components/skin-market.tsx:239
+msgid "Powered by MineSkin"
+msgstr "Powered by MineSkin"
+
+#: src/pages/play/index.tsx:530
 msgid "Press <0>N</0> to quick create an instance"
 msgstr "Press <0>N</0> to quick create an instance"
 
+#: src/features/skins/components/skin-body.tsx:147
+msgid "Preview unavailable"
+msgstr "Preview unavailable"
+
 #. placeholder {0}: activeProfile.username
-#: src/pages/play/index.tsx:627
+#: src/pages/play/index.tsx:634
 msgid "Profile: {0}"
 msgstr "Profile: {0}"
 
@@ -396,28 +609,36 @@ msgstr "Profile: {0}"
 msgid "Profiles are stored on this device only."
 msgstr "Profiles are stored on this device only."
 
-#: src/pages/marketplace/index.tsx:266
+#: src/pages/marketplace/index.tsx:337
 msgid "Project"
 msgstr "Project"
 
-#: src/pages/play/index.tsx:417
+#: src/pages/play/index.tsx:424
 msgid "Quilt (coming soon)"
 msgstr "Quilt (coming soon)"
 
-#: src/pages/play/index.tsx:470
+#: src/features/seeds/categories.ts:11
+msgid "Rare biomes"
+msgstr "Rare biomes"
+
+#: src/pages/play/index.tsx:477
 msgid "Ready to start playing?"
 msgstr "Ready to start playing?"
+
+#: src/features/skins/components/skin-market.tsx:160
+msgid "Refresh"
+msgstr "Refresh"
 
 #. placeholder {0}: instance.name
 #. placeholder {0}: profile.username
 #. placeholder {0}: skin.name
-#: src/pages/play/index.tsx:603
+#: src/pages/play/index.tsx:610
 #: src/pages/settings/index.tsx:140
-#: src/pages/skins/index.tsx:297
+#: src/pages/skins/index.tsx:255
 msgid "Remove {0}"
 msgstr "Remove {0}"
 
-#: src/pages/play/index.tsx:678
+#: src/pages/play/index.tsx:690
 msgid "Requires a compatible Java runtime."
 msgstr "Requires a compatible Java runtime."
 
@@ -425,7 +646,7 @@ msgstr "Requires a compatible Java runtime."
 msgid "Resolving version..."
 msgstr "Resolving version..."
 
-#: src/pages/marketplace/index.tsx:49
+#: src/pages/marketplace/index.tsx:92
 msgid "Resource packs"
 msgstr "Resource packs"
 
@@ -433,11 +654,16 @@ msgstr "Resource packs"
 msgid "Restore"
 msgstr "Restore"
 
-#: src/pages/play/index.tsx:398
+#. placeholder {0}: seeds.length
+#: src/features/seeds/components/seed-directory.tsx:99
+msgid "Results: {0}"
+msgstr "Results: {0}"
+
+#: src/pages/play/index.tsx:405
 msgid "Retry"
 msgstr "Retry"
 
-#: src/pages/play/index.tsx:672
+#: src/pages/play/index.tsx:679
 msgid "Running"
 msgstr "Running"
 
@@ -445,29 +671,30 @@ msgstr "Running"
 msgid "Save profile"
 msgstr "Save profile"
 
-#: src/pages/skins/index.tsx:259
+#: src/pages/skins/index.tsx:217
 msgid "Save skin"
 msgstr "Save skin"
 
-#: src/pages/skins/index.tsx:267
+#: src/pages/skins/index.tsx:225
 msgid "Saved skins"
 msgstr "Saved skins"
 
 #: src/pages/settings/index.tsx:106
-#: src/pages/skins/index.tsx:259
+#: src/pages/skins/index.tsx:217
 msgid "Saving..."
 msgstr "Saving..."
 
-#: src/layouts/sider-menu/index.tsx:64
+#: src/layouts/sider-menu/index.tsx:67
 #: src/pages/screenshot/index.tsx:10
 msgid "Screenshot"
 msgstr "Screenshot"
 
-#: src/pages/marketplace/index.tsx:191
+#: src/features/skins/components/skin-market.tsx:174
+#: src/pages/marketplace/index.tsx:248
 msgid "Search"
 msgstr "Search"
 
-#: src/pages/marketplace/index.tsx:185
+#: src/pages/marketplace/index.tsx:242
 msgid "Search Modrinth..."
 msgstr "Search Modrinth..."
 
@@ -475,17 +702,53 @@ msgstr "Search Modrinth..."
 msgid "Search mods, modpacks, and more..."
 msgstr "Search mods, modpacks, and more..."
 
-#: src/layouts/sider-menu/index.tsx:134
+#: src/features/seeds/components/seed-directory.tsx:75
+msgid "Search seeds"
+msgstr "Search seeds"
+
+#: src/features/seeds/components/seed-directory.tsx:74
+msgid "Search seeds..."
+msgstr "Search seeds..."
+
+#: src/features/skins/components/skin-market.tsx:172
+msgid "Search skins..."
+msgstr "Search skins..."
+
+#: src/layouts/sider-menu/index.tsx:137
 msgid "Secondary navigation"
 msgstr "Secondary navigation"
 
-#: src/pages/play/index.tsx:386
+#: src/features/seeds/components/seed-directory.tsx:79
+msgid "Seed categories"
+msgstr "Seed categories"
+
+#: src/features/seeds/components/seed-directory.tsx:37
+msgid "Seed copied"
+msgstr "Seed copied"
+
+#: src/features/seeds/components/seed-directory.tsx:55
+msgid "Seed directory"
+msgstr "Seed directory"
+
+#: src/features/seeds/data.ts:193
+msgid "Seed zero"
+msgstr "Seed zero"
+
+#: src/layouts/sider-menu/index.tsx:65
+msgid "Seeds"
+msgstr "Seeds"
+
+#: src/features/seeds/components/seed-directory.tsx:63
+msgid "Seeds are version-sensitive. Structures and coordinates may shift between versions, so verify in a test world first."
+msgstr "Seeds are version-sensitive. Structures and coordinates may shift between versions, so verify in a test world first."
+
+#: src/pages/play/index.tsx:393
 msgid "Select a version"
 msgstr "Select a version"
 
-#: src/pages/play/index.tsx:593
+#: src/pages/play/index.tsx:600
 #: src/pages/settings/index.tsx:130
-#: src/pages/skins/index.tsx:287
+#: src/pages/skins/index.tsx:245
 msgid "Selected"
 msgstr "Selected"
 
@@ -494,41 +757,73 @@ msgid "Set up offline profile"
 msgstr "Set up offline profile"
 
 #: src/layouts/sider-menu/footer.tsx:14
-#: src/layouts/sider-menu/index.tsx:68
+#: src/layouts/sider-menu/index.tsx:71
 #: src/pages/settings/index.tsx:63
 msgid "Settings"
 msgstr "Settings"
 
-#: src/pages/marketplace/index.tsx:150
+#: src/features/seeds/data.ts:115
+msgid "Several villages share a large island, with a stronghold at (-907, 65, -1515)."
+msgstr "Several villages share a large island, with a stronghold at (-907, 65, -1515)."
+
+#: src/pages/marketplace/index.tsx:207
 msgid "Shader installation is coming soon."
 msgstr "Shader installation is coming soon."
 
-#: src/pages/marketplace/index.tsx:50
+#: src/pages/marketplace/index.tsx:93
 msgid "Shaders"
 msgstr "Shaders"
 
-#: src/pages/skins/index.tsx:228
+#: src/features/skins/components/skin-market.tsx:247
+msgid "Skin"
+msgstr "Skin"
+
+#. placeholder {0}: skin.shortId
+#: src/features/skins/components/skin-market.tsx:45
+msgid "Skin {0}"
+msgstr "Skin {0}"
+
+#: src/features/skins/components/skin-market.tsx:151
+msgid "Skin marketplace"
+msgstr "Skin marketplace"
+
+#: src/features/skins/components/skin-market.tsx:262
+#: src/pages/skins/index.tsx:186
 msgid "Skin name"
 msgstr "Skin name"
 
-#: src/pages/skins/index.tsx:140
+#: src/features/skins/components/skin-market.tsx:130
+#: src/pages/skins/index.tsx:98
 msgid "Skin saved"
 msgstr "Skin saved"
 
-#: src/layouts/sider-menu/index.tsx:62
-#: src/pages/skins/index.tsx:173
+#: src/layouts/sider-menu/index.tsx:63
+#: src/pages/skins/index.tsx:131
 msgid "Skin selector"
 msgstr "Skin selector"
 
-#: src/pages/skins/index.tsx:206
+#: src/features/skins/components/skin-market.tsx:260
+msgid "Skins are public uploads from MineSkin. Choose a name and model before adding it to your profile."
+msgstr "Skins are public uploads from MineSkin. Choose a name and model before adding it to your profile."
+
+#: src/pages/skins/index.tsx:164
 msgid "Skins are stored locally for this offline profile. In-game rendering requires skin support on the instance."
 msgstr "Skins are stored locally for this offline profile. In-game rendering requires skin support on the instance."
 
-#: src/pages/skins/index.tsx:199
-#: src/pages/skins/index.tsx:249
-#: src/pages/skins/index.tsx:283
+#: src/features/skins/components/skin-market.tsx:282
+#: src/pages/skins/index.tsx:157
+#: src/pages/skins/index.tsx:207
+#: src/pages/skins/index.tsx:241
 msgid "Slim"
 msgstr "Slim"
+
+#: src/features/seeds/data.ts:178
+msgid "Spawn in a wide cherry grove landscape with cherry trees in every direction."
+msgstr "Spawn in a wide cherry grove landscape with cherry trees in every direction."
+
+#: src/features/seeds/data.ts:43
+msgid "Spawn inside a plains village with iron golems, pigs and horses, and a cherry grove nearby."
+msgstr "Spawn inside a plains village with iron golems, pigs and horses, and a cherry grove nearby."
 
 #: src/pages/play/index.tsx:332
 msgid "Start from a mod or modpack"
@@ -546,21 +841,45 @@ msgstr "Start playing"
 msgid "Step {step} of 3"
 msgstr "Step {step} of 3"
 
+#: src/features/seeds/categories.ts:12
+msgid "Structures"
+msgstr "Structures"
+
 #: src/components/locale-switcher.tsx:10
 msgid "Switch language"
 msgstr "Switch language"
+
+#: src/features/seeds/data.ts:24
+msgid "Taiga village ring"
+msgstr "Taiga village ring"
+
+#: src/features/seeds/data.ts:185
+msgid "The 404 seed"
+msgstr "The 404 seed"
 
 #: src/pages/new/index.tsx:13
 msgid "The creation flow will start here."
 msgstr "The creation flow will start here."
 
+#: src/features/seeds/data.ts:194
+msgid "The original zero seed, useful for testing and map comparisons."
+msgstr "The original zero seed, useful for testing and map comparisons."
+
+#: src/features/seeds/data.ts:33
+msgid "Three villages in sight"
+msgstr "Three villages in sight"
+
+#: src/features/seeds/data.ts:61
+msgid "Two villages sit among cherry trees at spawn, with a blacksmith and a trial chamber at (-199, -26, 25)."
+msgstr "Two villages sit among cherry trees at spawn, with a blacksmith and a trial chamber at (-199, -26, 25)."
+
 #: src/pages/play/index.tsx:343
 msgid "Upload a modpack"
 msgstr "Upload a modpack"
 
-#: src/pages/play/index.tsx:596
+#: src/pages/play/index.tsx:603
 #: src/pages/settings/index.tsx:133
-#: src/pages/skins/index.tsx:290
+#: src/pages/skins/index.tsx:248
 msgid "Use"
 msgstr "Use"
 
@@ -570,7 +889,7 @@ msgid "Username"
 msgstr "Username"
 
 #: src/pages/play/index.tsx:79
-#: src/pages/play/index.tsx:408
+#: src/pages/play/index.tsx:415
 msgid "Vanilla"
 msgstr "Vanilla"
 
@@ -578,11 +897,31 @@ msgstr "Vanilla"
 msgid "Verse Box plays Minecraft offline with a local profile. No Microsoft account or password is required."
 msgstr "Verse Box plays Minecraft offline with a local profile. No Microsoft account or password is required."
 
-#: src/pages/marketplace/index.tsx:311
+#: src/pages/marketplace/index.tsx:382
 msgid "Versions"
 msgstr "Versions"
 
-#: src/pages/play/index.tsx:469
+#: src/features/seeds/data.ts:42
+msgid "Village at spawn with cherry grove"
+msgstr "Village at spawn with cherry grove"
+
+#: src/features/seeds/data.ts:159
+msgid "Village in a desert sinkhole"
+msgstr "Village in a desert sinkhole"
+
+#: src/features/seeds/data.ts:141
+msgid "Village in the ice spikes"
+msgstr "Village in the ice spikes"
+
+#: src/features/seeds/data.ts:69
+msgid "Village on a cherry lake"
+msgstr "Village on a cherry lake"
+
+#: src/features/seeds/categories.ts:10
+msgid "Village spawn"
+msgstr "Village spawn"
+
+#: src/pages/play/index.tsx:476
 #: src/pages/welcome/index.tsx:48
 msgid "Welcome to Verse Box"
 msgstr "Welcome to Verse Box"

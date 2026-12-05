@@ -1,5 +1,5 @@
 import { useLingui } from "@lingui/react/macro";
-import { Camera, Play, Plus, Shirt, Store } from "lucide-react";
+import { Camera, Play, Plus, Shirt, Sprout, Store } from "lucide-react";
 import { Button, Tooltip } from "puxel";
 import type { ReactNode } from "react";
 import { SiderFooter } from "./footer";
@@ -31,6 +31,7 @@ export const DEFAULT_SIDER_ITEMS: SiderMenuItem[] = [
   { key: "play", icon: <Play /> },
   { key: "marketplace", icon: <Store /> },
   { key: "skins", icon: <Shirt /> },
+  { key: "seeds", icon: <Sprout /> },
   { key: "screenshot", icon: <Camera /> },
 ];
 
@@ -60,6 +61,8 @@ function SiderNavList({ items, activeKey, onSelect, ariaLabel }: SiderNavListPro
         return t`Marketplace`;
       case "skins":
         return t`Skin selector`;
+      case "seeds":
+        return t`Seeds`;
       case "screenshot":
         return t`Screenshot`;
       case "new":

@@ -6,9 +6,9 @@ import {
   Package,
   Search,
 } from "lucide-react";
-import { Button, Dialog, Input, useToast } from "puxel";
-import { useCallback, useEffect, useState } from "react";
-import type { FormEvent } from "react";
+import { Button, Dialog, Input, Spinner, useToast } from "puxel";
+import { useCallback, useEffect, useRef, useState } from "react";
+import type { FormEvent, ReactNode } from "react";
 import { useInstances } from "@/features/instances";
 import {
   getMarketplaceVersions,
@@ -23,6 +23,47 @@ import "./marketplace-page.css";
 
 const PAGE_SIZE = 20;
 
+type IconStatus = "loading" | "loaded" | "error";
+
+function ProjectIcon({
+  src,
+  fallback,
+}: {
+  src: string | null;
+  fallback: ReactNode;
+}) {
+  const { t } = useLingui();
+  const [status, setStatus] = useState<IconStatus>(src ? "loading" : "error");
+
+  if (!src || status === "error") {
+    return <>{fallback}</>;
+  }
+
+  return (
+    <span className="marketplace-icon-view">
+      <img
+        src={src}
+        alt=""
+        loading="lazy"
+        className={
+          status === "loading"
+            ? "marketplace-icon-image marketplace-icon-image--pending"
+            : "marketplace-icon-image"
+        }
+        onLoad={() => setStatus("loaded")}
+        onError={() => setStatus("error")}
+      />
+      {status === "loading" ? (
+        <Spinner
+          className="marketplace-icon-spinner"
+          size="sm"
+          label={t`Loading icon...`}
+        />
+      ) : null}
+    </span>
+  );
+}
+
 export function MarketplacePage() {
   const { t, i18n } = useLingui();
   const { toast } = useToast();
@@ -33,12 +74,14 @@ export function MarketplacePage() {
   const [projects, setProjects] = useState<MarketplaceProject[]>([]);
   const [totalHits, setTotalHits] = useState(0);
   const [isLoading, setIsLoading] = useState(true);
+  const [isLoadingMore, setIsLoadingMore] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [selected, setSelected] = useState<MarketplaceProject | null>(null);
   const [versions, setVersions] = useState<MarketplaceVersion[]>([]);
   const [versionsLoading, setVersionsLoading] = useState(false);
   const [versionsError, setVersionsError] = useState<string | null>(null);
   const [installingVersionId, setInstallingVersionId] = useState<string | null>(null);
+  const requestRef = useRef(0);
 
   const numberFormat = new Intl.NumberFormat(i18n.locale, {
     notation: "compact",
@@ -66,7 +109,12 @@ export function MarketplacePage() {
 
   const loadProjects = useCallback(
     async (offset: number, append: boolean) => {
-      setIsLoading(true);
+      const requestId = ++requestRef.current;
+      if (append) {
+        setIsLoadingMore(true);
+      } else {
+        setIsLoading(true);
+      }
       setError(null);
 
       try {
@@ -77,15 +125,21 @@ export function MarketplacePage() {
           limit: PAGE_SIZE,
           offset,
         });
+        if (requestRef.current !== requestId) return;
 
         setProjects((current) =>
           append ? [...current, ...result.hits] : result.hits,
         );
         setTotalHits(result.total_hits);
       } catch (loadError) {
-        setError(marketplaceErrorMessage(loadError));
+        if (requestRef.current === requestId) {
+          setError(marketplaceErrorMessage(loadError));
+        }
       } finally {
-        setIsLoading(false);
+        if (requestRef.current === requestId) {
+          setIsLoading(false);
+          setIsLoadingMore(false);
+        }
       }
     },
     [projectType, submittedQuery],
@@ -135,9 +189,12 @@ export function MarketplacePage() {
   };
 
   const handleTypeChange = (value: MarketplaceType) => {
+    if (value === projectType) return;
+    requestRef.current += 1;
     setProjectType(value);
     setProjects([]);
     setTotalHits(0);
+    setIsLoading(true);
   };
 
   const installBlockedReason = (() => {
@@ -216,11 +273,18 @@ export function MarketplacePage() {
         </p>
       ) : null}
 
-      {isLoading && projects.length === 0 ? (
-        <p className="marketplace-note">{t`Loading projects...`}</p>
-      ) : projects.length === 0 ? (
+      {isLoading ? (
+        <p className="marketplace-status">
+          <Spinner size="sm" />
+          {t`Loading projects...`}
+        </p>
+      ) : null}
+
+      {!isLoading && projects.length === 0 ? (
         <p className="marketplace-note">{t`No projects found.`}</p>
-      ) : (
+      ) : null}
+
+      {projects.length > 0 ? (
         <div className="marketplace-grid">
           {projects.map((project) => (
             <button
@@ -230,11 +294,11 @@ export function MarketplacePage() {
               onClick={() => setSelected(project)}
             >
               <span className="marketplace-card-icon">
-                {project.icon_url ? (
-                  <img src={project.icon_url} alt="" loading="lazy" />
-                ) : (
-                  <Package />
-                )}
+                <ProjectIcon
+                  key={project.icon_url ?? project.project_id}
+                  src={project.icon_url}
+                  fallback={<Package />}
+                />
               </span>
               <span className="marketplace-card-body">
                 <strong>{project.title}</strong>
@@ -247,15 +311,22 @@ export function MarketplacePage() {
             </button>
           ))}
         </div>
-      )}
+      ) : null}
 
       {projects.length < totalHits ? (
         <Button
           variant="secondary"
-          disabled={isLoading}
+          disabled={isLoading || isLoadingMore}
           onClick={() => void loadProjects(projects.length, true)}
         >
-          {isLoading ? t`Loading...` : t`Load more`}
+          {isLoadingMore ? (
+            <>
+              <Spinner size="sm" />
+              {t`Loading...`}
+            </>
+          ) : (
+            t`Load more`
+          )}
         </Button>
       ) : null}
 
@@ -269,11 +340,11 @@ export function MarketplacePage() {
           <div className="marketplace-detail">
             <div className="marketplace-detail-head">
               <span className="marketplace-detail-icon">
-                {selected.icon_url ? (
-                  <img src={selected.icon_url} alt="" />
-                ) : (
-                  <Layers />
-                )}
+                <ProjectIcon
+                  key={selected.icon_url ?? selected.project_id}
+                  src={selected.icon_url}
+                  fallback={<Layers />}
+                />
               </span>
               <div>
                 <p className="marketplace-detail-description">
@@ -311,7 +382,10 @@ export function MarketplacePage() {
             <h3 className="marketplace-versions-title">{t`Versions`}</h3>
 
             {versionsLoading ? (
-              <p className="marketplace-note">{t`Loading versions...`}</p>
+              <p className="marketplace-status">
+                <Spinner size="sm" />
+                {t`Loading versions...`}
+              </p>
             ) : versions.length === 0 ? (
               <p className="marketplace-note">{t`No compatible versions found.`}</p>
             ) : (
@@ -344,11 +418,17 @@ export function MarketplacePage() {
                         disabled={
                           Boolean(installBlockedReason) ||
                           installed ||
-                          installingVersionId === version.id
+                          installingVersionId !== null
                         }
                         onClick={() => void handleInstall(version)}
                       >
-                        {installed ? <Check /> : <Download />}
+                        {installed ? (
+                          <Check />
+                        ) : installingVersionId === version.id ? (
+                          <Spinner size="sm" label={t`Installing...`} />
+                        ) : (
+                          <Download />
+                        )}
                       </Button>
                     </li>
                   );

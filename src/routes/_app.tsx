@@ -5,6 +5,7 @@ const ROUTES = {
   play: "/play",
   marketplace: "/marketplace",
   skins: "/skins",
+  seeds: "/seeds",
   screenshot: "/screenshot",
   new: "/new",
   settings: "/settings",

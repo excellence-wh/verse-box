@@ -1,0 +1,214 @@
+.seeds-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-space-4);
+  max-width: 1120px;
+}
+
+.seeds-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--px-space-4);
+}
+
+.seeds-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  background: var(--px-accent);
+  color: var(--px-accent-ink);
+  border: var(--px-border-w) solid var(--px-border-color);
+  box-shadow: 4px 4px 0 var(--px-border-color);
+}
+
+.seeds-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.seeds-title {
+  margin: 0;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.seeds-description {
+  margin: 6px 0 0;
+  color: var(--px-ink-muted);
+  line-height: 1.6;
+}
+
+.seeds-note {
+  margin: 0;
+  padding: var(--px-space-3);
+  background: var(--px-surface-2);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+  color: var(--px-ink-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.seeds-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-space-2);
+}
+
+.seeds-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.seeds-search > svg {
+  position: absolute;
+  left: 10px;
+  width: 14px;
+  height: 14px;
+  color: var(--px-ink-muted);
+  pointer-events: none;
+}
+
+.seeds-search .px-input {
+  width: 100%;
+  padding-left: 32px;
+}
+
+.seeds-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--px-space-1);
+}
+
+.seeds-tab {
+  padding: 5px 10px;
+  background: var(--px-surface);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+  color: var(--px-ink);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.seeds-tab:hover {
+  background: var(--px-surface-2);
+}
+
+.seeds-tab--active {
+  background: var(--px-accent);
+  border-color: var(--px-accent);
+  color: var(--px-accent-ink);
+}
+
+.seeds-count {
+  margin: 0;
+  color: var(--px-ink-muted);
+  font-size: 12px;
+}
+
+.seeds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--px-space-3);
+}
+
+.seed-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-space-2);
+  padding: var(--px-space-3);
+  background: var(--px-surface);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+}
+
+.seed-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--px-space-3);
+}
+
+.seed-card-title {
+  margin: 0;
+  font-size: 14px;
+}
+
+.seed-value {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--px-space-2);
+  width: 100%;
+  padding: var(--px-space-2) var(--px-space-3);
+  background: var(--px-bg);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+  color: var(--px-ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.seed-value:hover {
+  background: var(--px-surface-2);
+  border-color: var(--px-accent);
+}
+
+.seed-value span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.seed-value svg {
+  flex: 0 0 auto;
+  width: 14px;
+  height: 14px;
+  color: var(--px-ink-muted);
+}
+
+.seed-description {
+  margin: 0;
+  color: var(--px-ink-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.seed-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--px-space-1);
+  margin-top: auto;
+}
+
+.seed-badge {
+  padding: 1px 6px;
+  background: var(--px-surface-2);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.seed-location {
+  color: var(--px-ink-muted);
+  font-size: 10px;
+}
+
+.seeds-empty {
+  margin: 0;
+  padding: var(--px-space-5);
+  background: var(--px-surface);
+  border: var(--px-border-w-thin) dashed var(--px-border-color);
+  color: var(--px-ink-muted);
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .seeds-grid {
+    grid-template-columns: 1fr;
+  }
+}

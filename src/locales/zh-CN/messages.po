@@ -12,25 +12,105 @@ msgstr ""
 msgid "3-16 characters, letters, numbers or underscores."
 msgstr "3-16 个字符，仅限字母、数字或下划线。"
 
-#: src/pages/skins/index.tsx:211
+#: src/features/seeds/data.ts:186
+msgid "A long-running community classic; terrain and structures vary by version."
+msgstr "长期流传的社区经典种子；地形和结构会随版本变化。"
+
+#: src/features/seeds/data.ts:88
+msgid "A mushroom fields island is visible from spawn, with four biomes within 500 blocks."
+msgstr "出生点即可看到蘑菇岛，500 格范围内有四种生物群系。"
+
+#: src/features/seeds/data.ts:106
+msgid "A pale garden valley with a woodland mansion at (200, 80, 200)."
+msgstr "苍白之园山谷，林地府邸位于 (200, 80, 200)。"
+
+#: src/features/seeds/data.ts:52
+msgid "A plains village and ruined portal share the shore at spawn, with two more villages and an ancient city nearby."
+msgstr "出生点岸边同时有平原村庄和废弃传送门，附近还有两个村庄和一座远古城市。"
+
+#: src/features/seeds/data.ts:34
+msgid "A plains, savanna and forest village are all visible from spawn."
+msgstr "出生点可同时看到平原、热带草原和森林村庄。"
+
+#: src/features/seeds/data.ts:151
+msgid "A village on a mesa island with four biomes close together."
+msgstr "恶地岛屿上的村庄，四种生物群系彼此相邻。"
+
+#: src/features/seeds/data.ts:70
+msgid "A village spreads across a deep lake in a cherry grove valley, with a mushroom island near (-588, -20)."
+msgstr "村庄横跨樱花树林山谷中的深湖，(-588, -20) 附近有蘑菇岛。"
+
+#: src/features/seeds/data.ts:142
+msgid "A village surrounded by ice spikes, with a pillager outpost nearby and two allays to rescue."
+msgstr "被冰刺环绕的村庄，附近有掠夺者前哨站，还能解救两只悦灵。"
+
+#: src/pages/skins/index.tsx:169
 msgid "Add a skin"
 msgstr "添加皮肤"
 
-#: src/pages/play/index.tsx:435
+#: src/features/skins/components/skin-market.tsx:303
+msgid "Add to profile"
+msgstr "添加到档案"
+
+#: src/features/skins/components/skin-market.tsx:300
+msgid "Adding..."
+msgstr "正在添加..."
+
+#: src/features/seeds/categories.ts:9
+msgid "All"
+msgstr "全部"
+
+#: src/features/seeds/data.ts:160
+msgid "An abandoned village sits at the bottom of a desert sinkhole."
+msgstr "一座废弃村庄位于沙漠天坑底部。"
+
+#: src/features/seeds/data.ts:97
+msgid "An ancient city lies directly beneath spawn; walk east to find the cave entrance."
+msgstr "远古城市就在出生点正下方；向东走可找到洞穴入口。"
+
+#: src/features/seeds/data.ts:96
+msgid "Ancient city under spawn"
+msgstr "出生点地下的远古城市"
+
+#: src/features/seeds/components/seed-directory.tsx:143
+msgid "At spawn"
+msgstr "出生点"
+
+#: src/pages/play/index.tsx:442
 #: src/pages/welcome/index.tsx:101
 msgid "Back"
 msgstr "返回"
 
-#: src/pages/play/index.tsx:515
-#: src/pages/play/index.tsx:535
+#: src/pages/play/index.tsx:522
+#: src/pages/play/index.tsx:542
 msgid "Browse marketplace"
 msgstr "浏览市场"
+
+#: src/features/skins/components/skin-market.tsx:153
+msgid "Browse public skins from the open-source MineSkin gallery."
+msgstr "浏览来自开源皮肤库 MineSkin 的公开皮肤。"
 
 #: src/pages/screenshot/index.tsx:11
 msgid "Capture and review moments from your sessions."
 msgstr "截取并查看游戏中的精彩瞬间。"
 
-#: src/pages/skins/index.tsx:125
+#: src/features/seeds/data.ts:168
+msgid "Cherry grove and mansion"
+msgstr "樱花树林与林地府邸"
+
+#: src/features/seeds/data.ts:177
+msgid "Cherry groves in every direction"
+msgstr "四面八方都是樱花树林"
+
+#: src/features/seeds/data.ts:169
+msgid "Cherry groves stretch around spawn with a woodland mansion about 400 blocks away."
+msgstr "出生点周围遍布樱花树林，约 400 格处有一座林地府邸。"
+
+#: src/features/seeds/data.ts:79
+msgid "Cherry groves, villages and two mushroom islands near spawn, surrounded by trial chambers and ocean monuments."
+msgstr "出生点附近有樱花树林、村庄和两座蘑菇岛，周围环绕着试炼密室和海底神殿。"
+
+#: src/pages/skins/index.tsx:83
 msgid "Choose a PNG skin first."
 msgstr "请先选择 PNG 皮肤文件。"
 
@@ -42,25 +122,30 @@ msgstr "选择一个项目，我们会使用它的最新版本。"
 msgid "Choose instance type"
 msgstr "选择实例类型"
 
-#: src/pages/skins/index.tsx:226
+#: src/pages/skins/index.tsx:184
 msgid "Choose PNG"
 msgstr "选择 PNG"
 
-#: src/pages/play/index.tsx:375
+#: src/pages/play/index.tsx:381
 msgid "Choose the version to install."
 msgstr "选择要安装的版本。"
 
-#: src/pages/skins/index.tsx:200
-#: src/pages/skins/index.tsx:248
-#: src/pages/skins/index.tsx:283
+#: src/features/skins/components/skin-market.tsx:281
+#: src/pages/skins/index.tsx:158
+#: src/pages/skins/index.tsx:206
+#: src/pages/skins/index.tsx:241
 msgid "Classic"
 msgstr "经典"
+
+#: src/features/seeds/categories.ts:14
+msgid "Classics"
+msgstr "经典种子"
 
 #: src/components/windows-controls.tsx:105
 msgid "Close"
 msgstr "关闭"
 
-#: src/pages/play/index.tsx:496
+#: src/pages/play/index.tsx:503
 msgid "Close menu"
 msgstr "关闭菜单"
 
@@ -72,33 +157,52 @@ msgstr "即将推出"
 msgid "Coming soon."
 msgstr "即将推出。"
 
+#: src/features/seeds/components/seed-directory.tsx:147
+msgid "Coordinates"
+msgstr "坐标"
+
+#: src/features/seeds/components/seed-directory.tsx:65
+msgid "Coordinates without a Y value are listed as (x, z)."
+msgstr "未给出 Y 值的坐标以 (x, z) 表示。"
+
+#: src/features/seeds/components/seed-directory.tsx:119
+msgid "Copied"
+msgstr "已复制"
+
+#. placeholder {0}: seed.seed
+#: src/features/seeds/components/seed-directory.tsx:119
+#: src/features/seeds/components/seed-directory.tsx:130
+msgid "Copy seed {0}"
+msgstr "复制种子 {0}"
+
 #: src/pages/new/index.tsx:11
 msgid "Create a new world, session or project."
 msgstr "创建新的世界、会话或项目。"
 
-#: src/pages/play/index.tsx:479
+#: src/pages/play/index.tsx:486
 msgid "Create an instance"
 msgstr "创建实例"
 
-#: src/pages/marketplace/index.tsx:299
+#: src/pages/marketplace/index.tsx:370
 msgid "Create an instance before installing content."
 msgstr "安装内容前请先创建实例。"
 
-#: src/pages/marketplace/index.tsx:145
+#: src/pages/marketplace/index.tsx:202
 msgid "Create an instance first."
 msgstr "请先创建实例。"
 
-#: src/pages/skins/index.tsx:105
+#: src/features/skins/components/skin-market.tsx:142
+#: src/pages/skins/index.tsx:63
 msgid "Create an offline profile first."
 msgstr "请先创建离线档案。"
 
 #: src/pages/play/index.tsx:288
-#: src/pages/play/index.tsx:446
-#: src/pages/play/index.tsx:571
+#: src/pages/play/index.tsx:453
+#: src/pages/play/index.tsx:578
 msgid "Create instance"
 msgstr "创建实例"
 
-#: src/pages/play/index.tsx:689
+#: src/pages/play/index.tsx:701
 msgid "Create or select an instance to continue."
 msgstr "创建或选择一个实例以继续。"
 
@@ -110,24 +214,36 @@ msgstr "创建档案"
 msgid "Create your profile"
 msgstr "创建你的档案"
 
-#: src/pages/play/index.tsx:446
+#: src/pages/play/index.tsx:453
 #: src/pages/welcome/index.tsx:108
 msgid "Creating..."
 msgstr "创建中..."
 
-#: src/pages/skins/index.tsx:188
+#: src/features/seeds/components/seed-directory.tsx:57
+msgid "Curated Java Edition seeds for your next world. Copy one and paste it when creating a world."
+msgstr "精选 Java 版种子，复制后即可在创建世界时粘贴使用。"
+
+#: src/pages/skins/index.tsx:146
 msgid "Current skin"
 msgstr "当前皮肤"
 
 #: src/pages/play/index.tsx:288
 #: src/pages/play/index.tsx:314
-#: src/pages/play/index.tsx:505
+#: src/pages/play/index.tsx:512
 msgid "Custom setup"
 msgstr "自定义配置"
 
-#: src/pages/skins/index.tsx:201
+#: src/pages/skins/index.tsx:159
 msgid "Default offline skin"
 msgstr "默认离线皮肤"
+
+#: src/features/seeds/data.ts:123
+msgid "Desert villages and temples"
+msgstr "沙漠村庄与神殿"
+
+#: src/features/seeds/data.ts:60
+msgid "Double village under cherry trees"
+msgstr "樱花树下的双子村庄"
 
 #: src/pages/play/index.tsx:190
 msgid "Downloading assets..."
@@ -145,27 +261,59 @@ msgstr "正在下载 Java 运行时..."
 msgid "Downloading libraries..."
 msgstr "正在下载依赖库..."
 
-#: src/pages/marketplace/index.tsx:284
+#: src/pages/marketplace/index.tsx:355
 msgid "downloads"
 msgstr "下载"
 
-#: src/pages/play/index.tsx:660
+#: src/pages/play/index.tsx:667
 msgid "Downloads Minecraft files from Mojang and verifies them."
 msgstr "从 Mojang 下载 Minecraft 文件并校验完整性。"
+
+#: src/features/seeds/components/seed-directory.tsx:44
+msgid "Failed to copy seed."
+msgstr "复制种子失败。"
 
 #: src/pages/play/index.tsx:192
 msgid "Finishing install..."
 msgstr "正在完成安装..."
 
-#: src/pages/play/index.tsx:411
+#: src/pages/play/index.tsx:418
 msgid "Forge (coming soon)"
 msgstr "Forge（即将推出）"
 
-#: src/pages/play/index.tsx:568
+#: src/features/seeds/data.ts:15
+msgid "Four crater villages"
+msgstr "四座环形村庄"
+
+#: src/features/seeds/data.ts:132
+msgid "Four desert temples"
+msgstr "四座沙漠神殿"
+
+#: src/features/seeds/data.ts:133
+msgid "Four desert temples and two villages are within easy reach of spawn."
+msgstr "出生点附近很容易到达四座沙漠神殿和两个村庄。"
+
+#: src/features/seeds/data.ts:124
+msgid "Four desert villages and three desert temples cluster near spawn."
+msgstr "四个沙漠村庄和三座沙漠神殿聚集在出生点附近。"
+
+#: src/features/seeds/data.ts:16
+msgid "Four plains villages surround spawn inside a crater, with ancient cities and a trial chamber nearby."
+msgstr "四座平原村庄环绕着天坑中的出生点，附近还有远古城市和试炼密室。"
+
+#: src/features/seeds/data.ts:25
+msgid "Four taiga villages form a ring around spawn, with a mineshaft close by."
+msgstr "四座针叶林村庄围绕出生点形成环状，附近还有废弃矿井。"
+
+#: src/features/seeds/data.ts:114
+msgid "Four villages on an island"
+msgstr "海岛上的四座村庄"
+
+#: src/pages/play/index.tsx:575
 msgid "Game instances"
 msgstr "游戏实例"
 
-#: src/pages/marketplace/index.tsx:342
+#: src/pages/marketplace/index.tsx:416
 msgid "Install"
 msgstr "安装"
 
@@ -173,23 +321,23 @@ msgstr "安装"
 msgid "Install a modpack from an .mrpack file on your device."
 msgstr "从本机的 .mrpack 文件安装整合包。"
 
-#: src/pages/play/index.tsx:657
+#: src/pages/play/index.tsx:664
 msgid "Install game files"
 msgstr "安装游戏文件"
 
 #. placeholder {0}: activeInstance.name
 #. placeholder {1}: activeInstance.minecraftVersion
-#: src/pages/marketplace/index.tsx:298
+#: src/pages/marketplace/index.tsx:369
 msgid "Install into {0} ({1})."
 msgstr "安装到 {0}（{1}）。"
 
-#: src/pages/marketplace/index.tsx:339
-#: src/pages/play/index.tsx:588
+#: src/pages/marketplace/index.tsx:413
+#: src/pages/play/index.tsx:595
 msgid "Installed"
 msgstr "已安装"
 
 #. placeholder {0}: selected.title
-#: src/pages/marketplace/index.tsx:170
+#: src/pages/marketplace/index.tsx:227
 msgid "Installed {0}"
 msgstr "已安装 {0}"
 
@@ -197,8 +345,9 @@ msgstr "已安装 {0}"
 msgid "Installing Fabric..."
 msgstr "正在安装 Fabric..."
 
-#: src/pages/marketplace/index.tsx:341
-#: src/pages/play/index.tsx:657
+#: src/pages/marketplace/index.tsx:415
+#: src/pages/marketplace/index.tsx:428
+#: src/pages/play/index.tsx:664
 msgid "Installing..."
 msgstr "安装中..."
 
@@ -206,11 +355,23 @@ msgstr "安装中..."
 msgid "Instance name"
 msgstr "实例名称"
 
+#: src/features/seeds/categories.ts:13
+msgid "Islands"
+msgstr "海岛"
+
+#: src/features/seeds/components/seed-directory.tsx:141
+msgid "Java Edition"
+msgstr "Java 版"
+
+#: src/features/seeds/data.ts:51
+msgid "Lakeside village and ruined portal"
+msgstr "湖畔村庄与废弃传送门"
+
 #: src/pages/settings/index.tsx:156
 msgid "Language can be switched from the title bar. More launcher settings will live here."
 msgstr "可在标题栏切换语言。更多启动器设置将在这里显示。"
 
-#: src/pages/play/index.tsx:616
+#: src/pages/play/index.tsx:623
 msgid "Launch"
 msgstr "启动"
 
@@ -218,19 +379,24 @@ msgstr "启动"
 msgid "Launcher"
 msgstr "启动器"
 
-#: src/pages/play/index.tsx:674
+#: src/pages/play/index.tsx:683
 msgid "Launching..."
 msgstr "启动中..."
 
-#: src/pages/marketplace/index.tsx:258
+#: src/features/skins/components/skin-market.tsx:229
+#: src/pages/marketplace/index.tsx:328
 msgid "Load more"
 msgstr "加载更多"
 
-#: src/pages/play/index.tsx:401
+#: src/pages/play/index.tsx:408
 msgid "Loader"
 msgstr "加载器"
 
-#: src/pages/play/index.tsx:457
+#: src/pages/marketplace/index.tsx:60
+msgid "Loading icon..."
+msgstr "正在加载图标..."
+
+#: src/pages/play/index.tsx:464
 msgid "Loading instances..."
 msgstr "正在加载实例..."
 
@@ -238,24 +404,34 @@ msgstr "正在加载实例..."
 msgid "Loading profiles..."
 msgstr "正在加载档案..."
 
-#: src/pages/marketplace/index.tsx:220
+#: src/pages/marketplace/index.tsx:279
 msgid "Loading projects..."
 msgstr "正在加载项目..."
 
-#: src/pages/marketplace/index.tsx:314
-#: src/pages/play/index.tsx:386
+#: src/features/skins/components/skin-body.tsx:143
+msgid "Loading skin..."
+msgstr "正在加载皮肤..."
+
+#: src/features/skins/components/skin-market.tsx:188
+msgid "Loading skins..."
+msgstr "正在加载皮肤..."
+
+#: src/pages/marketplace/index.tsx:387
+#: src/pages/play/index.tsx:376
+#: src/pages/play/index.tsx:393
 msgid "Loading versions..."
 msgstr "正在加载版本列表..."
 
-#: src/pages/marketplace/index.tsx:258
+#: src/features/skins/components/skin-market.tsx:226
+#: src/pages/marketplace/index.tsx:325
 msgid "Loading..."
 msgstr "加载中..."
 
-#: src/pages/play/index.tsx:529
+#: src/pages/play/index.tsx:536
 msgid "Looking for modpacks?"
 msgstr "想找整合包？"
 
-#: src/layouts/sider-menu/index.tsx:117
+#: src/layouts/sider-menu/index.tsx:120
 msgid "Main navigation"
 msgstr "主导航"
 
@@ -264,15 +440,15 @@ msgid "Manage offline profiles and launcher preferences."
 msgstr "管理离线档案和启动器偏好。"
 
 #. placeholder {0}: activeProfile.username
-#: src/pages/skins/index.tsx:175
+#: src/pages/skins/index.tsx:133
 msgid "Manage skins for {0}."
 msgstr "管理 {0} 的皮肤。"
 
-#: src/pages/play/index.tsx:554
+#: src/pages/play/index.tsx:561
 msgid "Manage your Minecraft instances and launch them offline."
 msgstr "管理 Minecraft 实例并离线启动。"
 
-#: src/layouts/sider-menu/index.tsx:60
+#: src/layouts/sider-menu/index.tsx:61
 msgid "Marketplace"
 msgstr "市场"
 
@@ -280,39 +456,56 @@ msgstr "市场"
 msgid "Maximize"
 msgstr "最大化"
 
+#: src/features/seeds/data.ts:150
+msgid "Mesa island village"
+msgstr "恶地岛屿村庄"
+
 #: src/pages/play/index.tsx:371
 msgid "Minecraft version"
 msgstr "Minecraft 版本"
+
+#: src/features/skins/components/skin-market.tsx:210
+msgid "MineSkin"
+msgstr "MineSkin"
 
 #: src/components/windows-controls.tsx:88
 msgid "Minimize"
 msgstr "最小化"
 
-#: src/pages/skins/index.tsx:239
+#: src/features/skins/components/skin-market.tsx:272
+#: src/pages/skins/index.tsx:197
 msgid "Model"
 msgstr "模型"
 
-#: src/pages/marketplace/index.tsx:153
+#: src/pages/marketplace/index.tsx:210
 msgid "Modpack installation is coming soon."
 msgstr "整合包安装即将推出。"
 
-#: src/pages/marketplace/index.tsx:51
+#: src/pages/marketplace/index.tsx:94
 msgid "Modpacks"
 msgstr "整合包"
 
-#: src/pages/marketplace/index.tsx:48
+#: src/pages/marketplace/index.tsx:91
 msgid "Mods"
 msgstr "Mod"
 
-#: src/pages/marketplace/index.tsx:147
+#: src/pages/marketplace/index.tsx:204
 msgid "Mods require a Fabric instance."
 msgstr "Mod 需要 Fabric 实例。"
 
-#: src/pages/play/index.tsx:484
+#: src/pages/play/index.tsx:491
 msgid "More create options"
 msgstr "更多创建选项"
 
-#: src/pages/skins/index.tsx:233
+#: src/features/seeds/data.ts:87
+msgid "Mushroom island from spawn"
+msgstr "出生点可见蘑菇岛"
+
+#: src/features/seeds/data.ts:78
+msgid "Mushroom islands and cherry groves"
+msgstr "蘑菇岛与樱花树林"
+
+#: src/pages/skins/index.tsx:191
 msgid "My skin"
 msgstr "我的皮肤"
 
@@ -320,20 +513,20 @@ msgstr "我的皮肤"
 msgid "My survival world"
 msgstr "我的生存世界"
 
-#: src/pages/play/index.tsx:414
+#: src/pages/play/index.tsx:421
 msgid "NeoForge (coming soon)"
 msgstr "NeoForge（即将推出）"
 
-#: src/layouts/sider-menu/index.tsx:66
+#: src/layouts/sider-menu/index.tsx:69
 #: src/pages/new/index.tsx:10
 msgid "New"
 msgstr "新建"
 
-#: src/pages/marketplace/index.tsx:316
+#: src/pages/marketplace/index.tsx:390
 msgid "No compatible versions found."
 msgstr "没有找到兼容版本。"
 
-#: src/pages/skins/index.tsx:195
+#: src/pages/skins/index.tsx:153
 msgid "No custom skin"
 msgstr "未设置自定义皮肤"
 
@@ -341,15 +534,23 @@ msgstr "未设置自定义皮肤"
 msgid "No offline profiles yet."
 msgstr "还没有离线档案。"
 
-#: src/pages/marketplace/index.tsx:222
+#: src/pages/marketplace/index.tsx:284
 msgid "No projects found."
 msgstr "没有找到项目。"
 
-#: src/pages/skins/index.tsx:269
+#: src/features/seeds/components/seed-directory.tsx:104
+msgid "No seeds match your search."
+msgstr "没有匹配的种子。"
+
+#: src/features/skins/components/skin-market.tsx:193
+msgid "No skins found."
+msgstr "未找到皮肤。"
+
+#: src/pages/skins/index.tsx:227
 msgid "No skins yet. Upload a PNG above."
 msgstr "还没有皮肤。在上方上传 PNG。"
 
-#: src/pages/play/index.tsx:588
+#: src/pages/play/index.tsx:595
 msgid "Not installed"
 msgstr "未安装"
 
@@ -366,29 +567,41 @@ msgstr "离线档案"
 msgid "or"
 msgstr "或"
 
+#: src/features/seeds/data.ts:105
+msgid "Pale garden valley and mansion"
+msgstr "苍白之园山谷与府邸"
+
 #: src/pages/welcome/index.tsx:70
 msgid "Pick the username you want to use in offline Minecraft."
 msgstr "选择你在离线 Minecraft 中使用的用户名。"
 
-#: src/layouts/sider-menu/index.tsx:58
-#: src/pages/play/index.tsx:552
+#: src/layouts/sider-menu/index.tsx:59
+#: src/pages/play/index.tsx:559
 msgid "Play"
 msgstr "开始游戏"
 
-#: src/pages/play/index.tsx:675
+#: src/pages/play/index.tsx:686
 msgid "Play offline"
 msgstr "离线游玩"
 
-#: src/pages/skins/index.tsx:261
+#: src/pages/skins/index.tsx:219
 msgid "PNG, 64x64 or 64x32."
 msgstr "PNG 格式，64x64 或 64x32。"
 
-#: src/pages/play/index.tsx:523
+#: src/features/skins/components/skin-market.tsx:239
+msgid "Powered by MineSkin"
+msgstr "由 MineSkin 提供支持"
+
+#: src/pages/play/index.tsx:530
 msgid "Press <0>N</0> to quick create an instance"
 msgstr "按 <0>N</0> 快速创建实例"
 
+#: src/features/skins/components/skin-body.tsx:147
+msgid "Preview unavailable"
+msgstr "预览不可用"
+
 #. placeholder {0}: activeProfile.username
-#: src/pages/play/index.tsx:627
+#: src/pages/play/index.tsx:634
 msgid "Profile: {0}"
 msgstr "档案：{0}"
 
@@ -396,28 +609,36 @@ msgstr "档案：{0}"
 msgid "Profiles are stored on this device only."
 msgstr "档案仅保存在本机。"
 
-#: src/pages/marketplace/index.tsx:266
+#: src/pages/marketplace/index.tsx:337
 msgid "Project"
 msgstr "项目"
 
-#: src/pages/play/index.tsx:417
+#: src/pages/play/index.tsx:424
 msgid "Quilt (coming soon)"
 msgstr "Quilt（即将推出）"
 
-#: src/pages/play/index.tsx:470
+#: src/features/seeds/categories.ts:11
+msgid "Rare biomes"
+msgstr "稀有群系"
+
+#: src/pages/play/index.tsx:477
 msgid "Ready to start playing?"
 msgstr "准备好开始游戏了吗？"
+
+#: src/features/skins/components/skin-market.tsx:160
+msgid "Refresh"
+msgstr "刷新"
 
 #. placeholder {0}: instance.name
 #. placeholder {0}: profile.username
 #. placeholder {0}: skin.name
-#: src/pages/play/index.tsx:603
+#: src/pages/play/index.tsx:610
 #: src/pages/settings/index.tsx:140
-#: src/pages/skins/index.tsx:297
+#: src/pages/skins/index.tsx:255
 msgid "Remove {0}"
 msgstr "删除 {0}"
 
-#: src/pages/play/index.tsx:678
+#: src/pages/play/index.tsx:690
 msgid "Requires a compatible Java runtime."
 msgstr "需要兼容的 Java 运行时。"
 
@@ -425,7 +646,7 @@ msgstr "需要兼容的 Java 运行时。"
 msgid "Resolving version..."
 msgstr "正在解析版本..."
 
-#: src/pages/marketplace/index.tsx:49
+#: src/pages/marketplace/index.tsx:92
 msgid "Resource packs"
 msgstr "资源包"
 
@@ -433,11 +654,16 @@ msgstr "资源包"
 msgid "Restore"
 msgstr "还原"
 
-#: src/pages/play/index.tsx:398
+#. placeholder {0}: seeds.length
+#: src/features/seeds/components/seed-directory.tsx:99
+msgid "Results: {0}"
+msgstr "结果：{0}"
+
+#: src/pages/play/index.tsx:405
 msgid "Retry"
 msgstr "重试"
 
-#: src/pages/play/index.tsx:672
+#: src/pages/play/index.tsx:679
 msgid "Running"
 msgstr "运行中"
 
@@ -445,29 +671,30 @@ msgstr "运行中"
 msgid "Save profile"
 msgstr "保存档案"
 
-#: src/pages/skins/index.tsx:259
+#: src/pages/skins/index.tsx:217
 msgid "Save skin"
 msgstr "保存皮肤"
 
-#: src/pages/skins/index.tsx:267
+#: src/pages/skins/index.tsx:225
 msgid "Saved skins"
 msgstr "已保存皮肤"
 
 #: src/pages/settings/index.tsx:106
-#: src/pages/skins/index.tsx:259
+#: src/pages/skins/index.tsx:217
 msgid "Saving..."
 msgstr "保存中..."
 
-#: src/layouts/sider-menu/index.tsx:64
+#: src/layouts/sider-menu/index.tsx:67
 #: src/pages/screenshot/index.tsx:10
 msgid "Screenshot"
 msgstr "截图"
 
-#: src/pages/marketplace/index.tsx:191
+#: src/features/skins/components/skin-market.tsx:174
+#: src/pages/marketplace/index.tsx:248
 msgid "Search"
 msgstr "搜索"
 
-#: src/pages/marketplace/index.tsx:185
+#: src/pages/marketplace/index.tsx:242
 msgid "Search Modrinth..."
 msgstr "搜索 Modrinth..."
 
@@ -475,17 +702,53 @@ msgstr "搜索 Modrinth..."
 msgid "Search mods, modpacks, and more..."
 msgstr "搜索 Mod、整合包等..."
 
-#: src/layouts/sider-menu/index.tsx:134
+#: src/features/seeds/components/seed-directory.tsx:75
+msgid "Search seeds"
+msgstr "搜索种子"
+
+#: src/features/seeds/components/seed-directory.tsx:74
+msgid "Search seeds..."
+msgstr "搜索种子..."
+
+#: src/features/skins/components/skin-market.tsx:172
+msgid "Search skins..."
+msgstr "搜索皮肤..."
+
+#: src/layouts/sider-menu/index.tsx:137
 msgid "Secondary navigation"
 msgstr "次级导航"
 
-#: src/pages/play/index.tsx:386
+#: src/features/seeds/components/seed-directory.tsx:79
+msgid "Seed categories"
+msgstr "种子分类"
+
+#: src/features/seeds/components/seed-directory.tsx:37
+msgid "Seed copied"
+msgstr "种子已复制"
+
+#: src/features/seeds/components/seed-directory.tsx:55
+msgid "Seed directory"
+msgstr "种子大全"
+
+#: src/features/seeds/data.ts:193
+msgid "Seed zero"
+msgstr "零号种子"
+
+#: src/layouts/sider-menu/index.tsx:65
+msgid "Seeds"
+msgstr "种子"
+
+#: src/features/seeds/components/seed-directory.tsx:63
+msgid "Seeds are version-sensitive. Structures and coordinates may shift between versions, so verify in a test world first."
+msgstr "种子对版本敏感，结构和坐标可能随版本变化，建议先在测试世界中确认。"
+
+#: src/pages/play/index.tsx:393
 msgid "Select a version"
 msgstr "选择一个版本"
 
-#: src/pages/play/index.tsx:593
+#: src/pages/play/index.tsx:600
 #: src/pages/settings/index.tsx:130
-#: src/pages/skins/index.tsx:287
+#: src/pages/skins/index.tsx:245
 msgid "Selected"
 msgstr "已选择"
 
@@ -494,41 +757,73 @@ msgid "Set up offline profile"
 msgstr "设置离线档案"
 
 #: src/layouts/sider-menu/footer.tsx:14
-#: src/layouts/sider-menu/index.tsx:68
+#: src/layouts/sider-menu/index.tsx:71
 #: src/pages/settings/index.tsx:63
 msgid "Settings"
 msgstr "设置"
 
-#: src/pages/marketplace/index.tsx:150
+#: src/features/seeds/data.ts:115
+msgid "Several villages share a large island, with a stronghold at (-907, 65, -1515)."
+msgstr "多座村庄共享一座大岛，要塞位于 (-907, 65, -1515)。"
+
+#: src/pages/marketplace/index.tsx:207
 msgid "Shader installation is coming soon."
 msgstr "光影安装即将推出。"
 
-#: src/pages/marketplace/index.tsx:50
+#: src/pages/marketplace/index.tsx:93
 msgid "Shaders"
 msgstr "光影"
 
-#: src/pages/skins/index.tsx:228
+#: src/features/skins/components/skin-market.tsx:247
+msgid "Skin"
+msgstr "皮肤"
+
+#. placeholder {0}: skin.shortId
+#: src/features/skins/components/skin-market.tsx:45
+msgid "Skin {0}"
+msgstr "皮肤 {0}"
+
+#: src/features/skins/components/skin-market.tsx:151
+msgid "Skin marketplace"
+msgstr "皮肤市场"
+
+#: src/features/skins/components/skin-market.tsx:262
+#: src/pages/skins/index.tsx:186
 msgid "Skin name"
 msgstr "皮肤名称"
 
-#: src/pages/skins/index.tsx:140
+#: src/features/skins/components/skin-market.tsx:130
+#: src/pages/skins/index.tsx:98
 msgid "Skin saved"
 msgstr "皮肤已保存"
 
-#: src/layouts/sider-menu/index.tsx:62
-#: src/pages/skins/index.tsx:173
+#: src/layouts/sider-menu/index.tsx:63
+#: src/pages/skins/index.tsx:131
 msgid "Skin selector"
 msgstr "皮肤选择"
 
-#: src/pages/skins/index.tsx:206
+#: src/features/skins/components/skin-market.tsx:260
+msgid "Skins are public uploads from MineSkin. Choose a name and model before adding it to your profile."
+msgstr "MineSkin 上的皮肤由用户公开上传。添加到档案前请先选择名称和模型。"
+
+#: src/pages/skins/index.tsx:164
 msgid "Skins are stored locally for this offline profile. In-game rendering requires skin support on the instance."
 msgstr "皮肤仅保存在本机离线档案中。游戏内渲染需要实例支持皮肤功能。"
 
-#: src/pages/skins/index.tsx:199
-#: src/pages/skins/index.tsx:249
-#: src/pages/skins/index.tsx:283
+#: src/features/skins/components/skin-market.tsx:282
+#: src/pages/skins/index.tsx:157
+#: src/pages/skins/index.tsx:207
+#: src/pages/skins/index.tsx:241
 msgid "Slim"
 msgstr "纤细"
+
+#: src/features/seeds/data.ts:178
+msgid "Spawn in a wide cherry grove landscape with cherry trees in every direction."
+msgstr "出生在广阔的樱花树林地貌中，四周都是樱花树。"
+
+#: src/features/seeds/data.ts:43
+msgid "Spawn inside a plains village with iron golems, pigs and horses, and a cherry grove nearby."
+msgstr "出生在平原村庄中，有铁傀儡、猪和马，附近还有樱花树林。"
 
 #: src/pages/play/index.tsx:332
 msgid "Start from a mod or modpack"
@@ -546,21 +841,45 @@ msgstr "开始游玩"
 msgid "Step {step} of 3"
 msgstr "第 {step} 步，共 3 步"
 
+#: src/features/seeds/categories.ts:12
+msgid "Structures"
+msgstr "结构奇观"
+
 #: src/components/locale-switcher.tsx:10
 msgid "Switch language"
 msgstr "切换语言"
+
+#: src/features/seeds/data.ts:24
+msgid "Taiga village ring"
+msgstr "针叶林村庄环"
+
+#: src/features/seeds/data.ts:185
+msgid "The 404 seed"
+msgstr "404 种子"
 
 #: src/pages/new/index.tsx:13
 msgid "The creation flow will start here."
 msgstr "创建流程将在这里开始。"
 
+#: src/features/seeds/data.ts:194
+msgid "The original zero seed, useful for testing and map comparisons."
+msgstr "最初的零号种子，适合用于测试和地图对比。"
+
+#: src/features/seeds/data.ts:33
+msgid "Three villages in sight"
+msgstr "三村同框"
+
+#: src/features/seeds/data.ts:61
+msgid "Two villages sit among cherry trees at spawn, with a blacksmith and a trial chamber at (-199, -26, 25)."
+msgstr "出生点有两座坐落于樱花树间的村庄，村庄内有铁匠铺，(-199, -26, 25) 处有试炼密室。"
+
 #: src/pages/play/index.tsx:343
 msgid "Upload a modpack"
 msgstr "上传整合包"
 
-#: src/pages/play/index.tsx:596
+#: src/pages/play/index.tsx:603
 #: src/pages/settings/index.tsx:133
-#: src/pages/skins/index.tsx:290
+#: src/pages/skins/index.tsx:248
 msgid "Use"
 msgstr "使用"
 
@@ -570,7 +889,7 @@ msgid "Username"
 msgstr "用户名"
 
 #: src/pages/play/index.tsx:79
-#: src/pages/play/index.tsx:408
+#: src/pages/play/index.tsx:415
 msgid "Vanilla"
 msgstr "原版"
 
@@ -578,11 +897,31 @@ msgstr "原版"
 msgid "Verse Box plays Minecraft offline with a local profile. No Microsoft account or password is required."
 msgstr "Verse Box 使用本地档案离线运行 Minecraft，无需 Microsoft 账号或密码。"
 
-#: src/pages/marketplace/index.tsx:311
+#: src/pages/marketplace/index.tsx:382
 msgid "Versions"
 msgstr "版本"
 
-#: src/pages/play/index.tsx:469
+#: src/features/seeds/data.ts:42
+msgid "Village at spawn with cherry grove"
+msgstr "出生点村庄与樱花树林"
+
+#: src/features/seeds/data.ts:159
+msgid "Village in a desert sinkhole"
+msgstr "沙漠天坑中的村庄"
+
+#: src/features/seeds/data.ts:141
+msgid "Village in the ice spikes"
+msgstr "冰刺之地中的村庄"
+
+#: src/features/seeds/data.ts:69
+msgid "Village on a cherry lake"
+msgstr "樱花湖畔的村庄"
+
+#: src/features/seeds/categories.ts:10
+msgid "Village spawn"
+msgstr "村庄出生点"
+
+#: src/pages/play/index.tsx:476
 #: src/pages/welcome/index.tsx:48
 msgid "Welcome to Verse Box"
 msgstr "欢迎使用 Verse Box"

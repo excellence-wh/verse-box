@@ -7,12 +7,14 @@ export interface OfflineProfile {
   activeSkinId: string | null;
 }
 
+export type ProfileSkinSource = "local" | "mineskin";
+
 export interface ProfileSkin {
   id: string;
   name: string;
   fileName: string;
   model: "classic" | "slim";
-  source: "local";
+  source: ProfileSkinSource;
   createdAt: number;
 }
 

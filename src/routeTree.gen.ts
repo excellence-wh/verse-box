@@ -16,6 +16,7 @@ import { Route as AppMarketplaceRouteImport } from './routes/_app/marketplace'
 import { Route as AppNewRouteImport } from './routes/_app/new'
 import { Route as AppPlayRouteImport } from './routes/_app/play'
 import { Route as AppScreenshotRouteImport } from './routes/_app/screenshot'
+import { Route as AppSeedsRouteImport } from './routes/_app/seeds'
 import { Route as AppSettingsRouteImport } from './routes/_app/settings'
 import { Route as AppSkinsRouteImport } from './routes/_app/skins'
 
@@ -53,6 +54,11 @@ const AppScreenshotRoute = AppScreenshotRouteImport.update({
   path: '/screenshot',
   getParentRoute: () => AppRoute,
 } as any)
+const AppSeedsRoute = AppSeedsRouteImport.update({
+  id: '/seeds',
+  path: '/seeds',
+  getParentRoute: () => AppRoute,
+} as any)
 const AppSettingsRoute = AppSettingsRouteImport.update({
   id: '/settings',
   path: '/settings',
@@ -71,6 +77,7 @@ export interface FileRoutesByFullPath {
   '/new': typeof AppNewRoute
   '/play': typeof AppPlayRoute
   '/screenshot': typeof AppScreenshotRoute
+  '/seeds': typeof AppSeedsRoute
   '/settings': typeof AppSettingsRoute
   '/skins': typeof AppSkinsRoute
 }
@@ -80,6 +87,7 @@ export interface FileRoutesByTo {
   '/new': typeof AppNewRoute
   '/play': typeof AppPlayRoute
   '/screenshot': typeof AppScreenshotRoute
+  '/seeds': typeof AppSeedsRoute
   '/settings': typeof AppSettingsRoute
   '/skins': typeof AppSkinsRoute
   '/': typeof AppIndexRoute
@@ -92,6 +100,7 @@ export interface FileRoutesById {
   '/_app/new': typeof AppNewRoute
   '/_app/play': typeof AppPlayRoute
   '/_app/screenshot': typeof AppScreenshotRoute
+  '/_app/seeds': typeof AppSeedsRoute
   '/_app/settings': typeof AppSettingsRoute
   '/_app/skins': typeof AppSkinsRoute
   '/_app/': typeof AppIndexRoute
@@ -105,6 +114,7 @@ export interface FileRouteTypes {
     | '/new'
     | '/play'
     | '/screenshot'
+    | '/seeds'
     | '/settings'
     | '/skins'
   fileRoutesByTo: FileRoutesByTo
@@ -114,6 +124,7 @@ export interface FileRouteTypes {
     | '/new'
     | '/play'
     | '/screenshot'
+    | '/seeds'
     | '/settings'
     | '/skins'
     | '/'
@@ -125,6 +136,7 @@ export interface FileRouteTypes {
     | '/_app/new'
     | '/_app/play'
     | '/_app/screenshot'
+    | '/_app/seeds'
     | '/_app/settings'
     | '/_app/skins'
     | '/_app/'
@@ -186,6 +198,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppScreenshotRouteImport
       parentRoute: typeof AppRoute
     }
+    '/_app/seeds': {
+      id: '/_app/seeds'
+      path: '/seeds'
+      fullPath: '/seeds'
+      preLoaderRoute: typeof AppSeedsRouteImport
+      parentRoute: typeof AppRoute
+    }
     '/_app/settings': {
       id: '/_app/settings'
       path: '/settings'
@@ -208,6 +227,7 @@ interface AppRouteChildren {
   AppNewRoute: typeof AppNewRoute
   AppPlayRoute: typeof AppPlayRoute
   AppScreenshotRoute: typeof AppScreenshotRoute
+  AppSeedsRoute: typeof AppSeedsRoute
   AppSettingsRoute: typeof AppSettingsRoute
   AppSkinsRoute: typeof AppSkinsRoute
   AppIndexRoute: typeof AppIndexRoute
@@ -218,6 +238,7 @@ const AppRouteChildren: AppRouteChildren = {
   AppNewRoute: AppNewRoute,
   AppPlayRoute: AppPlayRoute,
   AppScreenshotRoute: AppScreenshotRoute,
+  AppSeedsRoute: AppSeedsRoute,
   AppSettingsRoute: AppSettingsRoute,
   AppSkinsRoute: AppSkinsRoute,
   AppIndexRoute: AppIndexRoute,
