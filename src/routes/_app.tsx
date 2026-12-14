@@ -6,6 +6,7 @@ const ROUTES = {
   marketplace: "/marketplace",
   skins: "/skins",
   screenshot: "/screenshot",
+  cloud: "/cloud",
   new: "/new",
   settings: "/settings",
 } as const;

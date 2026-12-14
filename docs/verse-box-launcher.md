@@ -57,6 +57,7 @@ Verse Box 是一款像素风/复古风的 Minecraft 桌面启动器，面向 Win
 | 游戏启动                | 离线启动与日志收集已完成                      | `src-tauri/src/services/launch.rs`                                |
 | Mod / 整合包            | 待开发                                        | —                                                                 |
 | 皮肤管理                | 本地皮肤上传、预览与切换已完成                | `src/pages/skins/`、`src-tauri/src/services/profiles.rs`          |
+| 云端存储                | GitHub 世界备份上传、恢复与删除已完成         | `src/features/cloud/`、`src-tauri/src/services/cloud.rs`          |
 | 截图管理                | 占位页                                        | `src/pages/screenshot/`                                           |
 
 ## 4. 信息架构
@@ -69,6 +70,7 @@ Verse Box 是一款像素风/复古风的 Minecraft 桌面启动器，面向 Win
 | `/marketplace` | Marketplace   | Mod、整合包、资源包浏览 |
 | `/skins`       | Skin selector | 皮肤预览与切换          |
 | `/screenshot`  | Screenshot    | 截图画廊                |
+| `/cloud`       | Cloud storage | GitHub 世界备份与恢复   |
 | `/new`         | New           | 创建实例 / 导入整合包   |
 | `/settings`    | Settings      | 离线档案与启动器设置    |
 
@@ -242,6 +244,21 @@ Verse Box 是一款像素风/复古风的 Minecraft 桌面启动器，面向 Win
 - 下载：下载源 / 镜像、并发数、缓存目录
 - 外观：主题、语言、窗口行为
 - 高级：代理、日志级别、数据目录
+
+### 5.9 云端存储
+
+目标：
+
+- 将实例 `saves/` 下的世界打包为 zip，并通过 GitHub Contents API 上传到指定仓库
+- 列出仓库中的备份，并恢复到任意本地实例
+- 删除不再需要的远端备份
+
+当前实现：
+
+- `src/features/cloud/` 提供仓库配置、令牌管理、本地世界列表与远端备份操作
+- `src-tauri/src/services/cloud.rs` 负责打包、Base64 上传、下载与安全解压
+- GitHub Token 只写入系统钥匙串，仓库配置保存在应用数据目录的 `cloud.json`
+- 备份文件名包含实例与世界标识，恢复时自动避免覆盖同名世界
 
 ## 6. 应用架构
 

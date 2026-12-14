@@ -1,0 +1,78 @@
+.cloud-worlds-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-space-3);
+  padding: var(--px-space-4);
+  background: var(--px-surface);
+  border: var(--px-border-w) solid var(--px-border-color);
+}
+
+.cloud-worlds-card .cloud-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--px-space-3);
+}
+
+.cloud-worlds-card .cloud-card-title {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cloud-worlds-card .cloud-note {
+  margin: 4px 0 0;
+  color: var(--px-ink-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.cloud-world-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cloud-world {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--px-space-3);
+  padding: var(--px-space-3);
+  background: var(--px-bg);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+}
+
+.cloud-world-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.cloud-world-instance {
+  color: var(--px-ink-muted);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cloud-world-name {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.cloud-world-meta {
+  color: var(--px-ink-muted);
+  font-size: 11px;
+}
+
+.cloud-world-progress {
+  margin-top: 2px;
+  color: var(--px-accent-2);
+  font-size: 11px;
+}

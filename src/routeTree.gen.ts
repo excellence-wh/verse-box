@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as AppRouteImport } from './routes/_app'
 import { Route as WelcomeRouteImport } from './routes/welcome'
 import { Route as AppIndexRouteImport } from './routes/_app/index'
+import { Route as AppCloudRouteImport } from './routes/_app/cloud'
 import { Route as AppMarketplaceRouteImport } from './routes/_app/marketplace'
 import { Route as AppNewRouteImport } from './routes/_app/new'
 import { Route as AppPlayRouteImport } from './routes/_app/play'
@@ -31,6 +32,11 @@ const WelcomeRoute = WelcomeRouteImport.update({
 const AppIndexRoute = AppIndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppCloudRoute = AppCloudRouteImport.update({
+  id: '/cloud',
+  path: '/cloud',
   getParentRoute: () => AppRoute,
 } as any)
 const AppMarketplaceRoute = AppMarketplaceRouteImport.update({
@@ -67,6 +73,7 @@ const AppSkinsRoute = AppSkinsRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof AppIndexRoute
   '/welcome': typeof WelcomeRoute
+  '/cloud': typeof AppCloudRoute
   '/marketplace': typeof AppMarketplaceRoute
   '/new': typeof AppNewRoute
   '/play': typeof AppPlayRoute
@@ -76,6 +83,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/welcome': typeof WelcomeRoute
+  '/cloud': typeof AppCloudRoute
   '/marketplace': typeof AppMarketplaceRoute
   '/new': typeof AppNewRoute
   '/play': typeof AppPlayRoute
@@ -88,6 +96,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/_app': typeof AppRouteWithChildren
   '/welcome': typeof WelcomeRoute
+  '/_app/cloud': typeof AppCloudRoute
   '/_app/marketplace': typeof AppMarketplaceRoute
   '/_app/new': typeof AppNewRoute
   '/_app/play': typeof AppPlayRoute
@@ -101,6 +110,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/welcome'
+    | '/cloud'
     | '/marketplace'
     | '/new'
     | '/play'
@@ -110,6 +120,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/welcome'
+    | '/cloud'
     | '/marketplace'
     | '/new'
     | '/play'
@@ -121,6 +132,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/_app'
     | '/welcome'
+    | '/_app/cloud'
     | '/_app/marketplace'
     | '/_app/new'
     | '/_app/play'
@@ -156,6 +168,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof AppIndexRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/cloud': {
+      id: '/_app/cloud'
+      path: '/cloud'
+      fullPath: '/cloud'
+      preLoaderRoute: typeof AppCloudRouteImport
       parentRoute: typeof AppRoute
     }
     '/_app/marketplace': {
@@ -204,6 +223,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface AppRouteChildren {
+  AppCloudRoute: typeof AppCloudRoute
   AppMarketplaceRoute: typeof AppMarketplaceRoute
   AppNewRoute: typeof AppNewRoute
   AppPlayRoute: typeof AppPlayRoute
@@ -214,6 +234,7 @@ interface AppRouteChildren {
 }
 
 const AppRouteChildren: AppRouteChildren = {
+  AppCloudRoute: AppCloudRoute,
   AppMarketplaceRoute: AppMarketplaceRoute,
   AppNewRoute: AppNewRoute,
   AppPlayRoute: AppPlayRoute,

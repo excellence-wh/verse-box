@@ -1,3 +1,4 @@
+pub mod cloud;
 pub mod install;
 pub mod instances;
 pub mod java_runtime;

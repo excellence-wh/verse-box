@@ -24,6 +24,7 @@
 - Fabric 实例安装与离线启动
 - Marketplace：Modrinth 搜索、版本匹配、Fabric Mod 与资源包安装
 - 本地皮肤上传、预览与档案切换
+- GitHub 云端存储：世界打包备份上传、远端列表、恢复与删除
 
 规划中：
 

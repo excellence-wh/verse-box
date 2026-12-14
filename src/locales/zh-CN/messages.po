@@ -7,10 +7,23 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: zh-CN\n"
 
+#. placeholder {0}: result.name
+#: src/pages/cloud/index.tsx:100
+msgid "{0} was restored."
+msgstr "{0} 已恢复。"
+
+#: src/pages/cloud/index.tsx:93
+msgid "{worldName} was uploaded to GitHub."
+msgstr "{worldName} 已上传到 GitHub。"
+
 #: src/pages/settings/index.tsx:87
 #: src/pages/welcome/index.tsx:79
 msgid "3-16 characters, letters, numbers or underscores."
 msgstr "3-16 个字符，仅限字母、数字或下划线。"
+
+#: src/features/cloud/components/github-settings-card.tsx:169
+msgid "Access token"
+msgstr "访问令牌"
 
 #: src/pages/skins/index.tsx:211
 msgid "Add a skin"
@@ -20,6 +33,26 @@ msgstr "添加皮肤"
 #: src/pages/welcome/index.tsx:101
 msgid "Back"
 msgstr "返回"
+
+#: src/pages/cloud/index.tsx:120
+msgid "Back up your Minecraft worlds to a GitHub repository and restore them later."
+msgstr "将你的 Minecraft 世界备份到 GitHub 仓库，并可在之后恢复。"
+
+#: src/pages/cloud/index.tsx:107
+msgid "Backup deleted from GitHub."
+msgstr "备份已从 GitHub 删除。"
+
+#: src/features/cloud/components/worlds-card.tsx:51
+msgid "Backups must be under 95 MB because GitHub limits files uploaded through the Contents API."
+msgstr "由于 GitHub Contents API 限制单个文件大小，备份必须小于 95 MB。"
+
+#: src/features/cloud/components/github-settings-card.tsx:114
+msgid "Branch"
+msgstr "分支"
+
+#: src/features/cloud/components/github-settings-card.tsx:114
+msgid "Branch that receives the backup commits."
+msgstr "接收备份提交的分支。"
 
 #: src/pages/play/index.tsx:515
 #: src/pages/play/index.tsx:535
@@ -64,6 +97,11 @@ msgstr "关闭"
 msgid "Close menu"
 msgstr "关闭菜单"
 
+#: src/layouts/sider-menu/index.tsx:67
+#: src/pages/cloud/index.tsx:118
+msgid "Cloud storage"
+msgstr "云端存储"
+
 #: src/pages/play/index.tsx:346
 msgid "Coming soon"
 msgstr "即将推出"
@@ -71,6 +109,24 @@ msgstr "即将推出"
 #: src/pages/play/index.tsx:280
 msgid "Coming soon."
 msgstr "即将推出。"
+
+#: src/features/cloud/components/worlds-card.tsx:34
+msgid "Compressing..."
+msgstr "正在压缩..."
+
+#. placeholder {0}: connection.login
+#. placeholder {1}: connection.owner
+#. placeholder {2}: connection.repo
+#. placeholder {3}: connection.branch
+#: src/features/cloud/components/github-settings-card.tsx:164
+msgid "Connected as {0} to {1}/{2} on {3}."
+msgstr "已以 {0} 身份连接到 {1}/{2}，分支 {3}。"
+
+#. placeholder {0}: result.owner
+#. placeholder {1}: result.repo
+#: src/pages/cloud/index.tsx:80
+msgid "Connected to {0}/{1}."
+msgstr "已连接到 {0}/{1}。"
 
 #: src/pages/new/index.tsx:11
 msgid "Create a new world, session or project."
@@ -129,6 +185,23 @@ msgstr "自定义配置"
 msgid "Default offline skin"
 msgstr "默认离线皮肤"
 
+#. placeholder {0}: parsed.label
+#: src/features/cloud/components/remote-backups-card.tsx:121
+msgid "Delete backup {0}"
+msgstr "删除备份 {0}"
+
+#: src/features/cloud/components/remote-backups-card.tsx:39
+msgid "Delete this backup from GitHub?"
+msgstr "要从 GitHub 删除这个备份吗？"
+
+#: src/features/cloud/components/remote-backups-card.tsx:121
+msgid "Deleting backup"
+msgstr "正在删除备份"
+
+#: src/features/cloud/components/worlds-card.tsx:38
+msgid "Done"
+msgstr "完成"
+
 #: src/pages/play/index.tsx:190
 msgid "Downloading assets..."
 msgstr "正在下载资源..."
@@ -153,9 +226,21 @@ msgstr "下载"
 msgid "Downloads Minecraft files from Mojang and verifies them."
 msgstr "从 Mojang 下载 Minecraft 文件并校验完整性。"
 
+#: src/features/cloud/components/github-settings-card.tsx:185
+msgid "Enter a new token to replace the saved one"
+msgstr "输入新令牌以替换已保存的令牌"
+
 #: src/pages/play/index.tsx:192
 msgid "Finishing install..."
 msgstr "正在完成安装..."
+
+#: src/features/cloud/components/github-settings-card.tsx:126
+msgid "Folder"
+msgstr "文件夹"
+
+#: src/features/cloud/components/github-settings-card.tsx:126
+msgid "Folder inside the repository for backups."
+msgstr "仓库中用于存放备份的文件夹。"
 
 #: src/pages/play/index.tsx:411
 msgid "Forge (coming soon)"
@@ -164,6 +249,22 @@ msgstr "Forge（即将推出）"
 #: src/pages/play/index.tsx:568
 msgid "Game instances"
 msgstr "游戏实例"
+
+#: src/features/cloud/components/remote-backups-card.tsx:48
+msgid "GitHub backups"
+msgstr "GitHub 备份"
+
+#: src/features/cloud/components/github-settings-card.tsx:80
+msgid "GitHub repository"
+msgstr "GitHub 仓库"
+
+#: src/pages/cloud/index.tsx:53
+msgid "GitHub token saved."
+msgstr "GitHub 令牌已保存。"
+
+#: src/features/cloud/components/github-settings-card.tsx:90
+msgid "GitHub user or organization."
+msgstr "GitHub 用户或组织。"
 
 #: src/pages/marketplace/index.tsx:342
 msgid "Install"
@@ -230,6 +331,10 @@ msgstr "加载更多"
 msgid "Loader"
 msgstr "加载器"
 
+#: src/features/cloud/components/remote-backups-card.tsx:86
+msgid "Loading backups..."
+msgstr "正在加载备份..."
+
 #: src/pages/play/index.tsx:457
 msgid "Loading instances..."
 msgstr "正在加载实例..."
@@ -247,15 +352,23 @@ msgstr "正在加载项目..."
 msgid "Loading versions..."
 msgstr "正在加载版本列表..."
 
+#: src/features/cloud/components/worlds-card.tsx:73
+msgid "Loading worlds..."
+msgstr "正在加载世界..."
+
 #: src/pages/marketplace/index.tsx:258
 msgid "Loading..."
 msgstr "加载中..."
+
+#: src/features/cloud/components/worlds-card.tsx:48
+msgid "Local worlds"
+msgstr "本地世界"
 
 #: src/pages/play/index.tsx:529
 msgid "Looking for modpacks?"
 msgstr "想找整合包？"
 
-#: src/layouts/sider-menu/index.tsx:117
+#: src/layouts/sider-menu/index.tsx:120
 msgid "Main navigation"
 msgstr "主导航"
 
@@ -272,7 +385,7 @@ msgstr "管理 {0} 的皮肤。"
 msgid "Manage your Minecraft instances and launch them offline."
 msgstr "管理 Minecraft 实例并离线启动。"
 
-#: src/layouts/sider-menu/index.tsx:60
+#: src/layouts/sider-menu/index.tsx:61
 msgid "Marketplace"
 msgstr "市场"
 
@@ -324,10 +437,14 @@ msgstr "我的生存世界"
 msgid "NeoForge (coming soon)"
 msgstr "NeoForge（即将推出）"
 
-#: src/layouts/sider-menu/index.tsx:66
+#: src/layouts/sider-menu/index.tsx:69
 #: src/pages/new/index.tsx:10
 msgid "New"
 msgstr "新建"
+
+#: src/features/cloud/components/remote-backups-card.tsx:88
+msgid "No backups yet. Upload a world to create the first one."
+msgstr "还没有备份。上传一个世界来创建第一个备份。"
 
 #: src/pages/marketplace/index.tsx:316
 msgid "No compatible versions found."
@@ -336,6 +453,10 @@ msgstr "没有找到兼容版本。"
 #: src/pages/skins/index.tsx:195
 msgid "No custom skin"
 msgstr "未设置自定义皮肤"
+
+#: src/features/cloud/components/remote-backups-card.tsx:72
+msgid "No instances available"
+msgstr "没有可用实例"
 
 #: src/pages/settings/index.tsx:113
 msgid "No offline profiles yet."
@@ -348,6 +469,14 @@ msgstr "没有找到项目。"
 #: src/pages/skins/index.tsx:269
 msgid "No skins yet. Upload a PNG above."
 msgstr "还没有皮肤。在上方上传 PNG。"
+
+#: src/features/cloud/components/github-settings-card.tsx:220
+msgid "No token saved yet."
+msgstr "尚未保存令牌。"
+
+#: src/features/cloud/components/worlds-card.tsx:76
+msgid "No worlds found. Launch a world once so Minecraft creates its saves folder."
+msgstr "未找到世界。先启动一次游戏，让 Minecraft 创建 saves 文件夹。"
 
 #: src/pages/play/index.tsx:588
 msgid "Not installed"
@@ -366,11 +495,19 @@ msgstr "离线档案"
 msgid "or"
 msgstr "或"
 
+#: src/features/cloud/components/github-settings-card.tsx:90
+msgid "Owner"
+msgstr "所有者"
+
+#: src/features/cloud/components/github-settings-card.tsx:178
+msgid "Personal access token"
+msgstr "个人访问令牌"
+
 #: src/pages/welcome/index.tsx:70
 msgid "Pick the username you want to use in offline Minecraft."
 msgstr "选择你在离线 Minecraft 中使用的用户名。"
 
-#: src/layouts/sider-menu/index.tsx:58
+#: src/layouts/sider-menu/index.tsx:59
 #: src/pages/play/index.tsx:552
 msgid "Play"
 msgstr "开始游戏"
@@ -408,6 +545,14 @@ msgstr "Quilt（即将推出）"
 msgid "Ready to start playing?"
 msgstr "准备好开始游戏了吗？"
 
+#: src/features/cloud/components/remote-backups-card.tsx:57
+msgid "Refresh backups"
+msgstr "刷新备份"
+
+#: src/features/cloud/components/worlds-card.tsx:58
+msgid "Refresh worlds"
+msgstr "刷新世界"
+
 #. placeholder {0}: instance.name
 #. placeholder {0}: profile.username
 #. placeholder {0}: skin.name
@@ -416,6 +561,26 @@ msgstr "准备好开始游戏了吗？"
 #: src/pages/skins/index.tsx:297
 msgid "Remove {0}"
 msgstr "删除 {0}"
+
+#: src/features/cloud/components/github-settings-card.tsx:211
+msgid "Remove token"
+msgstr "移除令牌"
+
+#: src/features/cloud/components/github-settings-card.tsx:211
+msgid "Removing..."
+msgstr "正在移除..."
+
+#: src/features/cloud/components/github-settings-card.tsx:102
+msgid "Repository"
+msgstr "仓库"
+
+#: src/pages/cloud/index.tsx:39
+msgid "Repository settings saved."
+msgstr "仓库设置已保存。"
+
+#: src/features/cloud/components/github-settings-card.tsx:102
+msgid "Repository that stores world backups."
+msgstr "用于存储世界备份的仓库。"
 
 #: src/pages/play/index.tsx:678
 msgid "Requires a compatible Java runtime."
@@ -430,8 +595,21 @@ msgid "Resource packs"
 msgstr "资源包"
 
 #: src/components/windows-controls.tsx:96
+#: src/features/cloud/components/remote-backups-card.tsx:115
 msgid "Restore"
 msgstr "还原"
+
+#: src/features/cloud/components/remote-backups-card.tsx:50
+msgid "Restore a backup by extracting it into the selected instance."
+msgstr "将备份解压到所选实例中以进行恢复。"
+
+#: src/features/cloud/components/remote-backups-card.tsx:66
+msgid "Restore to"
+msgstr "恢复到"
+
+#: src/features/cloud/components/remote-backups-card.tsx:115
+msgid "Restoring..."
+msgstr "正在恢复..."
 
 #: src/pages/play/index.tsx:398
 msgid "Retry"
@@ -441,24 +619,45 @@ msgstr "重试"
 msgid "Running"
 msgstr "运行中"
 
+#: src/features/cloud/components/worlds-card.tsx:68
+msgid "Save a GitHub repository and access token to enable uploads."
+msgstr "保存 GitHub 仓库和访问令牌后才能上传。"
+
+#: src/features/cloud/components/remote-backups-card.tsx:83
+msgid "Save a GitHub repository and access token to load backups."
+msgstr "保存 GitHub 仓库和访问令牌后才能加载备份。"
+
 #: src/pages/settings/index.tsx:106
 msgid "Save profile"
 msgstr "保存档案"
+
+#: src/features/cloud/components/github-settings-card.tsx:147
+msgid "Save repository"
+msgstr "保存仓库"
 
 #: src/pages/skins/index.tsx:259
 msgid "Save skin"
 msgstr "保存皮肤"
 
+#: src/features/cloud/components/github-settings-card.tsx:202
+msgid "Save token"
+msgstr "保存令牌"
+
 #: src/pages/skins/index.tsx:267
 msgid "Saved skins"
 msgstr "已保存皮肤"
 
+#: src/features/cloud/components/github-settings-card.tsx:202
+msgid "Saving token..."
+msgstr "正在保存令牌..."
+
+#: src/features/cloud/components/github-settings-card.tsx:147
 #: src/pages/settings/index.tsx:106
 #: src/pages/skins/index.tsx:259
 msgid "Saving..."
 msgstr "保存中..."
 
-#: src/layouts/sider-menu/index.tsx:64
+#: src/layouts/sider-menu/index.tsx:65
 #: src/pages/screenshot/index.tsx:10
 msgid "Screenshot"
 msgstr "截图"
@@ -475,7 +674,7 @@ msgstr "搜索 Modrinth..."
 msgid "Search mods, modpacks, and more..."
 msgstr "搜索 Mod、整合包等..."
 
-#: src/layouts/sider-menu/index.tsx:134
+#: src/layouts/sider-menu/index.tsx:137
 msgid "Secondary navigation"
 msgstr "次级导航"
 
@@ -494,7 +693,7 @@ msgid "Set up offline profile"
 msgstr "设置离线档案"
 
 #: src/layouts/sider-menu/footer.tsx:14
-#: src/layouts/sider-menu/index.tsx:68
+#: src/layouts/sider-menu/index.tsx:71
 #: src/pages/settings/index.tsx:63
 msgid "Settings"
 msgstr "设置"
@@ -515,7 +714,7 @@ msgstr "皮肤名称"
 msgid "Skin saved"
 msgstr "皮肤已保存"
 
-#: src/layouts/sider-menu/index.tsx:62
+#: src/layouts/sider-menu/index.tsx:63
 #: src/pages/skins/index.tsx:173
 msgid "Skin selector"
 msgstr "皮肤选择"
@@ -550,19 +749,44 @@ msgstr "第 {step} 步，共 3 步"
 msgid "Switch language"
 msgstr "切换语言"
 
+#: src/features/cloud/components/github-settings-card.tsx:156
+msgid "Test connection"
+msgstr "测试连接"
+
+#: src/features/cloud/components/github-settings-card.tsx:156
+msgid "Testing..."
+msgstr "正在测试..."
+
 #: src/pages/new/index.tsx:13
 msgid "The creation flow will start here."
 msgstr "创建流程将在这里开始。"
 
+#: src/features/cloud/components/github-settings-card.tsx:219
+msgid "Token saved in the system keychain."
+msgstr "令牌已保存到系统钥匙串。"
+
+#: src/features/cloud/components/worlds-card.tsx:112
+msgid "Upload"
+msgstr "上传"
+
 #: src/pages/play/index.tsx:343
 msgid "Upload a modpack"
 msgstr "上传整合包"
+
+#: src/features/cloud/components/worlds-card.tsx:36
+#: src/features/cloud/components/worlds-card.tsx:112
+msgid "Uploading..."
+msgstr "正在上传..."
 
 #: src/pages/play/index.tsx:596
 #: src/pages/settings/index.tsx:133
 #: src/pages/skins/index.tsx:290
 msgid "Use"
 msgstr "使用"
+
+#: src/features/cloud/components/github-settings-card.tsx:171
+msgid "Use a fine-grained token with Contents read and write access. The token is stored in the system keychain, not in app data."
+msgstr "请使用具有 Contents 读写权限的细粒度令牌。令牌保存在系统钥匙串中，不会写入应用数据。"
 
 #: src/pages/settings/index.tsx:86
 #: src/pages/welcome/index.tsx:78
@@ -586,6 +810,14 @@ msgstr "版本"
 #: src/pages/welcome/index.tsx:48
 msgid "Welcome to Verse Box"
 msgstr "欢迎使用 Verse Box"
+
+#: src/features/cloud/components/worlds-card.tsx:49
+msgid "Worlds are read from each instance's saves folder."
+msgstr "从每个实例的 saves 文件夹读取世界。"
+
+#: src/features/cloud/components/github-settings-card.tsx:82
+msgid "Worlds are uploaded as zip backups through the GitHub Contents API."
+msgstr "世界会通过 GitHub Contents API 以 zip 备份的形式上传。"
 
 #: src/pages/welcome/index.tsx:55
 msgid "You can add or switch profiles later from the Play page."

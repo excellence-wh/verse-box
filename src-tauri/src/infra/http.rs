@@ -7,9 +7,13 @@ use sha1::{Digest, Sha1};
 use crate::error::AppError;
 
 pub fn create_client() -> Result<reqwest::blocking::Client, AppError> {
+    create_client_with_timeout(60)
+}
+
+pub fn create_client_with_timeout(seconds: u64) -> Result<reqwest::blocking::Client, AppError> {
     reqwest::blocking::Client::builder()
         .user_agent("verse-box/0.1")
-        .timeout(std::time::Duration::from_secs(60))
+        .timeout(std::time::Duration::from_secs(seconds))
         .build()
         .map_err(|error| AppError::new("HTTP_CLIENT", error.to_string()))
 }

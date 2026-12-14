@@ -7,10 +7,23 @@ msgstr ""
 "X-Generator: @lingui/cli\n"
 "Language: en\n"
 
+#. placeholder {0}: result.name
+#: src/pages/cloud/index.tsx:100
+msgid "{0} was restored."
+msgstr "{0} was restored."
+
+#: src/pages/cloud/index.tsx:93
+msgid "{worldName} was uploaded to GitHub."
+msgstr "{worldName} was uploaded to GitHub."
+
 #: src/pages/settings/index.tsx:87
 #: src/pages/welcome/index.tsx:79
 msgid "3-16 characters, letters, numbers or underscores."
 msgstr "3-16 characters, letters, numbers or underscores."
+
+#: src/features/cloud/components/github-settings-card.tsx:169
+msgid "Access token"
+msgstr "Access token"
 
 #: src/pages/skins/index.tsx:211
 msgid "Add a skin"
@@ -20,6 +33,26 @@ msgstr "Add a skin"
 #: src/pages/welcome/index.tsx:101
 msgid "Back"
 msgstr "Back"
+
+#: src/pages/cloud/index.tsx:120
+msgid "Back up your Minecraft worlds to a GitHub repository and restore them later."
+msgstr "Back up your Minecraft worlds to a GitHub repository and restore them later."
+
+#: src/pages/cloud/index.tsx:107
+msgid "Backup deleted from GitHub."
+msgstr "Backup deleted from GitHub."
+
+#: src/features/cloud/components/worlds-card.tsx:51
+msgid "Backups must be under 95 MB because GitHub limits files uploaded through the Contents API."
+msgstr "Backups must be under 95 MB because GitHub limits files uploaded through the Contents API."
+
+#: src/features/cloud/components/github-settings-card.tsx:114
+msgid "Branch"
+msgstr "Branch"
+
+#: src/features/cloud/components/github-settings-card.tsx:114
+msgid "Branch that receives the backup commits."
+msgstr "Branch that receives the backup commits."
 
 #: src/pages/play/index.tsx:515
 #: src/pages/play/index.tsx:535
@@ -64,6 +97,11 @@ msgstr "Close"
 msgid "Close menu"
 msgstr "Close menu"
 
+#: src/layouts/sider-menu/index.tsx:67
+#: src/pages/cloud/index.tsx:118
+msgid "Cloud storage"
+msgstr "Cloud storage"
+
 #: src/pages/play/index.tsx:346
 msgid "Coming soon"
 msgstr "Coming soon"
@@ -71,6 +109,24 @@ msgstr "Coming soon"
 #: src/pages/play/index.tsx:280
 msgid "Coming soon."
 msgstr "Coming soon."
+
+#: src/features/cloud/components/worlds-card.tsx:34
+msgid "Compressing..."
+msgstr "Compressing..."
+
+#. placeholder {0}: connection.login
+#. placeholder {1}: connection.owner
+#. placeholder {2}: connection.repo
+#. placeholder {3}: connection.branch
+#: src/features/cloud/components/github-settings-card.tsx:164
+msgid "Connected as {0} to {1}/{2} on {3}."
+msgstr "Connected as {0} to {1}/{2} on {3}."
+
+#. placeholder {0}: result.owner
+#. placeholder {1}: result.repo
+#: src/pages/cloud/index.tsx:80
+msgid "Connected to {0}/{1}."
+msgstr "Connected to {0}/{1}."
 
 #: src/pages/new/index.tsx:11
 msgid "Create a new world, session or project."
@@ -129,6 +185,23 @@ msgstr "Custom setup"
 msgid "Default offline skin"
 msgstr "Default offline skin"
 
+#. placeholder {0}: parsed.label
+#: src/features/cloud/components/remote-backups-card.tsx:121
+msgid "Delete backup {0}"
+msgstr "Delete backup {0}"
+
+#: src/features/cloud/components/remote-backups-card.tsx:39
+msgid "Delete this backup from GitHub?"
+msgstr "Delete this backup from GitHub?"
+
+#: src/features/cloud/components/remote-backups-card.tsx:121
+msgid "Deleting backup"
+msgstr "Deleting backup"
+
+#: src/features/cloud/components/worlds-card.tsx:38
+msgid "Done"
+msgstr "Done"
+
 #: src/pages/play/index.tsx:190
 msgid "Downloading assets..."
 msgstr "Downloading assets..."
@@ -153,9 +226,21 @@ msgstr "downloads"
 msgid "Downloads Minecraft files from Mojang and verifies them."
 msgstr "Downloads Minecraft files from Mojang and verifies them."
 
+#: src/features/cloud/components/github-settings-card.tsx:185
+msgid "Enter a new token to replace the saved one"
+msgstr "Enter a new token to replace the saved one"
+
 #: src/pages/play/index.tsx:192
 msgid "Finishing install..."
 msgstr "Finishing install..."
+
+#: src/features/cloud/components/github-settings-card.tsx:126
+msgid "Folder"
+msgstr "Folder"
+
+#: src/features/cloud/components/github-settings-card.tsx:126
+msgid "Folder inside the repository for backups."
+msgstr "Folder inside the repository for backups."
 
 #: src/pages/play/index.tsx:411
 msgid "Forge (coming soon)"
@@ -164,6 +249,22 @@ msgstr "Forge (coming soon)"
 #: src/pages/play/index.tsx:568
 msgid "Game instances"
 msgstr "Game instances"
+
+#: src/features/cloud/components/remote-backups-card.tsx:48
+msgid "GitHub backups"
+msgstr "GitHub backups"
+
+#: src/features/cloud/components/github-settings-card.tsx:80
+msgid "GitHub repository"
+msgstr "GitHub repository"
+
+#: src/pages/cloud/index.tsx:53
+msgid "GitHub token saved."
+msgstr "GitHub token saved."
+
+#: src/features/cloud/components/github-settings-card.tsx:90
+msgid "GitHub user or organization."
+msgstr "GitHub user or organization."
 
 #: src/pages/marketplace/index.tsx:342
 msgid "Install"
@@ -230,6 +331,10 @@ msgstr "Load more"
 msgid "Loader"
 msgstr "Loader"
 
+#: src/features/cloud/components/remote-backups-card.tsx:86
+msgid "Loading backups..."
+msgstr "Loading backups..."
+
 #: src/pages/play/index.tsx:457
 msgid "Loading instances..."
 msgstr "Loading instances..."
@@ -247,15 +352,23 @@ msgstr "Loading projects..."
 msgid "Loading versions..."
 msgstr "Loading versions..."
 
+#: src/features/cloud/components/worlds-card.tsx:73
+msgid "Loading worlds..."
+msgstr "Loading worlds..."
+
 #: src/pages/marketplace/index.tsx:258
 msgid "Loading..."
 msgstr "Loading..."
+
+#: src/features/cloud/components/worlds-card.tsx:48
+msgid "Local worlds"
+msgstr "Local worlds"
 
 #: src/pages/play/index.tsx:529
 msgid "Looking for modpacks?"
 msgstr "Looking for modpacks?"
 
-#: src/layouts/sider-menu/index.tsx:117
+#: src/layouts/sider-menu/index.tsx:120
 msgid "Main navigation"
 msgstr "Main navigation"
 
@@ -272,7 +385,7 @@ msgstr "Manage skins for {0}."
 msgid "Manage your Minecraft instances and launch them offline."
 msgstr "Manage your Minecraft instances and launch them offline."
 
-#: src/layouts/sider-menu/index.tsx:60
+#: src/layouts/sider-menu/index.tsx:61
 msgid "Marketplace"
 msgstr "Marketplace"
 
@@ -324,10 +437,14 @@ msgstr "My survival world"
 msgid "NeoForge (coming soon)"
 msgstr "NeoForge (coming soon)"
 
-#: src/layouts/sider-menu/index.tsx:66
+#: src/layouts/sider-menu/index.tsx:69
 #: src/pages/new/index.tsx:10
 msgid "New"
 msgstr "New"
+
+#: src/features/cloud/components/remote-backups-card.tsx:88
+msgid "No backups yet. Upload a world to create the first one."
+msgstr "No backups yet. Upload a world to create the first one."
 
 #: src/pages/marketplace/index.tsx:316
 msgid "No compatible versions found."
@@ -336,6 +453,10 @@ msgstr "No compatible versions found."
 #: src/pages/skins/index.tsx:195
 msgid "No custom skin"
 msgstr "No custom skin"
+
+#: src/features/cloud/components/remote-backups-card.tsx:72
+msgid "No instances available"
+msgstr "No instances available"
 
 #: src/pages/settings/index.tsx:113
 msgid "No offline profiles yet."
@@ -348,6 +469,14 @@ msgstr "No projects found."
 #: src/pages/skins/index.tsx:269
 msgid "No skins yet. Upload a PNG above."
 msgstr "No skins yet. Upload a PNG above."
+
+#: src/features/cloud/components/github-settings-card.tsx:220
+msgid "No token saved yet."
+msgstr "No token saved yet."
+
+#: src/features/cloud/components/worlds-card.tsx:76
+msgid "No worlds found. Launch a world once so Minecraft creates its saves folder."
+msgstr "No worlds found. Launch a world once so Minecraft creates its saves folder."
 
 #: src/pages/play/index.tsx:588
 msgid "Not installed"
@@ -366,11 +495,19 @@ msgstr "Offline profiles"
 msgid "or"
 msgstr "or"
 
+#: src/features/cloud/components/github-settings-card.tsx:90
+msgid "Owner"
+msgstr "Owner"
+
+#: src/features/cloud/components/github-settings-card.tsx:178
+msgid "Personal access token"
+msgstr "Personal access token"
+
 #: src/pages/welcome/index.tsx:70
 msgid "Pick the username you want to use in offline Minecraft."
 msgstr "Pick the username you want to use in offline Minecraft."
 
-#: src/layouts/sider-menu/index.tsx:58
+#: src/layouts/sider-menu/index.tsx:59
 #: src/pages/play/index.tsx:552
 msgid "Play"
 msgstr "Play"
@@ -408,6 +545,14 @@ msgstr "Quilt (coming soon)"
 msgid "Ready to start playing?"
 msgstr "Ready to start playing?"
 
+#: src/features/cloud/components/remote-backups-card.tsx:57
+msgid "Refresh backups"
+msgstr "Refresh backups"
+
+#: src/features/cloud/components/worlds-card.tsx:58
+msgid "Refresh worlds"
+msgstr "Refresh worlds"
+
 #. placeholder {0}: instance.name
 #. placeholder {0}: profile.username
 #. placeholder {0}: skin.name
@@ -416,6 +561,26 @@ msgstr "Ready to start playing?"
 #: src/pages/skins/index.tsx:297
 msgid "Remove {0}"
 msgstr "Remove {0}"
+
+#: src/features/cloud/components/github-settings-card.tsx:211
+msgid "Remove token"
+msgstr "Remove token"
+
+#: src/features/cloud/components/github-settings-card.tsx:211
+msgid "Removing..."
+msgstr "Removing..."
+
+#: src/features/cloud/components/github-settings-card.tsx:102
+msgid "Repository"
+msgstr "Repository"
+
+#: src/pages/cloud/index.tsx:39
+msgid "Repository settings saved."
+msgstr "Repository settings saved."
+
+#: src/features/cloud/components/github-settings-card.tsx:102
+msgid "Repository that stores world backups."
+msgstr "Repository that stores world backups."
 
 #: src/pages/play/index.tsx:678
 msgid "Requires a compatible Java runtime."
@@ -430,8 +595,21 @@ msgid "Resource packs"
 msgstr "Resource packs"
 
 #: src/components/windows-controls.tsx:96
+#: src/features/cloud/components/remote-backups-card.tsx:115
 msgid "Restore"
 msgstr "Restore"
+
+#: src/features/cloud/components/remote-backups-card.tsx:50
+msgid "Restore a backup by extracting it into the selected instance."
+msgstr "Restore a backup by extracting it into the selected instance."
+
+#: src/features/cloud/components/remote-backups-card.tsx:66
+msgid "Restore to"
+msgstr "Restore to"
+
+#: src/features/cloud/components/remote-backups-card.tsx:115
+msgid "Restoring..."
+msgstr "Restoring..."
 
 #: src/pages/play/index.tsx:398
 msgid "Retry"
@@ -441,24 +619,45 @@ msgstr "Retry"
 msgid "Running"
 msgstr "Running"
 
+#: src/features/cloud/components/worlds-card.tsx:68
+msgid "Save a GitHub repository and access token to enable uploads."
+msgstr "Save a GitHub repository and access token to enable uploads."
+
+#: src/features/cloud/components/remote-backups-card.tsx:83
+msgid "Save a GitHub repository and access token to load backups."
+msgstr "Save a GitHub repository and access token to load backups."
+
 #: src/pages/settings/index.tsx:106
 msgid "Save profile"
 msgstr "Save profile"
+
+#: src/features/cloud/components/github-settings-card.tsx:147
+msgid "Save repository"
+msgstr "Save repository"
 
 #: src/pages/skins/index.tsx:259
 msgid "Save skin"
 msgstr "Save skin"
 
+#: src/features/cloud/components/github-settings-card.tsx:202
+msgid "Save token"
+msgstr "Save token"
+
 #: src/pages/skins/index.tsx:267
 msgid "Saved skins"
 msgstr "Saved skins"
 
+#: src/features/cloud/components/github-settings-card.tsx:202
+msgid "Saving token..."
+msgstr "Saving token..."
+
+#: src/features/cloud/components/github-settings-card.tsx:147
 #: src/pages/settings/index.tsx:106
 #: src/pages/skins/index.tsx:259
 msgid "Saving..."
 msgstr "Saving..."
 
-#: src/layouts/sider-menu/index.tsx:64
+#: src/layouts/sider-menu/index.tsx:65
 #: src/pages/screenshot/index.tsx:10
 msgid "Screenshot"
 msgstr "Screenshot"
@@ -475,7 +674,7 @@ msgstr "Search Modrinth..."
 msgid "Search mods, modpacks, and more..."
 msgstr "Search mods, modpacks, and more..."
 
-#: src/layouts/sider-menu/index.tsx:134
+#: src/layouts/sider-menu/index.tsx:137
 msgid "Secondary navigation"
 msgstr "Secondary navigation"
 
@@ -494,7 +693,7 @@ msgid "Set up offline profile"
 msgstr "Set up offline profile"
 
 #: src/layouts/sider-menu/footer.tsx:14
-#: src/layouts/sider-menu/index.tsx:68
+#: src/layouts/sider-menu/index.tsx:71
 #: src/pages/settings/index.tsx:63
 msgid "Settings"
 msgstr "Settings"
@@ -515,7 +714,7 @@ msgstr "Skin name"
 msgid "Skin saved"
 msgstr "Skin saved"
 
-#: src/layouts/sider-menu/index.tsx:62
+#: src/layouts/sider-menu/index.tsx:63
 #: src/pages/skins/index.tsx:173
 msgid "Skin selector"
 msgstr "Skin selector"
@@ -550,19 +749,44 @@ msgstr "Step {step} of 3"
 msgid "Switch language"
 msgstr "Switch language"
 
+#: src/features/cloud/components/github-settings-card.tsx:156
+msgid "Test connection"
+msgstr "Test connection"
+
+#: src/features/cloud/components/github-settings-card.tsx:156
+msgid "Testing..."
+msgstr "Testing..."
+
 #: src/pages/new/index.tsx:13
 msgid "The creation flow will start here."
 msgstr "The creation flow will start here."
 
+#: src/features/cloud/components/github-settings-card.tsx:219
+msgid "Token saved in the system keychain."
+msgstr "Token saved in the system keychain."
+
+#: src/features/cloud/components/worlds-card.tsx:112
+msgid "Upload"
+msgstr "Upload"
+
 #: src/pages/play/index.tsx:343
 msgid "Upload a modpack"
 msgstr "Upload a modpack"
+
+#: src/features/cloud/components/worlds-card.tsx:36
+#: src/features/cloud/components/worlds-card.tsx:112
+msgid "Uploading..."
+msgstr "Uploading..."
 
 #: src/pages/play/index.tsx:596
 #: src/pages/settings/index.tsx:133
 #: src/pages/skins/index.tsx:290
 msgid "Use"
 msgstr "Use"
+
+#: src/features/cloud/components/github-settings-card.tsx:171
+msgid "Use a fine-grained token with Contents read and write access. The token is stored in the system keychain, not in app data."
+msgstr "Use a fine-grained token with Contents read and write access. The token is stored in the system keychain, not in app data."
 
 #: src/pages/settings/index.tsx:86
 #: src/pages/welcome/index.tsx:78
@@ -586,6 +810,14 @@ msgstr "Versions"
 #: src/pages/welcome/index.tsx:48
 msgid "Welcome to Verse Box"
 msgstr "Welcome to Verse Box"
+
+#: src/features/cloud/components/worlds-card.tsx:49
+msgid "Worlds are read from each instance's saves folder."
+msgstr "Worlds are read from each instance's saves folder."
+
+#: src/features/cloud/components/github-settings-card.tsx:82
+msgid "Worlds are uploaded as zip backups through the GitHub Contents API."
+msgstr "Worlds are uploaded as zip backups through the GitHub Contents API."
 
 #: src/pages/welcome/index.tsx:55
 msgid "You can add or switch profiles later from the Play page."
