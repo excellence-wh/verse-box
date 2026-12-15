@@ -57,3 +57,13 @@
   color: var(--px-ink-muted);
   text-align: center;
 }
+
+.page-empty kbd {
+  display: inline-block;
+  padding: 1px 6px;
+  background: var(--px-bg);
+  border: var(--px-border-w-thin) solid var(--px-border-color);
+  color: var(--px-ink);
+  font-family: inherit;
+  font-size: 0.9em;
+}

@@ -520,6 +520,10 @@ msgstr "离线游玩"
 msgid "PNG, 64x64 or 64x32."
 msgstr "PNG 格式，64x64 或 64x32。"
 
+#: src/pages/screenshot/index.tsx:14
+msgid "Press <0>F2</0> in-game to capture a screenshot. Your captures will appear here."
+msgstr "在游戏内按 <0>F2</0> 截图，截图会显示在这里。"
+
 #: src/pages/play/index.tsx:523
 msgid "Press <0>N</0> to quick create an instance"
 msgstr "按 <0>N</0> 快速创建实例"
@@ -828,8 +832,8 @@ msgid "You're ready to play"
 msgstr "可以开始游玩了"
 
 #: src/pages/screenshot/index.tsx:13
-msgid "Your screenshot gallery and capture actions will live here."
-msgstr "你的截图画廊和截图操作将在这里显示。"
+#~ msgid "Your screenshot gallery and capture actions will live here."
+#~ msgstr "你的截图画廊和截图操作将在这里显示。"
 
 #: src/pages/welcome/index.tsx:53
 msgid "Your username is used to generate the offline UUID."

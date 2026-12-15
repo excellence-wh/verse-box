@@ -4,7 +4,7 @@ import "./page-shell.css";
 export interface PageShellProps {
   title: string;
   description: string;
-  hint: string;
+  hint: ReactNode;
   icon?: ReactNode;
 }
 

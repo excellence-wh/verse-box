@@ -520,6 +520,10 @@ msgstr "Play offline"
 msgid "PNG, 64x64 or 64x32."
 msgstr "PNG, 64x64 or 64x32."
 
+#: src/pages/screenshot/index.tsx:14
+msgid "Press <0>F2</0> in-game to capture a screenshot. Your captures will appear here."
+msgstr "Press <0>F2</0> in-game to capture a screenshot. Your captures will appear here."
+
 #: src/pages/play/index.tsx:523
 msgid "Press <0>N</0> to quick create an instance"
 msgstr "Press <0>N</0> to quick create an instance"
@@ -828,8 +832,8 @@ msgid "You're ready to play"
 msgstr "You're ready to play"
 
 #: src/pages/screenshot/index.tsx:13
-msgid "Your screenshot gallery and capture actions will live here."
-msgstr "Your screenshot gallery and capture actions will live here."
+#~ msgid "Your screenshot gallery and capture actions will live here."
+#~ msgstr "Your screenshot gallery and capture actions will live here."
 
 #: src/pages/welcome/index.tsx:53
 msgid "Your username is used to generate the offline UUID."
